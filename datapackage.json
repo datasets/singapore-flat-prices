@@ -1,7 +1,7 @@
 {
   "name": "singapore-flat-prices",
   "title": "Singapore HDB Resale Flat Prices",
-  "description": "Median resale prices and sales of Singapore's public housing flats, by month, town and flat type since 1990. More than 2,000 sold for S$1 million or more in 2026; in 2017 it was 46.",
+  "description": "Median resale prices and sales of Singapore's public housing flats, by month, town and flat type since 1990. More than 2,000 sold for S$1 million or more in 2026 so far; in 2017 it was 46.",
   "keywords": [
     "singapore hdb resale prices",
     "hdb resale flat prices",
@@ -332,7 +332,7 @@
           {
             "name": "flat_type",
             "type": "string",
-            "description": "HDB's flat type. The number counts bedrooms plus the living room, so a 4-room flat has three bedrooms. All types is every flat together.",
+            "description": "HDB's flat type. A 3-room flat has two bedrooms; 4-room and 5-room flats have three. All types is every flat together.",
             "constraints": {
               "required": true,
               "enum": [
@@ -468,7 +468,7 @@
           {
             "name": "flat_type",
             "type": "string",
-            "description": "HDB's flat type. The number counts bedrooms plus the living room, so a 4-room flat has three bedrooms. All types is every flat together.",
+            "description": "HDB's flat type. A 3-room flat has two bedrooms; 4-room and 5-room flats have three. All types is every flat together.",
             "constraints": {
               "required": true,
               "enum": [
@@ -655,7 +655,7 @@
     },
     {
       "name": "four-room-price-by-town",
-      "title": "A typical three-bedroom public flat costs over S$1 million in three Singapore towns, S$530,000 in Jurong West",
+      "title": "A typical 4-room public flat costs over S$1 million in three Singapore towns, S$530,000 in Jurong West",
       "description": "Median resale price of a “4-room” HDB flat (three bedrooms and a living room, about 93 square metres) by town, December 2025 to November 2026. The three towns over S$1 million are the Central Area, Queenstown and Toa Payoh. Age and size differ by town, so this is not like for like. Source: HDB, data.gov.sg.",
       "resources": [
         "by_town"

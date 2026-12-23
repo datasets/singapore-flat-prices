@@ -7,9 +7,9 @@ Updated monthly, once the month's sales are in (see Upkeep).
 ## What stands out
 
 - **Million-dollar flats are no longer rare.** S$1 million is about US$770,000. No flat in these records reached that price before 2012. In 2026 about one sale in 12 did, and Toa Payoh, Queenstown and Bukit Merah made up two-fifths of them.
-- **Prices overall have stopped rising.** The median was S$628,000 in 2025 and S$635,000 in 2026. [HDB's own price index](https://data.gov.sg/datasets/d_14f63e595975691e7c24a27ae4c07c79/view) slipped for four quarters in a row to September 2026, by about 0.6% in all. Million-dollar sales still rose by about 30%.
+- **Prices overall have stopped rising.** [HDB's own price index](https://data.gov.sg/datasets/d_14f63e595975691e7c24a27ae4c07c79/view) slipped for four quarters in a row to September 2026, by about 0.6% in all. The median here edged up from S$628,000 in 2025 to S$635,000 in 2026. Million-dollar sales still rose by about 30%.
 - **Before that came a steep climb.** The median went from S$400,000 in 2019 to S$628,000 in 2025, up by more than half in six years.
-- **Location can double the price.** A typical 4-room flat, which has three bedrooms, costs over S$1 million in the Central Area, Queenstown and Toa Payoh. In Jurong West it is S$530,000.
+- **Prices vary widely by town.** In the year to November 2026 a typical 4-room flat, which has three bedrooms, cost over S$1 million in the Central Area, Queenstown and Toa Payoh. In Jurong West it was S$530,000. Part of the gap is age: the flats sold in Jurong West had far fewer years left on their leases.
 - **Prices have fallen before.** The median dropped by about a quarter between 1997 and 2002, and did not pass its 1997 level again until 2008.
 
 ## Data
@@ -21,7 +21,7 @@ Each file gives the number of sales, the median price, the median price per squa
 - `data/monthly.csv`: one row per month and flat type.
 - `data/yearly.csv`: one row per year, town and flat type.
 
-HDB counts the living room, so a "4-room" flat [has three bedrooms](https://www.mynicehome.gov.sg/get-started/hdb-flat-types-classification-guide/). `partial` is `yes` for a month or year that was not over when the data was downloaded. A median is left blank when it rests on fewer than 10 sales.
+A "4-room" flat [has three bedrooms](https://www.mynicehome.gov.sg/get-started/hdb-flat-types-classification-guide/). `partial` is `yes` for a month or year that was not over when the data was downloaded. A median is left blank when it rests on fewer than 10 sales.
 
 ## Caveats
 
