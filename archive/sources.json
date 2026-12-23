@@ -1,0 +1,51 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets)",
+  "files": [
+    {
+      "name": "1990-1999.csv",
+      "title": "Resale Flat Prices (Based on Approval Date), 1990 - 1999",
+      "page": "https://data.gov.sg/datasets/d_ebc5ab87086db484f88045b47411ebc5/view",
+      "url": "https://api-open.data.gov.sg/v1/public/api/datasets/d_ebc5ab87086db484f88045b47411ebc5/initiate-download",
+      "bytes": 22635623,
+      "rows": 287196,
+      "sha256": "2e064923f41cc96536db04c978901695aa0191022829895cf4ce177e42afad57"
+    },
+    {
+      "name": "2000-2012.csv",
+      "title": "Resale Flat Prices (Based on Approval Date), 2000 - Feb 2012",
+      "page": "https://data.gov.sg/datasets/d_43f493c6c50d54243cc1eab0df142d6a/view",
+      "url": "https://api-open.data.gov.sg/v1/public/api/datasets/d_43f493c6c50d54243cc1eab0df142d6a/initiate-download",
+      "bytes": 29369945,
+      "rows": 369651,
+      "sha256": "5f6a72bd7b9120281863beb1fc4c89aa5f4923f00b0f6c52494c4347363f2c36"
+    },
+    {
+      "name": "2012-2014.csv",
+      "title": "Resale Flat Prices (Based on Registration Date), From Mar 2012 to Dec 2014",
+      "page": "https://data.gov.sg/datasets/d_2d5ff9ea31397b66239f245f57751537/view",
+      "url": "https://api-open.data.gov.sg/v1/public/api/datasets/d_2d5ff9ea31397b66239f245f57751537/initiate-download",
+      "bytes": 4160771,
+      "rows": 52203,
+      "sha256": "6a16e2dc78f70048ec1a522b59a9727581c36e45e02022641c53e755a7657c72"
+    },
+    {
+      "name": "2015-2016.csv",
+      "title": "Resale Flat Prices (Based on Registration Date), From Jan 2015 to Dec 2016",
+      "page": "https://data.gov.sg/datasets/d_ea9ed51da2787afaf8e51f827c304208/view",
+      "url": "https://api-open.data.gov.sg/v1/public/api/datasets/d_ea9ed51da2787afaf8e51f827c304208/initiate-download",
+      "bytes": 3070924,
+      "rows": 37153,
+      "sha256": "4ff7ce4a4f642fb384d2b75a42e75b0477e50005f4aaa9989591a7a92507d185"
+    },
+    {
+      "name": "2017-now.csv",
+      "title": "Resale flat prices based on registration date from Jan-2017 onwards",
+      "page": "https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view",
+      "url": "https://api-open.data.gov.sg/v1/public/api/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/initiate-download",
+      "bytes": 24486897,
+      "rows": 247486,
+      "sha256": "205346598d375902ae27caed59f179bfe4ff685a5a2ff390b9167f1f3fdd5fa2"
+    }
+  ]
+}

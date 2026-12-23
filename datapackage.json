@@ -1,0 +1,785 @@
+{
+  "name": "singapore-flat-prices",
+  "title": "Singapore HDB Resale Flat Prices",
+  "description": "Median resale prices and sales of Singapore's public housing flats, by month, town and flat type since 1990. More than 2,000 sold for S$1 million or more in 2026; in 2017 it was 46.",
+  "keywords": [
+    "singapore hdb resale prices",
+    "hdb resale flat prices",
+    "singapore flat prices",
+    "million dollar hdb flats",
+    "hdb prices by town",
+    "singapore public housing",
+    "singapore house prices",
+    "4-room hdb price",
+    "housing prices"
+  ],
+  "status": "monitored",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "DataHub's compilation and documentation only; the underlying HDB data remains under the Singapore Open Data Licence"
+    }
+  ],
+  "sourceLicenses": [
+    {
+      "name": "Singapore Open Data Licence",
+      "path": "https://data.gov.sg/open-data-licence",
+      "title": "Singapore Open Data Licence version 1.0 (free to use, adapt and share, commercially or not; name the source and link to the licence)",
+      "scope": "All HDB sales data these counts and medians are calculated from"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Housing & Development Board, Resale Flat Prices (data.gov.sg)",
+      "path": "https://data.gov.sg/collections/189/view"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 75,
+    "gate": {
+      "minRows": 37,
+      "key": "year",
+      "maxKeyLoss": 0,
+      "dateField": "year",
+      "resources": {
+        "data/by_town.csv": {
+          "minRows": 27,
+          "key": "town",
+          "maxKeyLoss": 0,
+          "dateField": "to_month"
+        },
+        "data/monthly.csv": {
+          "minRows": 3240,
+          "key": [
+            "month",
+            "flat_type"
+          ],
+          "maxKeyLoss": 0.005,
+          "dateField": "month"
+        },
+        "data/yearly.csv": {
+          "minRows": 5460,
+          "key": [
+            "year",
+            "town",
+            "flat_type"
+          ],
+          "maxKeyLoss": 0.005,
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "path": "data/by_year.csv",
+      "name": "by_year",
+      "title": "Every resale flat sold, one row per year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "sales",
+            "type": "integer",
+            "description": "Number of resale flats sold.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price",
+            "type": "number",
+            "description": "Median resale price, Singapore dollars: half the flats sold for more, half for less. Not adjusted for inflation. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price_per_sqm",
+            "type": "number",
+            "description": "Median price per square metre of floor area, Singapore dollars. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price_4_room",
+            "type": "number",
+            "description": "Median resale price of 4-room flats, the most common type, Singapore dollars.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "sales_1m_or_more",
+            "type": "integer",
+            "description": "Number of flats sold for S$1 million or more.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "share_1m_or_more",
+            "type": "number",
+            "description": "Flats sold for S$1 million or more, % of all sales.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "month_basis",
+            "type": "string",
+            "description": "What the month refers to: the date the sale was approved (to February 2012) or registered (from March 2012).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "partial",
+            "type": "string",
+            "description": "yes if the year was not over when the data was downloaded, otherwise no.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/by_town.csv",
+      "name": "by_town",
+      "title": "Last 12 full months, one row per town",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "town"
+        ],
+        "fields": [
+          {
+            "name": "town",
+            "type": "string",
+            "description": "HDB town, or All towns.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "All towns",
+                "Ang Mo Kio",
+                "Bedok",
+                "Bishan",
+                "Bukit Batok",
+                "Bukit Merah",
+                "Bukit Panjang",
+                "Bukit Timah",
+                "Central Area",
+                "Choa Chu Kang",
+                "Clementi",
+                "Geylang",
+                "Hougang",
+                "Jurong East",
+                "Jurong West",
+                "Kallang/Whampoa",
+                "Lim Chu Kang",
+                "Marine Parade",
+                "Pasir Ris",
+                "Punggol",
+                "Queenstown",
+                "Sembawang",
+                "Sengkang",
+                "Serangoon",
+                "Tampines",
+                "Toa Payoh",
+                "Woodlands",
+                "Yishun"
+              ]
+            }
+          },
+          {
+            "name": "from_month",
+            "type": "yearmonth",
+            "description": "First of the 12 months (YYYY-MM)."
+          },
+          {
+            "name": "to_month",
+            "type": "yearmonth",
+            "description": "Last of the 12 months (YYYY-MM)."
+          },
+          {
+            "name": "sales",
+            "type": "integer",
+            "description": "Number of resale flats sold.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price",
+            "type": "number",
+            "description": "Median resale price, Singapore dollars: half the flats sold for more, half for less. Not adjusted for inflation. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price_per_sqm",
+            "type": "number",
+            "description": "Median price per square metre of floor area, Singapore dollars. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "sales_1m_or_more",
+            "type": "integer",
+            "description": "Number of flats sold for S$1 million or more.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "sales_3_room",
+            "type": "integer",
+            "description": "Number of 3-room flats sold.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price_3_room",
+            "type": "number",
+            "description": "Median price of 3-room flats, Singapore dollars. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "sales_4_room",
+            "type": "integer",
+            "description": "Number of 4-room flats sold.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price_4_room",
+            "type": "number",
+            "description": "Median price of 4-room flats, Singapore dollars. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "sales_5_room",
+            "type": "integer",
+            "description": "Number of 5-room flats sold.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price_5_room",
+            "type": "number",
+            "description": "Median price of 5-room flats, Singapore dollars. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/monthly.csv",
+      "name": "monthly",
+      "title": "One row per month and flat type",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "month",
+          "flat_type"
+        ],
+        "fields": [
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Month (YYYY-MM)."
+          },
+          {
+            "name": "flat_type",
+            "type": "string",
+            "description": "HDB's flat type. The number counts bedrooms plus the living room, so a 4-room flat has three bedrooms. All types is every flat together.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "All types",
+                "1-room",
+                "2-room",
+                "3-room",
+                "4-room",
+                "5-room",
+                "Executive",
+                "Multi-generation"
+              ]
+            }
+          },
+          {
+            "name": "sales",
+            "type": "integer",
+            "description": "Number of resale flats sold.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price",
+            "type": "number",
+            "description": "Median resale price, Singapore dollars: half the flats sold for more, half for less. Not adjusted for inflation. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price_per_sqm",
+            "type": "number",
+            "description": "Median price per square metre of floor area, Singapore dollars. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "sales_1m_or_more",
+            "type": "integer",
+            "description": "Number of flats sold for S$1 million or more.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "month_basis",
+            "type": "string",
+            "description": "What the month refers to: the date the sale was approved (to February 2012) or registered (from March 2012).",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "approval",
+                "registration"
+              ]
+            }
+          },
+          {
+            "name": "partial",
+            "type": "string",
+            "description": "yes if the month was not over when the data was downloaded, otherwise no.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/yearly.csv",
+      "name": "yearly",
+      "title": "One row per year, town and flat type",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "town",
+          "flat_type"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "town",
+            "type": "string",
+            "description": "HDB town, or All towns.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "All towns",
+                "Ang Mo Kio",
+                "Bedok",
+                "Bishan",
+                "Bukit Batok",
+                "Bukit Merah",
+                "Bukit Panjang",
+                "Bukit Timah",
+                "Central Area",
+                "Choa Chu Kang",
+                "Clementi",
+                "Geylang",
+                "Hougang",
+                "Jurong East",
+                "Jurong West",
+                "Kallang/Whampoa",
+                "Lim Chu Kang",
+                "Marine Parade",
+                "Pasir Ris",
+                "Punggol",
+                "Queenstown",
+                "Sembawang",
+                "Sengkang",
+                "Serangoon",
+                "Tampines",
+                "Toa Payoh",
+                "Woodlands",
+                "Yishun"
+              ]
+            }
+          },
+          {
+            "name": "flat_type",
+            "type": "string",
+            "description": "HDB's flat type. The number counts bedrooms plus the living room, so a 4-room flat has three bedrooms. All types is every flat together.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "All types",
+                "1-room",
+                "2-room",
+                "3-room",
+                "4-room",
+                "5-room",
+                "Executive",
+                "Multi-generation"
+              ]
+            }
+          },
+          {
+            "name": "sales",
+            "type": "integer",
+            "description": "Number of resale flats sold.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price",
+            "type": "number",
+            "description": "Median resale price, Singapore dollars: half the flats sold for more, half for less. Not adjusted for inflation. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "median_price_per_sqm",
+            "type": "number",
+            "description": "Median price per square metre of floor area, Singapore dollars. Blank if fewer than 10 sales.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "sales_1m_or_more",
+            "type": "integer",
+            "description": "Number of flats sold for S$1 million or more.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "partial",
+            "type": "string",
+            "description": "yes if the year was not over when the data was downloaded, otherwise no.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "million-dollar-flats",
+      "title": "Over 2,000 public flats in Singapore sold for S$1 million or more in 2026, up from 46 in 2017",
+      "description": "Resale flats sold for S$1 million (about US$770,000) or more, by year, with 2026 counted up to 23 December. There were none before 2012. They are still the exception, at one sale in 12 this year, and the typical flat went for S$635,000. Prices are not adjusted for inflation. Source: HDB, data.gov.sg.",
+      "resources": [
+        "by_year"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "filter": "datum.yr >= 2012"
+          },
+          {
+            "calculate": "toNumber(datum.sales_1m_or_more)",
+            "as": "v"
+          },
+          {
+            "calculate": "toNumber(datum.share_1m_or_more)",
+            "as": "share"
+          },
+          {
+            "calculate": "toNumber(datum.median_price)",
+            "as": "median"
+          },
+          {
+            "calculate": "datum.yr + (datum.partial === 'yes' ? '|so far' : '')",
+            "as": "x"
+          },
+          {
+            "calculate": "format(datum.v, ',')",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "x",
+            "type": "ordinal",
+            "title": null,
+            "axis": {
+              "labelAngle": 0,
+              "ticks": false,
+              "labelPadding": 8,
+              "labelExpr": "split(datum.label, '|')",
+              "labelOverlap": true
+            }
+          },
+          "y": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Flats sold for S$1 million or more",
+            "axis": {
+              "tickCount": 5,
+              "format": ",d"
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.yr === 2017 || datum.partial === 'yes'",
+                  "value": "#111827"
+                },
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "yr",
+                  "type": "ordinal",
+                  "title": "Year"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Sold for S$1 million or more",
+                  "format": ","
+                },
+                {
+                  "field": "share",
+                  "type": "quantitative",
+                  "title": "% of all resale flats",
+                  "format": ".1f"
+                },
+                {
+                  "field": "median",
+                  "type": "quantitative",
+                  "title": "Median price, all flats (S$)",
+                  "format": ","
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "dy": -7,
+              "fontSize": 12,
+              "color": "#4b5563"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "four-room-price-by-town",
+      "title": "A typical three-bedroom public flat costs over S$1 million in three Singapore towns, S$530,000 in Jurong West",
+      "description": "Median resale price of a “4-room” HDB flat (three bedrooms and a living room, about 93 square metres) by town, December 2025 to November 2026. The three towns over S$1 million are the Central Area, Queenstown and Toa Payoh. Age and size differ by town, so this is not like for like. Source: HDB, data.gov.sg.",
+      "resources": [
+        "by_town"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 21
+        },
+        "transform": [
+          {
+            "filter": "isValid(datum.median_price_4_room) && datum.median_price_4_room !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.median_price_4_room)",
+            "as": "v"
+          },
+          {
+            "calculate": "toNumber(datum.sales_4_room)",
+            "as": "n"
+          },
+          {
+            "calculate": "datum.v >= 1e6 ? 'S$' + format(datum.v / 1e6, '.2f') + ' million' : 'S$' + format(datum.v / 1000, ',.0f') + ',000'",
+            "as": "lab"
+          },
+          {
+            "calculate": "datum.town === 'All towns' ? 'All Singapore' : datum.town",
+            "as": "place"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "place",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "v",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false,
+              "labelPadding": 6,
+              "labelLimit": 200
+            }
+          },
+          "x": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Median price of a 4-room flat (S$)",
+            "scale": {
+              "domain": [
+                0,
+                1400000
+              ]
+            },
+            "axis": {
+              "values": [
+                0,
+                250000,
+                500000,
+                750000,
+                1000000,
+                1250000
+              ],
+              "labelExpr": "datum.value === 0 ? '0' : datum.value >= 1e6 ? format(datum.value / 1e6, '~r') + ' million' : format(datum.value, ',')",
+              "grid": false
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "height": {
+                "band": 0.72
+              }
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.town === 'All towns'",
+                  "value": "#111827"
+                },
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "place",
+                  "title": "Town"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Median price, 4-room (S$)",
+                  "format": ","
+                },
+                {
+                  "field": "n",
+                  "type": "quantitative",
+                  "title": "4-room flats sold",
+                  "format": ","
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "fontSize": 12,
+              "color": "#4b5563"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

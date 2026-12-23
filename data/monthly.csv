@@ -1,0 +1,3255 @@
+month,flat_type,sales,median_price,median_price_per_sqm,sales_1m_or_more,month_basis,partial
+1990-01,All types,1507,50000,699,0,approval,no
+1990-01,1-room,9,,,0,approval,no
+1990-01,2-room,38,18950,419,0,approval,no
+1990-01,3-room,890,42000,618,0,approval,no
+1990-01,4-room,335,78000,806,0,approval,no
+1990-01,5-room,187,130000,1076,0,approval,no
+1990-01,Executive,48,182000,1256,0,approval,no
+1990-02,All types,931,53000,702,0,approval,no
+1990-02,1-room,12,7400,258,0,approval,no
+1990-02,2-room,25,17000,378,0,approval,no
+1990-02,3-room,512,45000,640,0,approval,no
+1990-02,4-room,229,80000,838,0,approval,no
+1990-02,5-room,119,128000,1050,0,approval,no
+1990-02,Executive,34,178000,1185,0,approval,no
+1990-03,All types,1150,52000,701,0,approval,no
+1990-03,1-room,3,,,0,approval,no
+1990-03,2-room,36,18350,405,0,approval,no
+1990-03,3-room,652,43000,632,0,approval,no
+1990-03,4-room,270,79250,820,0,approval,no
+1990-03,5-room,151,127000,1007,0,approval,no
+1990-03,Executive,38,183500,1249,0,approval,no
+1990-04,All types,1047,50000,701,0,approval,no
+1990-04,1-room,3,,,0,approval,no
+1990-04,2-room,25,18900,415,0,approval,no
+1990-04,3-room,615,44000,630,0,approval,no
+1990-04,4-room,234,80100,854,0,approval,no
+1990-04,5-room,141,127000,1043,0,approval,no
+1990-04,Executive,29,185000,1250,0,approval,no
+1990-05,All types,778,51250,701,0,approval,no
+1990-05,1-room,6,,,0,approval,no
+1990-05,2-room,25,17000,380,0,approval,no
+1990-05,3-room,432,43000,635,0,approval,no
+1990-05,4-room,197,80000,856,0,approval,no
+1990-05,5-room,89,139000,1092,0,approval,no
+1990-05,Executive,29,187200,1259,0,approval,no
+1990-06,All types,824,50000,701,0,approval,no
+1990-06,1-room,4,,,0,approval,no
+1990-06,2-room,28,19050,469,0,approval,no
+1990-06,3-room,471,43500,632,0,approval,no
+1990-06,4-room,190,81250,854,0,approval,no
+1990-06,5-room,106,131000,1064,0,approval,no
+1990-06,Executive,25,180000,1233,0,approval,no
+1990-07,All types,1405,53000,707,0,approval,no
+1990-07,1-room,10,7300,252,0,approval,no
+1990-07,2-room,34,19000,414,0,approval,no
+1990-07,3-room,786,43000,634,0,approval,no
+1990-07,4-room,339,82000,854,0,approval,no
+1990-07,5-room,189,140000,1111,0,approval,no
+1990-07,Executive,47,180000,1224,0,approval,no
+1990-08,All types,1078,52000,701,0,approval,no
+1990-08,1-room,5,,,0,approval,no
+1990-08,2-room,20,19550,440,0,approval,no
+1990-08,3-room,609,41800,615,0,approval,no
+1990-08,4-room,269,80000,843,0,approval,no
+1990-08,5-room,132,139500,1111,0,approval,no
+1990-08,Executive,43,193000,1295,0,approval,no
+1990-09,All types,865,56700,708,0,approval,no
+1990-09,1-room,3,,,0,approval,no
+1990-09,2-room,30,17650,369,0,approval,no
+1990-09,3-room,460,43000,627,0,approval,no
+1990-09,4-room,215,75000,806,0,approval,no
+1990-09,5-room,125,134500,1099,0,approval,no
+1990-09,Executive,32,190000,1262,0,approval,no
+1990-10,All types,810,57000,731,0,approval,no
+1990-10,1-room,5,,,0,approval,no
+1990-10,2-room,16,18950,412,0,approval,no
+1990-10,3-room,422,45000,639,0,approval,no
+1990-10,4-room,217,82000,867,0,approval,no
+1990-10,5-room,108,128500,1058,0,approval,no
+1990-10,Executive,42,186500,1259,0,approval,no
+1990-11,All types,1090,56000,722,0,approval,no
+1990-11,1-room,8,,,0,approval,no
+1990-11,2-room,27,18900,415,0,approval,no
+1990-11,3-room,579,42500,626,0,approval,no
+1990-11,4-room,297,80000,848,0,approval,no
+1990-11,5-room,151,127000,1053,0,approval,no
+1990-11,Executive,28,186250,1246,0,approval,no
+1990-12,All types,1020,54500,709,0,approval,no
+1990-12,1-room,6,,,0,approval,no
+1990-12,2-room,24,19000,411,0,approval,no
+1990-12,3-room,564,45500,657,0,approval,no
+1990-12,4-room,250,80000,831,0,approval,no
+1990-12,5-room,138,127000,1033,0,approval,no
+1990-12,Executive,38,192500,1289,0,approval,no
+1991-01,All types,1253,57000,725,0,approval,no
+1991-01,1-room,3,,,0,approval,no
+1991-01,2-room,25,19000,415,0,approval,no
+1991-01,3-room,651,45500,657,0,approval,no
+1991-01,4-room,346,80000,850,0,approval,no
+1991-01,5-room,162,130000,1068,0,approval,no
+1991-01,Executive,66,185750,1264,0,approval,no
+1991-02,All types,816,52000,701,0,approval,no
+1991-02,1-room,6,,,0,approval,no
+1991-02,2-room,20,18500,407,0,approval,no
+1991-02,3-room,455,45000,657,0,approval,no
+1991-02,4-room,202,75050,826,0,approval,no
+1991-02,5-room,95,130000,1059,0,approval,no
+1991-02,Executive,38,180000,1216,0,approval,no
+1991-03,All types,854,55000,714,0,approval,no
+1991-03,1-room,4,,,0,approval,no
+1991-03,2-room,14,21000,452,0,approval,no
+1991-03,3-room,463,45500,653,0,approval,no
+1991-03,4-room,220,78500,838,0,approval,no
+1991-03,5-room,96,129000,1063,0,approval,no
+1991-03,Executive,57,180000,1209,0,approval,no
+1991-04,All types,920,52950,712,0,approval,no
+1991-04,1-room,5,,,0,approval,no
+1991-04,2-room,21,19000,463,0,approval,no
+1991-04,3-room,531,45000,661,0,approval,no
+1991-04,4-room,234,80000,826,0,approval,no
+1991-04,5-room,90,127000,1032,0,approval,no
+1991-04,Executive,38,178950,1201,0,approval,no
+1991-04,Multi-generation,1,,,0,approval,no
+1991-05,All types,945,58500,735,0,approval,no
+1991-05,1-room,3,,,0,approval,no
+1991-05,2-room,5,,,0,approval,no
+1991-05,3-room,489,45000,656,0,approval,no
+1991-05,4-room,251,80000,808,0,approval,no
+1991-05,5-room,135,135000,1111,0,approval,no
+1991-05,Executive,62,180000,1211,0,approval,no
+1991-06,All types,836,57350,737,0,approval,no
+1991-06,1-room,4,,,0,approval,no
+1991-06,2-room,7,,,0,approval,no
+1991-06,3-room,435,45000,658,0,approval,no
+1991-06,4-room,220,80000,860,0,approval,no
+1991-06,5-room,123,132000,1083,0,approval,no
+1991-06,Executive,46,188500,1301,0,approval,no
+1991-06,Multi-generation,1,,,0,approval,no
+1991-07,All types,1247,60000,753,0,approval,no
+1991-07,1-room,2,,,0,approval,no
+1991-07,2-room,25,19000,419,0,approval,no
+1991-07,3-room,611,45000,646,0,approval,no
+1991-07,4-room,375,80000,843,0,approval,no
+1991-07,5-room,176,139500,1122,0,approval,no
+1991-07,Executive,58,198900,1333,0,approval,no
+1991-08,All types,1163,57000,743,0,approval,no
+1991-08,1-room,4,,,0,approval,no
+1991-08,2-room,13,19000,415,0,approval,no
+1991-08,3-room,615,45000,662,0,approval,no
+1991-08,4-room,314,80000,847,0,approval,no
+1991-08,5-room,164,138940,1100,0,approval,no
+1991-08,Executive,53,198500,1323,0,approval,no
+1991-09,All types,1206,59000,739,0,approval,no
+1991-09,1-room,2,,,0,approval,no
+1991-09,2-room,23,19000,413,0,approval,no
+1991-09,3-room,608,45000,657,0,approval,no
+1991-09,4-room,322,80000,845,0,approval,no
+1991-09,5-room,179,145000,1176,0,approval,no
+1991-09,Executive,72,196500,1343,0,approval,no
+1991-10,All types,1183,58000,744,0,approval,no
+1991-10,1-room,5,,,0,approval,no
+1991-10,2-room,23,22500,514,0,approval,no
+1991-10,3-room,605,45000,647,0,approval,no
+1991-10,4-room,318,82000,860,0,approval,no
+1991-10,5-room,156,139750,1119,0,approval,no
+1991-10,Executive,76,191000,1301,0,approval,no
+1991-11,All types,1382,55000,710,0,approval,no
+1991-11,1-room,8,,,0,approval,no
+1991-11,2-room,30,18900,412,0,approval,no
+1991-11,3-room,760,45000,657,0,approval,no
+1991-11,4-room,338,80000,832,0,approval,no
+1991-11,5-room,187,140000,1140,0,approval,no
+1991-11,Executive,59,200000,1351,0,approval,no
+1991-12,All types,1050,53000,701,0,approval,no
+1991-12,1-room,5,,,0,approval,no
+1991-12,2-room,27,19000,413,0,approval,no
+1991-12,3-room,599,45000,662,0,approval,no
+1991-12,4-room,265,75000,806,0,approval,no
+1991-12,5-room,122,140000,1139,0,approval,no
+1991-12,Executive,32,192500,1246,0,approval,no
+1992-01,All types,1202,56750,742,0,approval,no
+1992-01,1-room,9,,,0,approval,no
+1992-01,2-room,20,20250,452,0,approval,no
+1992-01,3-room,645,45500,662,0,approval,no
+1992-01,4-room,317,80000,854,0,approval,no
+1992-01,5-room,145,138800,1111,0,approval,no
+1992-01,Executive,66,195750,1297,0,approval,no
+1992-02,All types,954,58000,756,0,approval,no
+1992-02,1-room,7,,,0,approval,no
+1992-02,2-room,25,19000,433,0,approval,no
+1992-02,3-room,479,46700,682,0,approval,no
+1992-02,4-room,264,80000,842,0,approval,no
+1992-02,5-room,124,135000,1049,0,approval,no
+1992-02,Executive,55,200000,1399,0,approval,no
+1992-03,All types,1113,61000,777,0,approval,no
+1992-03,1-room,2,,,0,approval,no
+1992-03,2-room,20,19750,444,0,approval,no
+1992-03,3-room,556,46000,678,0,approval,no
+1992-03,4-room,297,82000,857,0,approval,no
+1992-03,5-room,165,142000,1160,0,approval,no
+1992-03,Executive,73,200000,1370,0,approval,no
+1992-04,All types,1067,62300,774,0,approval,no
+1992-04,1-room,1,,,0,approval,no
+1992-04,2-room,23,16000,375,0,approval,no
+1992-04,3-room,526,47000,676,0,approval,no
+1992-04,4-room,293,86000,879,0,approval,no
+1992-04,5-room,168,150000,1196,0,approval,no
+1992-04,Executive,56,206000,1405,0,approval,no
+1992-05,All types,1140,65000,785,0,approval,no
+1992-05,1-room,3,,,0,approval,no
+1992-05,2-room,19,22000,522,0,approval,no
+1992-05,3-room,532,46700,683,0,approval,no
+1992-05,4-room,336,88000,881,0,approval,no
+1992-05,5-room,176,147500,1186,0,approval,no
+1992-05,Executive,74,205500,1395,0,approval,no
+1992-06,All types,1059,62000,783,0,approval,no
+1992-06,1-room,4,,,0,approval,no
+1992-06,2-room,27,20000,476,0,approval,no
+1992-06,3-room,531,47000,691,0,approval,no
+1992-06,4-room,288,85000,870,0,approval,no
+1992-06,5-room,146,150000,1229,0,approval,no
+1992-06,Executive,62,206500,1397,0,approval,no
+1992-06,Multi-generation,1,,,0,approval,no
+1992-07,All types,1294,68000,825,0,approval,no
+1992-07,1-room,5,,,0,approval,no
+1992-07,2-room,25,21400,450,0,approval,no
+1992-07,3-room,606,47000,691,0,approval,no
+1992-07,4-room,398,89550,942,0,approval,no
+1992-07,5-room,185,150000,1240,0,approval,no
+1992-07,Executive,74,220000,1456,0,approval,no
+1992-07,Multi-generation,1,,,0,approval,no
+1992-08,All types,1254,68000,846,0,approval,no
+1992-08,1-room,4,,,0,approval,no
+1992-08,2-room,25,21500,475,0,approval,no
+1992-08,3-room,585,47000,697,0,approval,no
+1992-08,4-room,364,89500,945,0,approval,no
+1992-08,5-room,202,164500,1324,0,approval,no
+1992-08,Executive,72,223500,1502,0,approval,no
+1992-08,Multi-generation,2,,,0,approval,no
+1992-09,All types,1396,64000,826,0,approval,no
+1992-09,1-room,4,,,0,approval,no
+1992-09,2-room,36,20000,462,0,approval,no
+1992-09,3-room,710,47000,701,0,approval,no
+1992-09,4-room,370,89500,952,0,approval,no
+1992-09,5-room,190,160000,1306,0,approval,no
+1992-09,Executive,80,221000,1505,0,approval,no
+1992-09,Multi-generation,6,,,0,approval,no
+1992-10,All types,1353,68000,847,0,approval,no
+1992-10,1-room,5,,,0,approval,no
+1992-10,2-room,26,20000,465,0,approval,no
+1992-10,3-room,658,47250,701,0,approval,no
+1992-10,4-room,394,91000,989,0,approval,no
+1992-10,5-room,185,165000,1347,0,approval,no
+1992-10,Executive,77,230000,1538,0,approval,no
+1992-10,Multi-generation,8,,,0,approval,no
+1992-11,All types,1376,68000,857,0,approval,no
+1992-11,1-room,3,,,0,approval,no
+1992-11,2-room,23,22200,500,0,approval,no
+1992-11,3-room,690,47750,701,0,approval,no
+1992-11,4-room,411,93000,988,0,approval,no
+1992-11,5-room,174,162000,1311,0,approval,no
+1992-11,Executive,72,221885,1529,0,approval,no
+1992-11,Multi-generation,3,,,0,approval,no
+1992-12,All types,1295,68000,853,0,approval,no
+1992-12,1-room,2,,,0,approval,no
+1992-12,2-room,19,26000,556,0,approval,no
+1992-12,3-room,625,48000,701,0,approval,no
+1992-12,4-room,412,90500,978,0,approval,no
+1992-12,5-room,164,163500,1308,0,approval,no
+1992-12,Executive,72,234900,1582,0,approval,no
+1992-12,Multi-generation,1,,,0,approval,no
+1993-01,All types,1142,67750,872,0,approval,no
+1993-01,1-room,4,,,0,approval,no
+1993-01,2-room,24,19000,456,0,approval,no
+1993-01,3-room,565,50000,709,0,approval,no
+1993-01,4-room,331,93000,989,0,approval,no
+1993-01,5-room,161,165000,1321,0,approval,no
+1993-01,Executive,55,234000,1558,0,approval,no
+1993-01,Multi-generation,2,,,0,approval,no
+1993-02,All types,1138,66500,847,0,approval,no
+1993-02,1-room,5,,,0,approval,no
+1993-02,2-room,20,28900,622,0,approval,no
+1993-02,3-room,574,47000,701,0,approval,no
+1993-02,4-room,322,93000,1010,0,approval,no
+1993-02,5-room,156,166250,1323,0,approval,no
+1993-02,Executive,58,230250,1559,0,approval,no
+1993-02,Multi-generation,3,,,0,approval,no
+1993-03,All types,1113,72000,908,0,approval,no
+1993-03,1-room,1,,,0,approval,no
+1993-03,2-room,20,21410,505,0,approval,no
+1993-03,3-room,533,50000,735,0,approval,no
+1993-03,4-room,353,96000,1024,0,approval,no
+1993-03,5-room,135,175000,1413,0,approval,no
+1993-03,Executive,69,234000,1588,0,approval,no
+1993-03,Multi-generation,2,,,0,approval,no
+1993-04,All types,1055,72000,902,0,approval,no
+1993-04,1-room,2,,,0,approval,no
+1993-04,2-room,20,19500,415,0,approval,no
+1993-04,3-room,504,50000,712,0,approval,no
+1993-04,4-room,300,100000,1036,0,approval,no
+1993-04,5-room,170,178900,1418,0,approval,no
+1993-04,Executive,56,239000,1629,0,approval,no
+1993-04,Multi-generation,3,,,0,approval,no
+1993-05,All types,1149,100000,1124,0,approval,no
+1993-05,1-room,3,,,0,approval,no
+1993-05,2-room,10,29000,651,0,approval,no
+1993-05,3-room,447,58800,881,0,approval,no
+1993-05,4-room,383,115000,1194,0,approval,no
+1993-05,5-room,196,186500,1500,0,approval,no
+1993-05,Executive,102,256000,1761,0,approval,no
+1993-05,Multi-generation,8,,,0,approval,no
+1993-06,All types,1223,107000,1204,0,approval,no
+1993-06,2-room,19,31000,717,0,approval,no
+1993-06,3-room,493,65000,970,0,approval,no
+1993-06,4-room,362,120000,1298,0,approval,no
+1993-06,5-room,236,195750,1593,0,approval,no
+1993-06,Executive,104,265000,1801,0,approval,no
+1993-06,Multi-generation,9,,,0,approval,no
+1993-07,All types,1431,115000,1306,0,approval,no
+1993-07,1-room,5,,,0,approval,no
+1993-07,2-room,29,33000,688,0,approval,no
+1993-07,3-room,585,74000,1075,0,approval,no
+1993-07,4-room,412,130000,1380,0,approval,no
+1993-07,5-room,258,220000,1755,0,approval,no
+1993-07,Executive,136,275500,1881,0,approval,no
+1993-07,Multi-generation,6,,,0,approval,no
+1993-08,All types,1488,121000,1369,0,approval,no
+1993-08,1-room,2,,,0,approval,no
+1993-08,2-room,31,40000,889,0,approval,no
+1993-08,3-room,630,75000,1098,0,approval,no
+1993-08,4-room,434,140000,1481,0,approval,no
+1993-08,5-room,258,232000,1885,0,approval,no
+1993-08,Executive,127,300000,2055,0,approval,no
+1993-08,Multi-generation,6,,,0,approval,no
+1993-09,All types,1740,128000,1416,0,approval,no
+1993-09,1-room,4,,,0,approval,no
+1993-09,2-room,36,38250,876,0,approval,no
+1993-09,3-room,688,79000,1154,0,approval,no
+1993-09,4-room,550,145000,1522,0,approval,no
+1993-09,5-room,289,240000,1955,0,approval,no
+1993-09,Executive,169,317000,2134,0,approval,no
+1993-09,Multi-generation,4,,,0,approval,no
+1993-10,All types,1823,133000,1537,0,approval,no
+1993-10,1-room,6,,,0,approval,no
+1993-10,2-room,40,42000,916,0,approval,no
+1993-10,3-room,781,85000,1239,0,approval,no
+1993-10,4-room,552,160000,1650,0,approval,no
+1993-10,5-room,304,255500,2066,0,approval,no
+1993-10,Executive,139,332000,2260,0,approval,no
+1993-10,Multi-generation,1,,,0,approval,no
+1993-11,All types,2526,130000,1538,0,approval,no
+1993-11,1-room,9,,,0,approval,no
+1993-11,2-room,49,41000,927,0,approval,no
+1993-11,3-room,1102,85500,1252,0,approval,no
+1993-11,4-room,745,160000,1667,0,approval,no
+1993-11,5-room,414,260000,2107,0,approval,no
+1993-11,Executive,204,337000,2271,0,approval,no
+1993-11,Multi-generation,3,,,0,approval,no
+1993-12,All types,2288,138000,1548,0,approval,no
+1993-12,1-room,11,20000,645,0,approval,no
+1993-12,2-room,55,41000,938,0,approval,no
+1993-12,3-room,962,85000,1269,0,approval,no
+1993-12,4-room,686,165000,1667,0,approval,no
+1993-12,5-room,396,260000,2131,0,approval,no
+1993-12,Executive,175,335000,2274,0,approval,no
+1993-12,Multi-generation,3,,,0,approval,no
+1994-01,All types,2674,130000,1538,0,approval,no
+1994-01,1-room,9,,,0,approval,no
+1994-01,2-room,56,40000,890,0,approval,no
+1994-01,3-room,1210,87000,1270,0,approval,no
+1994-01,4-room,765,163000,1683,0,approval,no
+1994-01,5-room,461,260000,2121,0,approval,no
+1994-01,Executive,165,340000,2329,0,approval,no
+1994-01,Multi-generation,8,,,0,approval,no
+1994-02,All types,2535,140000,1573,0,approval,no
+1994-02,1-room,12,18000,621,0,approval,no
+1994-02,2-room,42,40000,931,0,approval,no
+1994-02,3-room,1089,86000,1269,0,approval,no
+1994-02,4-room,773,165000,1699,0,approval,no
+1994-02,5-room,410,262000,2128,0,approval,no
+1994-02,Executive,207,345000,2331,0,approval,no
+1994-02,Multi-generation,2,,,0,approval,no
+1994-03,All types,2791,147500,1619,0,approval,no
+1994-03,1-room,2,,,0,approval,no
+1994-03,2-room,48,42000,966,0,approval,no
+1994-03,3-room,1172,88000,1284,0,approval,no
+1994-03,4-room,845,165000,1714,0,approval,no
+1994-03,5-room,481,265000,2159,0,approval,no
+1994-03,Executive,239,355000,2384,0,approval,no
+1994-03,Multi-generation,4,,,0,approval,no
+1994-04,All types,2425,140000,1613,0,approval,no
+1994-04,1-room,3,,,0,approval,no
+1994-04,2-room,43,43000,962,0,approval,no
+1994-04,3-room,1070,90000,1306,0,approval,no
+1994-04,4-room,708,170000,1747,0,approval,no
+1994-04,5-room,414,273000,2204,0,approval,no
+1994-04,Executive,184,355000,2415,0,approval,no
+1994-04,Multi-generation,3,,,0,approval,no
+1994-05,All types,1905,152000,1667,0,approval,no
+1994-05,1-room,10,22000,759,0,approval,no
+1994-05,2-room,22,42000,956,0,approval,no
+1994-05,3-room,788,90000,1341,0,approval,no
+1994-05,4-room,600,172000,1779,0,approval,no
+1994-05,5-room,331,270000,2179,0,approval,no
+1994-05,Executive,152,360000,2430,0,approval,no
+1994-05,Multi-generation,2,,,0,approval,no
+1994-06,All types,2158,155000,1691,0,approval,no
+1994-06,1-room,9,,,0,approval,no
+1994-06,2-room,29,46000,1000,0,approval,no
+1994-06,3-room,897,91000,1346,0,approval,no
+1994-06,4-room,682,175000,1786,0,approval,no
+1994-06,5-room,371,283000,2273,0,approval,no
+1994-06,Executive,168,368000,2483,0,approval,no
+1994-06,Multi-generation,2,,,0,approval,no
+1994-07,All types,2153,154000,1687,0,approval,no
+1994-07,1-room,14,28000,903,0,approval,no
+1994-07,2-room,28,45000,1012,0,approval,no
+1994-07,3-room,922,92000,1349,0,approval,no
+1994-07,4-room,680,175000,1810,0,approval,no
+1994-07,5-room,351,280000,2258,0,approval,no
+1994-07,Executive,152,382500,2594,0,approval,no
+1994-07,Multi-generation,6,,,0,approval,no
+1994-08,All types,2049,160000,1738,0,approval,no
+1994-08,1-room,4,,,0,approval,no
+1994-08,2-room,34,46750,1108,0,approval,no
+1994-08,3-room,817,94000,1373,0,approval,no
+1994-08,4-room,654,178000,1837,0,approval,no
+1994-08,5-room,378,285000,2320,0,approval,no
+1994-08,Executive,159,378000,2586,0,approval,no
+1994-08,Multi-generation,3,,,0,approval,no
+1994-09,All types,1838,163000,1753,0,approval,no
+1994-09,2-room,24,48500,1082,0,approval,no
+1994-09,3-room,712,95000,1400,0,approval,no
+1994-09,4-room,642,175500,1828,0,approval,no
+1994-09,5-room,330,291000,2358,0,approval,no
+1994-09,Executive,129,381000,2584,0,approval,no
+1994-09,Multi-generation,1,,,0,approval,no
+1994-10,All types,1778,165000,1786,0,approval,no
+1994-10,1-room,4,,,0,approval,no
+1994-10,2-room,29,45000,1000,0,approval,no
+1994-10,3-room,679,98000,1418,0,approval,no
+1994-10,4-room,591,180000,1857,0,approval,no
+1994-10,5-room,340,293000,2384,0,approval,no
+1994-10,Executive,135,385000,2603,0,approval,no
+1994-11,All types,1827,168000,1781,0,approval,no
+1994-11,1-room,5,,,0,approval,no
+1994-11,2-room,28,47000,1055,0,approval,no
+1994-11,3-room,720,98000,1424,0,approval,no
+1994-11,4-room,611,183000,1867,0,approval,no
+1994-11,5-room,340,288000,2341,0,approval,no
+1994-11,Executive,120,370000,2500,0,approval,no
+1994-11,Multi-generation,3,,,0,approval,no
+1994-12,All types,2240,163000,1769,0,approval,no
+1994-12,1-room,9,,,0,approval,no
+1994-12,2-room,35,48000,1065,0,approval,no
+1994-12,3-room,892,98000,1427,0,approval,no
+1994-12,4-room,767,180000,1859,0,approval,no
+1994-12,5-room,372,297500,2397,0,approval,no
+1994-12,Executive,162,391000,2671,0,approval,no
+1994-12,Multi-generation,3,,,0,approval,no
+1995-01,All types,2095,161000,1769,0,approval,no
+1995-01,1-room,4,,,0,approval,no
+1995-01,2-room,47,45000,1024,0,approval,no
+1995-01,3-room,851,100000,1438,0,approval,no
+1995-01,4-room,706,183000,1900,0,approval,no
+1995-01,5-room,357,300000,2459,0,approval,no
+1995-01,Executive,125,400000,2682,0,approval,no
+1995-01,Multi-generation,5,,,0,approval,no
+1995-02,All types,1509,168000,1797,0,approval,no
+1995-02,1-room,6,,,0,approval,no
+1995-02,2-room,28,51500,1114,0,approval,no
+1995-02,3-room,574,100000,1458,0,approval,no
+1995-02,4-room,532,183000,1893,0,approval,no
+1995-02,5-room,258,300500,2462,0,approval,no
+1995-02,Executive,107,390000,2604,0,approval,no
+1995-02,Multi-generation,4,,,0,approval,no
+1995-03,All types,1813,170000,1838,0,approval,no
+1995-03,1-room,6,,,0,approval,no
+1995-03,2-room,31,54000,1202,0,approval,no
+1995-03,3-room,731,103500,1521,0,approval,no
+1995-03,4-room,615,186000,1952,0,approval,no
+1995-03,5-room,297,306800,2484,0,approval,no
+1995-03,Executive,133,390000,2635,0,approval,no
+1995-04,All types,1641,174000,1912,0,approval,no
+1995-04,1-room,3,,,0,approval,no
+1995-04,2-room,33,55000,1250,0,approval,no
+1995-04,3-room,653,110000,1615,0,approval,no
+1995-04,4-room,579,198000,2043,0,approval,no
+1995-04,5-room,261,310000,2545,0,approval,no
+1995-04,Executive,108,416500,2805,0,approval,no
+1995-04,Multi-generation,4,,,0,approval,no
+1995-05,All types,1680,190000,2030,0,approval,no
+1995-05,1-room,6,,,0,approval,no
+1995-05,2-room,19,57000,1279,0,approval,no
+1995-05,3-room,641,116000,1689,0,approval,no
+1995-05,4-room,598,205000,2135,0,approval,no
+1995-05,5-room,296,325000,2624,0,approval,no
+1995-05,Executive,119,420000,2817,0,approval,no
+1995-05,Multi-generation,1,,,0,approval,no
+1995-06,All types,1911,184000,2039,0,approval,no
+1995-06,1-room,5,,,0,approval,no
+1995-06,2-room,37,60000,1333,0,approval,no
+1995-06,3-room,783,118000,1715,0,approval,no
+1995-06,4-room,678,208000,2179,0,approval,no
+1995-06,5-room,308,327500,2656,0,approval,no
+1995-06,Executive,97,425000,2901,0,approval,no
+1995-06,Multi-generation,3,,,0,approval,no
+1995-07,All types,2324,190000,2110,0,approval,no
+1995-07,1-room,5,,,0,approval,no
+1995-07,2-room,33,58000,1304,0,approval,no
+1995-07,3-room,934,120000,1755,0,approval,no
+1995-07,4-room,774,215000,2212,0,approval,no
+1995-07,5-room,406,330000,2686,0,approval,no
+1995-07,Executive,168,445000,2986,0,approval,no
+1995-07,Multi-generation,4,,,0,approval,no
+1995-08,All types,2483,200000,2162,0,approval,no
+1995-08,1-room,8,,,0,approval,no
+1995-08,2-room,37,60000,1341,0,approval,no
+1995-08,3-room,956,120000,1765,0,approval,no
+1995-08,4-room,871,222000,2282,0,approval,no
+1995-08,5-room,435,338000,2727,0,approval,no
+1995-08,Executive,175,443000,3014,0,approval,no
+1995-08,Multi-generation,1,,,0,approval,no
+1995-09,All types,2554,198500,2164,0,approval,no
+1995-09,1-room,3,,,0,approval,no
+1995-09,2-room,45,63000,1440,0,approval,no
+1995-09,3-room,1006,124000,1822,0,approval,no
+1995-09,4-room,900,220000,2297,0,approval,no
+1995-09,5-room,427,345000,2810,0,approval,no
+1995-09,Executive,172,450500,3075,0,approval,no
+1995-09,Multi-generation,1,,,0,approval,no
+1995-10,All types,3025,205000,2222,0,approval,no
+1995-10,1-room,11,36000,1241,0,approval,no
+1995-10,2-room,37,64000,1444,0,approval,no
+1995-10,3-room,1181,128000,1875,0,approval,no
+1995-10,4-room,1094,228000,2349,0,approval,no
+1995-10,5-room,487,350000,2835,0,approval,no
+1995-10,Executive,214,465000,3125,0,approval,no
+1995-10,Multi-generation,1,,,0,approval,no
+1995-11,All types,3164,210000,2276,0,approval,no
+1995-11,1-room,13,40000,1290,0,approval,no
+1995-11,2-room,51,64000,1411,0,approval,no
+1995-11,3-room,1234,132000,1940,0,approval,no
+1995-11,4-room,1143,235000,2404,0,approval,no
+1995-11,5-room,535,362000,2950,0,approval,no
+1995-11,Executive,185,470000,3169,0,approval,no
+1995-11,Multi-generation,3,,,0,approval,no
+1995-12,All types,3090,215250,2333,0,approval,no
+1995-12,1-room,9,,,0,approval,no
+1995-12,2-room,41,65500,1467,0,approval,no
+1995-12,3-room,1225,137000,2000,0,approval,no
+1995-12,4-room,1108,240000,2474,0,approval,no
+1995-12,5-room,516,365600,2975,0,approval,no
+1995-12,Executive,191,478000,3260,0,approval,no
+1996-01,All types,3304,220500,2404,0,approval,no
+1996-01,1-room,8,,,0,approval,no
+1996-01,2-room,51,72000,1522,0,approval,no
+1996-01,3-room,1290,140000,2060,0,approval,no
+1996-01,4-room,1195,248000,2550,0,approval,no
+1996-01,5-room,547,380000,3074,0,approval,no
+1996-01,Executive,207,500000,3356,0,approval,no
+1996-01,Multi-generation,6,,,0,approval,no
+1996-02,All types,2313,225000,2471,0,approval,no
+1996-02,1-room,8,,,0,approval,no
+1996-02,2-room,37,69000,1565,0,approval,no
+1996-02,3-room,922,145000,2127,0,approval,no
+1996-02,4-room,829,252000,2619,0,approval,no
+1996-02,5-room,340,386500,3133,0,approval,no
+1996-02,Executive,171,518000,3469,0,approval,no
+1996-02,Multi-generation,6,,,0,approval,no
+1996-03,All types,2961,235000,2525,0,approval,no
+1996-03,1-room,7,,,0,approval,no
+1996-03,2-room,44,71000,1582,0,approval,no
+1996-03,3-room,1168,150000,2189,0,approval,no
+1996-03,4-room,1073,260000,2692,0,approval,no
+1996-03,5-room,475,398000,3238,0,approval,no
+1996-03,Executive,190,525000,3542,0,approval,no
+1996-03,Multi-generation,4,,,0,approval,no
+1996-04,All types,2518,236000,2629,0,approval,no
+1996-04,1-room,8,,,0,approval,no
+1996-04,2-room,44,74000,1699,0,approval,no
+1996-04,3-room,1049,155000,2278,0,approval,no
+1996-04,4-room,858,270000,2821,0,approval,no
+1996-04,5-room,376,415000,3388,0,approval,no
+1996-04,Executive,180,550000,3685,0,approval,no
+1996-04,Multi-generation,3,,,0,approval,no
+1996-05,All types,2812,240000,2712,0,approval,no
+1996-05,1-room,11,48000,1548,0,approval,no
+1996-05,2-room,53,80000,1739,0,approval,no
+1996-05,3-room,1192,162000,2389,0,approval,no
+1996-05,4-room,972,280000,2913,0,approval,no
+1996-05,5-room,386,426500,3482,0,approval,no
+1996-05,Executive,192,570000,3816,0,approval,no
+1996-05,Multi-generation,6,,,0,approval,no
+1996-06,All types,2928,250000,2857,0,approval,no
+1996-06,1-room,8,,,0,approval,no
+1996-06,2-room,53,82000,1848,0,approval,no
+1996-06,3-room,1250,170000,2508,0,approval,no
+1996-06,4-room,1009,298000,3095,0,approval,no
+1996-06,5-room,422,440000,3571,0,approval,no
+1996-06,Executive,186,590000,4014,0,approval,no
+1996-07,All types,3095,270000,2985,0,approval,no
+1996-07,1-room,8,,,0,approval,no
+1996-07,2-room,52,87000,1893,0,approval,no
+1996-07,3-room,1250,176000,2609,0,approval,no
+1996-07,4-room,1128,308000,3193,0,approval,no
+1996-07,5-room,466,460000,3713,0,approval,no
+1996-07,Executive,187,591000,3988,0,approval,no
+1996-07,Multi-generation,4,,,0,approval,no
+1996-08,All types,3073,268000,3048,0,approval,no
+1996-08,1-room,6,,,0,approval,no
+1996-08,2-room,50,90000,2005,0,approval,no
+1996-08,3-room,1326,181000,2687,0,approval,no
+1996-08,4-room,1037,315000,3286,0,approval,no
+1996-08,5-room,462,468000,3776,0,approval,no
+1996-08,Executive,190,610000,4086,0,approval,no
+1996-08,Multi-generation,2,,,0,approval,no
+1996-09,All types,2818,264250,3059,0,approval,no
+1996-09,1-room,10,57500,1951,0,approval,no
+1996-09,2-room,44,90000,2011,0,approval,no
+1996-09,3-room,1246,185400,2755,0,approval,no
+1996-09,4-room,994,320000,3332,0,approval,no
+1996-09,5-room,372,475000,3814,0,approval,no
+1996-09,Executive,147,605000,4100,0,approval,no
+1996-09,Multi-generation,5,,,0,approval,no
+1996-10,All types,3501,263000,3071,0,approval,no
+1996-10,1-room,17,62000,2069,0,approval,no
+1996-10,2-room,73,95000,2089,0,approval,no
+1996-10,3-room,1527,190000,2767,0,approval,no
+1996-10,4-room,1238,320000,3317,0,approval,no
+1996-10,5-room,447,475000,3814,0,approval,no
+1996-10,Executive,196,605000,4101,0,approval,no
+1996-10,Multi-generation,3,,,0,approval,no
+1996-11,All types,2817,272000,3133,0,approval,no
+1996-11,1-room,10,62500,2081,0,approval,no
+1996-11,2-room,53,98000,2222,0,approval,no
+1996-11,3-room,1187,193000,2836,0,approval,no
+1996-11,4-room,1009,320000,3302,0,approval,no
+1996-11,5-room,386,470000,3789,0,approval,no
+1996-11,Executive,166,610000,4090,0,approval,no
+1996-11,Multi-generation,6,,,0,approval,no
+1996-12,All types,2779,280000,3123,0,approval,no
+1996-12,1-room,9,,,0,approval,no
+1996-12,2-room,50,97500,2161,0,approval,no
+1996-12,3-room,1142,195000,2838,0,approval,no
+1996-12,4-room,1022,320000,3301,0,approval,no
+1996-12,5-room,390,460000,3721,0,approval,no
+1996-12,Executive,165,608000,4094,0,approval,no
+1996-12,Multi-generation,1,,,0,approval,no
+1997-01,All types,2540,290000,3156,0,approval,no
+1997-01,1-room,11,65000,2241,0,approval,no
+1997-01,2-room,49,102000,2283,0,approval,no
+1997-01,3-room,940,196000,2868,0,approval,no
+1997-01,4-room,986,316000,3253,0,approval,no
+1997-01,5-room,396,465000,3770,0,approval,no
+1997-01,Executive,154,591500,4013,0,approval,no
+1997-01,Multi-generation,4,,,0,approval,no
+1997-02,All types,2186,298000,3152,0,approval,no
+1997-02,1-room,11,68000,2241,0,approval,no
+1997-02,2-room,33,107000,2378,0,approval,no
+1997-02,3-room,785,200000,2877,0,approval,no
+1997-02,4-room,882,315000,3250,0,approval,no
+1997-02,5-room,351,455000,3713,0,approval,no
+1997-02,Executive,122,593500,3966,0,approval,no
+1997-02,Multi-generation,2,,,0,approval,no
+1997-03,All types,2654,298000,3164,0,approval,no
+1997-03,1-room,18,72000,2451,0,approval,no
+1997-03,2-room,35,105000,2462,0,approval,no
+1997-03,3-room,948,200000,2884,0,approval,no
+1997-03,4-room,1078,315000,3238,0,approval,no
+1997-03,5-room,403,453000,3672,0,approval,no
+1997-03,Executive,170,590000,4000,0,approval,no
+1997-03,Multi-generation,2,,,0,approval,no
+1997-04,All types,2871,300000,3163,0,approval,no
+1997-04,1-room,19,66000,2258,0,approval,no
+1997-04,2-room,45,110000,2391,0,approval,no
+1997-04,3-room,984,200000,2899,0,approval,no
+1997-04,4-room,1123,310000,3200,0,approval,no
+1997-04,5-room,487,453000,3659,0,approval,no
+1997-04,Executive,210,575000,3872,0,approval,no
+1997-04,Multi-generation,3,,,0,approval,no
+1997-05,All types,3217,300000,3173,0,approval,no
+1997-05,1-room,7,,,0,approval,no
+1997-05,2-room,61,106000,2300,0,approval,no
+1997-05,3-room,1088,200000,2922,0,approval,no
+1997-05,4-room,1260,313750,3207,0,approval,no
+1997-05,5-room,553,445000,3597,0,approval,no
+1997-05,Executive,245,580000,3919,0,approval,no
+1997-05,Multi-generation,3,,,0,approval,no
+1997-06,All types,2808,308000,3179,0,approval,no
+1997-06,1-room,6,,,0,approval,no
+1997-06,2-room,42,112000,2484,0,approval,no
+1997-06,3-room,860,200000,2917,0,approval,no
+1997-06,4-room,1090,312500,3178,0,approval,no
+1997-06,5-room,532,438500,3524,0,approval,no
+1997-06,Executive,274,570000,3850,0,approval,no
+1997-06,Multi-generation,4,,,0,approval,no
+1997-07,All types,2906,296000,3125,0,approval,no
+1997-07,1-room,11,63000,2129,0,approval,no
+1997-07,2-room,54,106500,2347,0,approval,no
+1997-07,3-room,912,200000,2903,0,approval,no
+1997-07,4-room,1171,304000,3132,0,approval,no
+1997-07,5-room,512,439000,3512,0,approval,no
+1997-07,Executive,240,560000,3820,0,approval,no
+1997-07,Multi-generation,6,,,0,approval,no
+1997-08,All types,2556,287000,3088,0,approval,no
+1997-08,1-room,8,,,0,approval,no
+1997-08,2-room,63,113000,2347,0,approval,no
+1997-08,3-room,812,196000,2849,0,approval,no
+1997-08,4-room,1001,298000,3095,0,approval,no
+1997-08,5-room,475,433000,3482,0,approval,no
+1997-08,Executive,193,567000,3804,0,approval,no
+1997-08,Multi-generation,4,,,0,approval,no
+1997-09,All types,2399,290500,3043,0,approval,no
+1997-09,1-room,7,,,0,approval,no
+1997-09,2-room,30,115000,2578,0,approval,no
+1997-09,3-room,745,190000,2761,0,approval,no
+1997-09,4-room,922,295000,3025,0,approval,no
+1997-09,5-room,484,428000,3457,0,approval,no
+1997-09,Executive,208,561000,3799,0,approval,no
+1997-09,Multi-generation,3,,,0,approval,no
+1997-10,All types,2738,282000,3000,0,approval,no
+1997-10,1-room,9,,,0,approval,no
+1997-10,2-room,39,114000,2479,0,approval,no
+1997-10,3-room,899,187000,2699,0,approval,no
+1997-10,4-room,1060,291500,3010,0,approval,no
+1997-10,5-room,508,420500,3402,0,approval,no
+1997-10,Executive,222,551000,3725,0,approval,no
+1997-10,Multi-generation,1,,,0,approval,no
+1997-11,All types,2176,276000,2942,0,approval,no
+1997-11,1-room,2,,,0,approval,no
+1997-11,2-room,23,100000,2125,0,approval,no
+1997-11,3-room,738,180000,2614,0,approval,no
+1997-11,4-room,851,287000,2978,0,approval,no
+1997-11,5-room,383,413000,3336,0,approval,no
+1997-11,Executive,177,540000,3688,0,approval,no
+1997-11,Multi-generation,2,,,0,approval,no
+1997-12,All types,2708,263000,2856,0,approval,no
+1997-12,1-room,3,,,0,approval,no
+1997-12,2-room,37,100000,2283,0,approval,no
+1997-12,3-room,989,178000,2569,0,approval,no
+1997-12,4-room,1026,280000,2908,0,approval,no
+1997-12,5-room,438,410000,3299,0,approval,no
+1997-12,Executive,212,526000,3578,0,approval,no
+1997-12,Multi-generation,3,,,0,approval,no
+1998-01,All types,2932,265000,2788,0,approval,no
+1998-01,1-room,4,,,0,approval,no
+1998-01,2-room,29,95000,2000,0,approval,no
+1998-01,3-room,1040,174000,2497,0,approval,no
+1998-01,4-room,1120,278000,2820,0,approval,no
+1998-01,5-room,504,400000,3251,0,approval,no
+1998-01,Executive,234,520000,3552,0,approval,no
+1998-01,Multi-generation,1,,,0,approval,no
+1998-02,All types,3490,258000,2761,0,approval,no
+1998-02,2-room,31,93000,2146,0,approval,no
+1998-02,3-room,1267,168000,2473,0,approval,no
+1998-02,4-room,1316,272000,2796,0,approval,no
+1998-02,5-room,583,395000,3182,0,approval,no
+1998-02,Executive,290,505000,3450,0,approval,no
+1998-02,Multi-generation,3,,,0,approval,no
+1998-03,All types,3695,252000,2672,0,approval,no
+1998-03,1-room,4,,,0,approval,no
+1998-03,2-room,41,84000,1891,0,approval,no
+1998-03,3-room,1300,163000,2385,0,approval,no
+1998-03,4-room,1380,265000,2724,0,approval,no
+1998-03,5-room,648,387000,3105,0,approval,no
+1998-03,Executive,321,490000,3345,0,approval,no
+1998-03,Multi-generation,1,,,0,approval,no
+1998-04,All types,3905,252000,2627,0,approval,no
+1998-04,1-room,2,,,0,approval,no
+1998-04,2-room,41,81000,1783,0,approval,no
+1998-04,3-room,1328,158000,2324,0,approval,no
+1998-04,4-room,1444,260000,2680,0,approval,no
+1998-04,5-room,747,380000,3040,0,approval,no
+1998-04,Executive,341,486000,3306,0,approval,no
+1998-04,Multi-generation,2,,,0,approval,no
+1998-05,All types,3729,247000,2583,0,approval,no
+1998-05,1-room,9,,,0,approval,no
+1998-05,2-room,40,85500,1902,0,approval,no
+1998-05,3-room,1275,156000,2284,0,approval,no
+1998-05,4-room,1341,256000,2621,0,approval,no
+1998-05,5-room,717,373000,3000,0,approval,no
+1998-05,Executive,347,485000,3279,0,approval,no
+1998-06,All types,4053,243000,2552,0,approval,no
+1998-06,1-room,5,,,0,approval,no
+1998-06,2-room,41,78000,1786,0,approval,no
+1998-06,3-room,1416,155000,2264,0,approval,no
+1998-06,4-room,1464,252000,2608,0,approval,no
+1998-06,5-room,748,370000,2976,0,approval,no
+1998-06,Executive,375,475000,3219,0,approval,no
+1998-06,Multi-generation,4,,,0,approval,no
+1998-07,All types,4397,243000,2527,0,approval,no
+1998-07,1-room,11,53000,1710,0,approval,no
+1998-07,2-room,33,76000,1667,0,approval,no
+1998-07,3-room,1533,152000,2231,0,approval,no
+1998-07,4-room,1646,252000,2583,0,approval,no
+1998-07,5-room,764,369500,2951,0,approval,no
+1998-07,Executive,407,480000,3267,0,approval,no
+1998-07,Multi-generation,3,,,0,approval,no
+1998-08,All types,4444,238000,2500,0,approval,no
+1998-08,1-room,9,,,0,approval,no
+1998-08,2-room,40,76750,1755,0,approval,no
+1998-08,3-room,1567,152000,2221,0,approval,no
+1998-08,4-room,1621,248000,2560,0,approval,no
+1998-08,5-room,805,365000,2934,0,approval,no
+1998-08,Executive,399,470000,3159,0,approval,no
+1998-08,Multi-generation,3,,,0,approval,no
+1998-09,All types,4760,237000,2476,0,approval,no
+1998-09,1-room,12,47500,1600,0,approval,no
+1998-09,2-room,45,80000,1816,0,approval,no
+1998-09,3-room,1664,150000,2194,0,approval,no
+1998-09,4-room,1754,248000,2543,0,approval,no
+1998-09,5-room,829,365000,2920,0,approval,no
+1998-09,Executive,451,475000,3194,0,approval,no
+1998-09,Multi-generation,5,,,0,approval,no
+1998-10,All types,5709,235000,2461,0,approval,no
+1998-10,1-room,3,,,0,approval,no
+1998-10,2-room,51,78000,1702,0,approval,no
+1998-10,3-room,2006,147000,2164,0,approval,no
+1998-10,4-room,2110,245000,2533,0,approval,no
+1998-10,5-room,1043,362000,2910,0,approval,no
+1998-10,Executive,492,468000,3169,0,approval,no
+1998-10,Multi-generation,4,,,0,approval,no
+1998-11,All types,4993,227000,2407,0,approval,no
+1998-11,1-room,10,43750,1459,0,approval,no
+1998-11,2-room,44,71000,1542,0,approval,no
+1998-11,3-room,1848,145000,2134,0,approval,no
+1998-11,4-room,1840,242000,2500,0,approval,no
+1998-11,5-room,871,360000,2873,0,approval,no
+1998-11,Executive,377,455000,3069,0,approval,no
+1998-11,Multi-generation,3,,,0,approval,no
+1998-12,All types,4988,221000,2361,0,approval,no
+1998-12,1-room,11,42000,1419,0,approval,no
+1998-12,2-room,38,72500,1646,0,approval,no
+1998-12,3-room,1899,143000,2092,0,approval,no
+1998-12,4-room,1872,240000,2471,0,approval,no
+1998-12,5-room,812,358000,2857,0,approval,no
+1998-12,Executive,355,453000,3041,0,approval,no
+1998-12,Multi-generation,1,,,0,approval,no
+1999-01,All types,4802,222000,2351,0,approval,no
+1999-01,1-room,12,39400,1359,0,approval,no
+1999-01,2-room,45,70000,1522,0,approval,no
+1999-01,3-room,1775,141000,2081,0,approval,no
+1999-01,4-room,1789,238000,2447,0,approval,no
+1999-01,5-room,809,353000,2826,0,approval,no
+1999-01,Executive,369,445000,2961,0,approval,no
+1999-01,Multi-generation,3,,,0,approval,no
+1999-02,All types,4834,225000,2370,0,approval,no
+1999-02,1-room,10,43250,1419,0,approval,no
+1999-02,2-room,39,70000,1574,0,approval,no
+1999-02,3-room,1678,140000,2082,0,approval,no
+1999-02,4-room,1836,237000,2438,0,approval,no
+1999-02,5-room,893,348000,2787,0,approval,no
+1999-02,Executive,376,435000,2923,0,approval,no
+1999-02,Multi-generation,2,,,0,approval,no
+1999-03,All types,6465,226000,2357,0,approval,no
+1999-03,1-room,8,,,0,approval,no
+1999-03,2-room,66,72400,1563,0,approval,no
+1999-03,3-room,2136,140000,2066,0,approval,no
+1999-03,4-room,2432,233000,2404,0,approval,no
+1999-03,5-room,1237,346000,2782,0,approval,no
+1999-03,Executive,584,430000,2886,0,approval,no
+1999-03,Multi-generation,2,,,0,approval,no
+1999-04,All types,5698,231000,2366,0,approval,no
+1999-04,1-room,6,,,0,approval,no
+1999-04,2-room,39,70000,1478,0,approval,no
+1999-04,3-room,1897,140000,2061,0,approval,no
+1999-04,4-room,2008,235000,2405,0,approval,no
+1999-04,5-room,1091,342000,2740,0,approval,no
+1999-04,Executive,654,436100,2925,0,approval,no
+1999-04,Multi-generation,3,,,0,approval,no
+1999-05,All types,5671,232000,2375,0,approval,no
+1999-05,1-room,6,,,0,approval,no
+1999-05,2-room,37,67000,1476,0,approval,no
+1999-05,3-room,1829,139000,2054,0,approval,no
+1999-05,4-room,1962,233000,2398,0,approval,no
+1999-05,5-room,1162,340000,2728,0,approval,no
+1999-05,Executive,672,432500,2900,0,approval,no
+1999-05,Multi-generation,3,,,0,approval,no
+1999-06,All types,5861,232000,2378,0,approval,no
+1999-06,1-room,5,,,0,approval,no
+1999-06,2-room,44,70500,1483,0,approval,no
+1999-06,3-room,1951,139000,2059,0,approval,no
+1999-06,4-room,2024,235000,2410,0,approval,no
+1999-06,5-room,1135,340000,2727,0,approval,no
+1999-06,Executive,697,430000,2886,0,approval,no
+1999-06,Multi-generation,5,,,0,approval,no
+1999-07,All types,5493,240000,2433,0,approval,no
+1999-07,1-room,11,40000,1379,0,approval,no
+1999-07,2-room,45,75000,1667,0,approval,no
+1999-07,3-room,1743,143000,2110,0,approval,no
+1999-07,4-room,1870,239000,2447,0,approval,no
+1999-07,5-room,1109,346000,2748,0,approval,no
+1999-07,Executive,711,436000,2933,0,approval,no
+1999-07,Multi-generation,4,,,0,approval,no
+1999-08,All types,5209,246000,2495,0,approval,no
+1999-08,1-room,8,,,0,approval,no
+1999-08,2-room,34,73900,1708,0,approval,no
+1999-08,3-room,1630,148000,2171,0,approval,no
+1999-08,4-room,1875,247000,2505,0,approval,no
+1999-08,5-room,1014,353000,2822,0,approval,no
+1999-08,Executive,646,446000,3000,0,approval,no
+1999-08,Multi-generation,2,,,0,approval,no
+1999-09,All types,3796,250000,2562,0,approval,no
+1999-09,1-room,10,46000,1499,0,approval,no
+1999-09,2-room,42,85000,1859,0,approval,no
+1999-09,3-room,1203,155000,2268,0,approval,no
+1999-09,4-room,1391,253000,2590,0,approval,no
+1999-09,5-room,703,365000,2895,0,approval,no
+1999-09,Executive,445,462000,3095,0,approval,no
+1999-09,Multi-generation,2,,,0,approval,no
+1999-10,All types,3783,253000,2598,0,approval,no
+1999-10,1-room,17,55000,1774,0,approval,no
+1999-10,2-room,38,85500,1897,0,approval,no
+1999-10,3-room,1222,155750,2286,0,approval,no
+1999-10,4-room,1411,260000,2654,0,approval,no
+1999-10,5-room,719,375000,2969,0,approval,no
+1999-10,Executive,376,465500,3138,0,approval,no
+1999-11,All types,3358,258000,2627,0,approval,no
+1999-11,1-room,21,61500,1984,0,approval,no
+1999-11,2-room,30,84500,1788,0,approval,no
+1999-11,3-room,1084,160000,2343,0,approval,no
+1999-11,4-room,1270,265000,2679,0,approval,no
+1999-11,5-room,686,375000,2976,0,approval,no
+1999-11,Executive,265,480000,3253,0,approval,no
+1999-11,Multi-generation,2,,,0,approval,no
+1999-12,All types,2812,244000,2602,0,approval,no
+1999-12,1-room,25,62000,2000,0,approval,no
+1999-12,2-room,33,88000,1956,0,approval,no
+1999-12,3-room,1004,160000,2341,0,approval,no
+1999-12,4-room,994,262000,2670,0,approval,no
+1999-12,5-room,506,379000,3016,0,approval,no
+1999-12,Executive,250,480000,3226,0,approval,no
+2000-01,All types,2386,252000,2619,0,approval,no
+2000-01,1-room,7,,,0,approval,no
+2000-01,2-room,25,85000,1826,0,approval,no
+2000-01,3-room,804,159000,2328,0,approval,no
+2000-01,4-room,893,263000,2673,0,approval,no
+2000-01,5-room,458,380000,3035,0,approval,no
+2000-01,Executive,197,485000,3253,0,approval,no
+2000-01,Multi-generation,2,,,0,approval,no
+2000-02,All types,2313,253000,2635,0,approval,no
+2000-02,1-room,3,,,0,approval,no
+2000-02,2-room,15,93000,2021,0,approval,no
+2000-02,3-room,789,160000,2343,0,approval,no
+2000-02,4-room,855,263000,2685,0,approval,no
+2000-02,5-room,446,382000,3031,0,approval,no
+2000-02,Executive,202,486500,3248,0,approval,no
+2000-02,Multi-generation,3,,,0,approval,no
+2000-03,All types,2467,253000,2632,0,approval,no
+2000-03,1-room,4,,,0,approval,no
+2000-03,2-room,31,85000,1829,0,approval,no
+2000-03,3-room,836,160000,2344,0,approval,no
+2000-03,4-room,922,265000,2692,0,approval,no
+2000-03,5-room,467,380000,3041,0,approval,no
+2000-03,Executive,207,490000,3276,0,approval,no
+2000-04,All types,2548,250000,2601,0,approval,no
+2000-04,1-room,4,,,0,approval,no
+2000-04,2-room,19,85000,1771,0,approval,no
+2000-04,3-room,891,160000,2344,0,approval,no
+2000-04,4-room,937,262000,2659,0,approval,no
+2000-04,5-room,500,383000,3032,0,approval,no
+2000-04,Executive,196,482500,3256,0,approval,no
+2000-04,Multi-generation,1,,,0,approval,no
+2000-05,All types,3230,245000,2592,0,approval,no
+2000-05,1-room,4,,,0,approval,no
+2000-05,2-room,17,85000,1829,0,approval,no
+2000-05,3-room,1128,160000,2329,0,approval,no
+2000-05,4-room,1231,258500,2642,0,approval,no
+2000-05,5-room,613,378000,3017,0,approval,no
+2000-05,Executive,235,482000,3243,0,approval,no
+2000-05,Multi-generation,2,,,0,approval,no
+2000-06,All types,3283,240000,2549,0,approval,no
+2000-06,1-room,4,,,0,approval,no
+2000-06,2-room,29,84000,1889,0,approval,no
+2000-06,3-room,1200,158000,2317,0,approval,no
+2000-06,4-room,1242,255500,2615,0,approval,no
+2000-06,5-room,584,373000,2983,0,approval,no
+2000-06,Executive,220,480000,3221,0,approval,no
+2000-06,Multi-generation,4,,,0,approval,no
+2000-07,All types,2988,234000,2529,0,approval,no
+2000-07,1-room,2,,,0,approval,no
+2000-07,2-room,26,83000,1832,0,approval,no
+2000-07,3-room,1130,156900,2294,0,approval,no
+2000-07,4-room,1084,251750,2577,0,approval,no
+2000-07,5-room,543,375000,2992,0,approval,no
+2000-07,Executive,201,480000,3287,0,approval,no
+2000-07,Multi-generation,2,,,0,approval,no
+2000-08,All types,3166,235000,2512,0,approval,no
+2000-08,1-room,3,,,0,approval,no
+2000-08,2-room,25,79000,1837,0,approval,no
+2000-08,3-room,1177,155000,2284,0,approval,no
+2000-08,4-room,1202,252000,2571,0,approval,no
+2000-08,5-room,547,365000,2946,0,approval,no
+2000-08,Executive,212,475500,3225,0,approval,no
+2000-09,All types,3088,235000,2504,0,approval,no
+2000-09,1-room,5,,,0,approval,no
+2000-09,2-room,23,80000,1839,0,approval,no
+2000-09,3-room,1084,153000,2239,0,approval,no
+2000-09,4-room,1189,248000,2542,0,approval,no
+2000-09,5-room,569,372000,2977,0,approval,no
+2000-09,Executive,216,468000,3152,0,approval,no
+2000-09,Multi-generation,2,,,0,approval,no
+2000-10,All types,3231,234000,2500,0,approval,no
+2000-10,1-room,5,,,0,approval,no
+2000-10,2-room,23,80000,1771,0,approval,no
+2000-10,3-room,1158,152000,2239,0,approval,no
+2000-10,4-room,1185,247000,2527,0,approval,no
+2000-10,5-room,618,365000,2926,0,approval,no
+2000-10,Executive,241,466000,3122,0,approval,no
+2000-10,Multi-generation,1,,,0,approval,no
+2000-11,All types,3324,230000,2465,0,approval,no
+2000-11,1-room,4,,,0,approval,no
+2000-11,2-room,27,86000,1935,0,approval,no
+2000-11,3-room,1216,152000,2214,0,approval,no
+2000-11,4-room,1248,245000,2519,0,approval,no
+2000-11,5-room,609,362000,2893,0,approval,no
+2000-11,Executive,217,470000,3164,0,approval,no
+2000-11,Multi-generation,3,,,0,approval,no
+2000-12,All types,2838,226000,2452,0,approval,no
+2000-12,1-room,2,,,0,approval,no
+2000-12,2-room,18,79750,1738,0,approval,no
+2000-12,3-room,1010,151000,2224,0,approval,no
+2000-12,4-room,1120,239000,2462,0,approval,no
+2000-12,5-room,501,365000,2919,0,approval,no
+2000-12,Executive,187,460000,3103,0,approval,no
+2001-01,All types,2790,230000,2423,0,approval,no
+2001-01,1-room,2,,,0,approval,no
+2001-01,2-room,26,81500,1772,0,approval,no
+2001-01,3-room,926,147900,2164,0,approval,no
+2001-01,4-room,1106,238000,2440,0,approval,no
+2001-01,5-room,502,357000,2866,0,approval,no
+2001-01,Executive,224,465000,3152,0,approval,no
+2001-01,Multi-generation,4,,,0,approval,no
+2001-02,All types,2885,228000,2400,0,approval,no
+2001-02,1-room,3,,,0,approval,no
+2001-02,2-room,24,83500,1831,0,approval,no
+2001-02,3-room,940,146000,2149,0,approval,no
+2001-02,4-room,1180,235000,2425,0,approval,no
+2001-02,5-room,535,348000,2812,0,approval,no
+2001-02,Executive,201,458000,3077,0,approval,no
+2001-02,Multi-generation,2,,,0,approval,no
+2001-03,All types,3147,229000,2407,0,approval,no
+2001-03,1-room,3,,,0,approval,no
+2001-03,2-room,20,84400,1896,0,approval,no
+2001-03,3-room,1009,145000,2134,0,approval,no
+2001-03,4-room,1220,235000,2404,0,approval,no
+2001-03,5-room,654,351000,2826,0,approval,no
+2001-03,Executive,237,447000,2990,0,approval,no
+2001-03,Multi-generation,4,,,0,approval,no
+2001-04,All types,3092,226250,2381,0,approval,no
+2001-04,1-room,5,,,0,approval,no
+2001-04,2-room,24,76750,1644,0,approval,no
+2001-04,3-room,973,144000,2130,0,approval,no
+2001-04,4-room,1231,232000,2363,0,approval,no
+2001-04,5-room,608,344000,2769,0,approval,no
+2001-04,Executive,249,445000,2993,0,approval,no
+2001-04,Multi-generation,2,,,0,approval,no
+2001-05,All types,3106,228000,2384,0,approval,no
+2001-05,1-room,4,,,0,approval,no
+2001-05,2-room,26,91250,1925,0,approval,no
+2001-05,3-room,942,144000,2123,0,approval,no
+2001-05,4-room,1245,230500,2362,0,approval,no
+2001-05,5-room,643,346000,2787,0,approval,no
+2001-05,Executive,245,450000,3028,0,approval,no
+2001-05,Multi-generation,1,,,0,approval,no
+2001-06,All types,3329,223080,2351,0,approval,no
+2001-06,1-room,3,,,0,approval,no
+2001-06,2-room,28,75712.5,1650,0,approval,no
+2001-06,3-room,1023,142000,2096,0,approval,no
+2001-06,4-room,1314,226000,2312,0,approval,no
+2001-06,5-room,729,342000,2736,0,approval,no
+2001-06,Executive,229,443000,2993,0,approval,no
+2001-06,Multi-generation,3,,,0,approval,no
+2001-07,All types,3398,225000,2337,0,approval,no
+2001-07,1-room,4,,,0,approval,no
+2001-07,2-room,21,77000,1680,0,approval,no
+2001-07,3-room,990,141750,2088,0,approval,no
+2001-07,4-room,1382,225000,2297,0,approval,no
+2001-07,5-room,743,337000,2707,0,approval,no
+2001-07,Executive,257,440000,2961,0,approval,no
+2001-07,Multi-generation,1,,,0,approval,no
+2001-08,All types,3244,229000,2346,0,approval,no
+2001-08,1-room,5,,,0,approval,no
+2001-08,2-room,40,73000,1671,0,approval,no
+2001-08,3-room,889,141000,2085,0,approval,no
+2001-08,4-room,1321,226000,2299,0,approval,no
+2001-08,5-room,735,333000,2689,0,approval,no
+2001-08,Executive,251,430000,2899,0,approval,no
+2001-08,Multi-generation,3,,,0,approval,no
+2001-09,All types,3220,226000,2337,0,approval,no
+2001-09,1-room,3,,,0,approval,no
+2001-09,2-room,31,78000,1660,0,approval,no
+2001-09,3-room,901,141000,2074,0,approval,no
+2001-09,4-room,1309,225000,2284,0,approval,no
+2001-09,5-room,724,328000,2611,0,approval,no
+2001-09,Executive,252,443250,3000,0,approval,no
+2001-10,All types,3490,221500,2319,0,approval,no
+2001-10,1-room,7,,,0,approval,no
+2001-10,2-room,32,75000,1599,0,approval,no
+2001-10,3-room,1002,142000,2088,0,approval,no
+2001-10,4-room,1456,223000,2278,0,approval,no
+2001-10,5-room,722,333000,2681,0,approval,no
+2001-10,Executive,270,440000,2955,0,approval,no
+2001-10,Multi-generation,1,,,0,approval,no
+2001-11,All types,3349,216000,2298,0,approval,no
+2001-11,1-room,9,,,0,approval,no
+2001-11,2-room,33,76000,1770,0,approval,no
+2001-11,3-room,1088,140000,2070,0,approval,no
+2001-11,4-room,1317,224000,2288,0,approval,no
+2001-11,5-room,649,323000,2598,0,approval,no
+2001-11,Executive,251,438000,2937,0,approval,no
+2001-11,Multi-generation,2,,,0,approval,no
+2001-12,All types,3005,216000,2292,0,approval,no
+2001-12,1-room,4,,,0,approval,no
+2001-12,2-room,19,69000,1650,0,approval,no
+2001-12,3-room,950,141000,2083,0,approval,no
+2001-12,4-room,1200,221750,2271,0,approval,no
+2001-12,5-room,588,321500,2588,0,approval,no
+2001-12,Executive,244,426000,2889,0,approval,no
+2002-01,All types,3385,215000,2266,0,approval,no
+2002-01,1-room,5,,,0,approval,no
+2002-01,2-room,29,80000,1739,0,approval,no
+2002-01,3-room,1042,138700,2047,0,approval,no
+2002-01,4-room,1328,218000,2229,0,approval,no
+2002-01,5-room,712,322000,2575,0,approval,no
+2002-01,Executive,269,420000,2881,0,approval,no
+2002-02,All types,2633,215000,2273,0,approval,no
+2002-02,1-room,6,,,0,approval,no
+2002-02,2-room,21,73500,1619,0,approval,no
+2002-02,3-room,822,140000,2059,0,approval,no
+2002-02,4-room,983,217000,2220,0,approval,no
+2002-02,5-room,597,320000,2575,0,approval,no
+2002-02,Executive,204,428000,2914,0,approval,no
+2002-03,All types,3115,215000,2268,0,approval,no
+2002-03,1-room,6,,,0,approval,no
+2002-03,2-room,25,75000,1739,0,approval,no
+2002-03,3-room,904,138190,2055,0,approval,no
+2002-03,4-room,1213,213500,2178,0,approval,no
+2002-03,5-room,710,321000,2586,0,approval,no
+2002-03,Executive,257,424100,2879,0,approval,no
+2002-04,All types,3300,218000,2283,0,approval,no
+2002-04,1-room,4,,,0,approval,no
+2002-04,2-room,32,78000,1684,0,approval,no
+2002-04,3-room,951,139000,2038,0,approval,no
+2002-04,4-room,1286,216000,2239,0,approval,no
+2002-04,5-room,761,321000.9,2579,0,approval,no
+2002-04,Executive,266,420000,2891,0,approval,no
+2002-05,All types,3298,222000,2302,0,approval,no
+2002-05,1-room,2,,,0,approval,no
+2002-05,2-room,27,77000,1739,0,approval,no
+2002-05,3-room,960,141875,2094,0,approval,no
+2002-05,4-room,1322,221000,2241,0,approval,no
+2002-05,5-room,714,320000,2576,0,approval,no
+2002-05,Executive,273,423000,2882,0,approval,no
+2002-06,All types,2836,220000,2300,0,approval,no
+2002-06,1-room,4,,,0,approval,no
+2002-06,2-room,13,83000,1804,0,approval,no
+2002-06,3-room,832,139900,2068,0,approval,no
+2002-06,4-room,1141,221000,2252,0,approval,no
+2002-06,5-room,616,326400,2633,0,approval,no
+2002-06,Executive,230,418000,2851,0,approval,no
+2002-07,All types,3282,215000,2256,0,approval,no
+2002-07,1-room,6,,,0,approval,no
+2002-07,2-room,30,81250,1758,0,approval,no
+2002-07,3-room,959,141000,2079,0,approval,no
+2002-07,4-room,1306,216000,2178,0,approval,no
+2002-07,5-room,747,314000,2534,0,approval,no
+2002-07,Executive,232,415000,2850,0,approval,no
+2002-07,Multi-generation,2,,,0,approval,no
+2002-08,All types,2829,208000,2253,0,approval,no
+2002-08,1-room,2,,,0,approval,no
+2002-08,2-room,39,84000,1812,0,approval,no
+2002-08,3-room,878,143000,2096,0,approval,no
+2002-08,4-room,1186,215000,2198,0,approval,no
+2002-08,5-room,536,315000,2530,0,approval,no
+2002-08,Executive,185,419000,2829,0,approval,no
+2002-08,Multi-generation,3,,,0,approval,no
+2002-09,All types,2749,220000,2308,0,approval,no
+2002-09,1-room,1,,,0,approval,no
+2002-09,2-room,22,81900,1910,0,approval,no
+2002-09,3-room,771,145000,2134,0,approval,no
+2002-09,4-room,1157,220000,2227,0,approval,no
+2002-09,5-room,584,320000,2583,0,approval,no
+2002-09,Executive,214,420000,2855,0,approval,no
+2002-10,All types,3156,214000,2286,0,approval,no
+2002-10,1-room,9,,,0,approval,no
+2002-10,2-room,27,85000,1872,0,approval,no
+2002-10,3-room,946,144150,2119,0,approval,no
+2002-10,4-room,1328,219000,2232,0,approval,no
+2002-10,5-room,642,316500,2541,0,approval,no
+2002-10,Executive,204,411000,2793,0,approval,no
+2002-11,All types,2831,213000,2286,0,approval,no
+2002-11,1-room,5,,,0,approval,no
+2002-11,2-room,27,90000,1956,0,approval,no
+2002-11,3-room,844,145000,2135,0,approval,no
+2002-11,4-room,1241,218000,2223,0,approval,no
+2002-11,5-room,547,318000,2579,0,approval,no
+2002-11,Executive,167,410000,2808,0,approval,no
+2002-12,All types,2684,210150,2262,0,approval,no
+2002-12,1-room,5,,,0,approval,no
+2002-12,2-room,33,84000,1902,0,approval,no
+2002-12,3-room,822,144000,2103,0,approval,no
+2002-12,4-room,1144,216800,2207,0,approval,no
+2002-12,5-room,526,310000,2496,0,approval,no
+2002-12,Executive,152,413000,2807,0,approval,no
+2002-12,Multi-generation,2,,,0,approval,no
+2003-01,All types,2705,209000,2248,0,approval,no
+2003-01,1-room,4,,,0,approval,no
+2003-01,2-room,26,77000,1738,0,approval,no
+2003-01,3-room,857,145000,2110,0,approval,no
+2003-01,4-room,1134,216000,2178,0,approval,no
+2003-01,5-room,515,315000,2516,0,approval,no
+2003-01,Executive,168,403000,2704,0,approval,no
+2003-01,Multi-generation,1,,,0,approval,no
+2003-02,All types,1858,210000,2281,0,approval,no
+2003-02,1-room,3,,,0,approval,no
+2003-02,2-room,21,88000,1913,0,approval,no
+2003-02,3-room,582,148000,2168,0,approval,no
+2003-02,4-room,755,216000,2199,0,approval,no
+2003-02,5-room,382,316000,2542,0,approval,no
+2003-02,Executive,114,406500,2770,0,approval,no
+2003-02,Multi-generation,1,,,0,approval,no
+2003-03,All types,2270,215750,2313,0,approval,no
+2003-03,1-room,5,,,0,approval,no
+2003-03,2-room,23,87000,1891,0,approval,no
+2003-03,3-room,734,148250,2176,0,approval,no
+2003-03,4-room,895,222000,2226,0,approval,no
+2003-03,5-room,453,315000,2549,0,approval,no
+2003-03,Executive,158,408250,2760,0,approval,no
+2003-03,Multi-generation,2,,,0,approval,no
+2003-04,All types,2160,213000,2333,0,approval,no
+2003-04,1-room,4,,,0,approval,no
+2003-04,2-room,14,88000,1954,0,approval,no
+2003-04,3-room,771,153800,2239,0,approval,no
+2003-04,4-room,852,225000,2267,0,approval,no
+2003-04,5-room,392,315000,2541,0,approval,no
+2003-04,Executive,127,412000,2804,0,approval,no
+2003-05,All types,2272,213000,2344,0,approval,no
+2003-05,1-room,4,,,0,approval,no
+2003-05,2-room,20,94000,2071,0,approval,no
+2003-05,3-room,822,155000,2267,0,approval,no
+2003-05,4-room,903,227000,2280,0,approval,no
+2003-05,5-room,384,315000,2545,0,approval,no
+2003-05,Executive,138,399500,2742,0,approval,no
+2003-05,Multi-generation,1,,,0,approval,no
+2003-06,All types,2162,213000,2367,0,approval,no
+2003-06,1-room,2,,,0,approval,no
+2003-06,2-room,23,100000,2222,0,approval,no
+2003-06,3-room,784,155594,2294,0,approval,no
+2003-06,4-room,848,227000,2299,0,approval,no
+2003-06,5-room,378,317500,2562,0,approval,no
+2003-06,Executive,125,402000,2730,0,approval,no
+2003-06,Multi-generation,2,,,0,approval,no
+2003-07,All types,2273,220000,2393,0,approval,no
+2003-07,1-room,2,,,0,approval,no
+2003-07,2-room,21,95000,2170,0,approval,no
+2003-07,3-room,768,158000,2313,0,approval,no
+2003-07,4-room,952,230000,2336,0,approval,no
+2003-07,5-room,402,315000,2558,0,approval,no
+2003-07,Executive,127,412000,2792,0,approval,no
+2003-07,Multi-generation,1,,,0,approval,no
+2003-08,All types,2195,217000,2391,0,approval,no
+2003-08,1-room,5,,,0,approval,no
+2003-08,2-room,21,95000,1976,0,approval,no
+2003-08,3-room,723,161000,2373,0,approval,no
+2003-08,4-room,934,226000,2292,0,approval,no
+2003-08,5-room,394,320000,2602,0,approval,no
+2003-08,Executive,118,414500,2797,0,approval,no
+2003-09,All types,2423,220000,2397,0,approval,no
+2003-09,1-room,4,,,0,approval,no
+2003-09,2-room,20,106000,2298,0,approval,no
+2003-09,3-room,813,160000,2358,0,approval,no
+2003-09,4-room,965,230000,2330,0,approval,no
+2003-09,5-room,472,316000,2582,0,approval,no
+2003-09,Executive,149,400000,2729,0,approval,no
+2003-10,All types,2849,220000,2433,0,approval,no
+2003-10,1-room,4,,,0,approval,no
+2003-10,2-room,29,102000,2262,0,approval,no
+2003-10,3-room,994,163000,2405,0,approval,no
+2003-10,4-room,1159,233000,2365,0,approval,no
+2003-10,5-room,508,318000,2599,0,approval,no
+2003-10,Executive,153,402000,2748,0,approval,no
+2003-10,Multi-generation,2,,,0,approval,no
+2003-11,All types,2801,220000,2433,0,approval,no
+2003-11,1-room,4,,,0,approval,no
+2003-11,2-room,35,100000,2257,0,approval,no
+2003-11,3-room,1020,167250,2462,0,approval,no
+2003-11,4-room,1158,235000,2375,0,approval,no
+2003-11,5-room,449,313800,2542,0,approval,no
+2003-11,Executive,134,409000,2756,0,approval,no
+2003-11,Multi-generation,1,,,0,approval,no
+2003-12,All types,3035,220000,2443,0,approval,no
+2003-12,1-room,2,,,0,approval,no
+2003-12,2-room,28,105000,2296,0,approval,no
+2003-12,3-room,1067,168000,2456,0,approval,no
+2003-12,4-room,1268,233000,2376,0,approval,no
+2003-12,5-room,526,319000,2581,0,approval,no
+2003-12,Executive,143,393000,2639,0,approval,no
+2003-12,Multi-generation,1,,,0,approval,no
+2004-01,All types,2659,220000,2440,0,approval,no
+2004-01,1-room,2,,,0,approval,no
+2004-01,2-room,28,109000,2326,0,approval,no
+2004-01,3-room,931,168888,2493,0,approval,no
+2004-01,4-room,1114,231650,2354,0,approval,no
+2004-01,5-room,465,312888,2549,0,approval,no
+2004-01,Executive,117,390000,2607,0,approval,no
+2004-01,Multi-generation,2,,,0,approval,no
+2004-02,All types,2757,220000,2443,0,approval,no
+2004-02,1-room,3,,,0,approval,no
+2004-02,2-room,30,101000,2209,0,approval,no
+2004-02,3-room,1005,168000,2483,0,approval,no
+2004-02,4-room,1133,235000,2381,0,approval,no
+2004-02,5-room,446,310000,2541,0,approval,no
+2004-02,Executive,140,383000,2578,0,approval,no
+2004-03,All types,2775,225000,2463,0,approval,no
+2004-03,1-room,1,,,0,approval,no
+2004-03,2-room,24,111000,2398,0,approval,no
+2004-03,3-room,994,170000,2500,0,approval,no
+2004-03,4-room,1077,236888,2408,0,approval,no
+2004-03,5-room,525,310000,2538,0,approval,no
+2004-03,Executive,153,393000,2685,0,approval,no
+2004-03,Multi-generation,1,,,0,approval,no
+2004-04,All types,2195,225000,2507,0,approval,no
+2004-04,1-room,2,,,0,approval,no
+2004-04,2-room,30,99750,2182,0,approval,no
+2004-04,3-room,755,173000,2538,0,approval,no
+2004-04,4-room,856,236850,2416,0,approval,no
+2004-04,5-room,422,315000,2577,0,approval,no
+2004-04,Executive,129,380000,2643,0,approval,no
+2004-04,Multi-generation,1,,,0,approval,no
+2004-05,All types,2143,225000,2500,0,approval,no
+2004-05,1-room,3,,,0,approval,no
+2004-05,2-room,28,110500,2441,0,approval,no
+2004-05,3-room,771,171000,2533,0,approval,no
+2004-05,4-room,821,237000,2418,0,approval,no
+2004-05,5-room,391,310000,2542,0,approval,no
+2004-05,Executive,129,395000,2662,0,approval,no
+2004-06,All types,2206,228000,2492,0,approval,no
+2004-06,2-room,33,105000,2367,0,approval,no
+2004-06,3-room,762,174400,2537,0,approval,no
+2004-06,4-room,879,238000,2407,0,approval,no
+2004-06,5-room,402,308344,2523,0,approval,no
+2004-06,Executive,130,383500,2638,0,approval,no
+2004-07,All types,2321,222000,2500,0,approval,no
+2004-07,1-room,3,,,0,approval,no
+2004-07,2-room,30,105000,2419,0,approval,no
+2004-07,3-room,857,173000,2542,0,approval,no
+2004-07,4-room,928,240000,2429,0,approval,no
+2004-07,5-room,380,304944,2518,0,approval,no
+2004-07,Executive,121,380000,2610,0,approval,no
+2004-07,Multi-generation,2,,,0,approval,no
+2004-08,All types,2238,220000,2473,0,approval,no
+2004-08,1-room,2,,,0,approval,no
+2004-08,2-room,31,110000,2395,0,approval,no
+2004-08,3-room,833,172000,2561,0,approval,no
+2004-08,4-room,874,235000,2389,0,approval,no
+2004-08,5-room,384,305900,2506,0,approval,no
+2004-08,Executive,112,375000,2569,0,approval,no
+2004-08,Multi-generation,2,,,0,approval,no
+2004-09,All types,2382,220000,2483,0,approval,no
+2004-09,1-room,1,,,0,approval,no
+2004-09,2-room,32,114500,2384,0,approval,no
+2004-09,3-room,890,170000,2537,0,approval,no
+2004-09,4-room,945,237000,2404,0,approval,no
+2004-09,5-room,395,305000,2521,0,approval,no
+2004-09,Executive,118,375000,2555,0,approval,no
+2004-09,Multi-generation,1,,,0,approval,no
+2004-10,All types,2441,226000,2475,0,approval,no
+2004-10,1-room,3,,,0,approval,no
+2004-10,2-room,33,108000,2340,0,approval,no
+2004-10,3-room,829,175000,2561,0,approval,no
+2004-10,4-room,979,235000,2396,0,approval,no
+2004-10,5-room,461,303000,2483,0,approval,no
+2004-10,Executive,135,375000,2534,0,approval,no
+2004-10,Multi-generation,1,,,0,approval,no
+2004-11,All types,2426,226750,2500,0,approval,no
+2004-11,1-room,1,,,0,approval,no
+2004-11,2-room,37,110000,2391,0,approval,no
+2004-11,3-room,815,175000,2575,0,approval,no
+2004-11,4-room,977,236000,2418,0,approval,no
+2004-11,5-room,447,307000,2521,0,approval,no
+2004-11,Executive,149,375000,2553,0,approval,no
+2004-12,All types,2569,221000,2493,0,approval,no
+2004-12,2-room,25,110000,2489,0,approval,no
+2004-12,3-room,924,175000,2571,0,approval,no
+2004-12,4-room,1061,235000,2402,0,approval,no
+2004-12,5-room,421,300000,2500,0,approval,no
+2004-12,Executive,136,380000,2596,0,approval,no
+2004-12,Multi-generation,2,,,0,approval,no
+2005-01,All types,2754,223000,2500,0,approval,no
+2005-01,1-room,1,,,0,approval,no
+2005-01,2-room,27,110600,2360,0,approval,no
+2005-01,3-room,1006,176000,2572,0,approval,no
+2005-01,4-room,1068,236000,2420,0,approval,no
+2005-01,5-room,498,300000,2476,0,approval,no
+2005-01,Executive,154,370000,2534,0,approval,no
+2005-02,All types,2316,230000,2500,0,approval,no
+2005-02,1-room,1,,,0,approval,no
+2005-02,2-room,17,114000,2300,0,approval,no
+2005-02,3-room,779,178000,2585,0,approval,no
+2005-02,4-room,969,239000,2431,0,approval,no
+2005-02,5-room,412,300000,2473,0,approval,no
+2005-02,Executive,137,365000,2500,0,approval,no
+2005-02,Multi-generation,1,,,0,approval,no
+2005-03,All types,2977,225000,2500,0,approval,no
+2005-03,1-room,4,,,0,approval,no
+2005-03,2-room,31,108800,2391,0,approval,no
+2005-03,3-room,1011,176000,2575,0,approval,no
+2005-03,4-room,1259,237000,2427,0,approval,no
+2005-03,5-room,511,300800,2500,0,approval,no
+2005-03,Executive,160,368000,2519,0,approval,no
+2005-03,Multi-generation,1,,,0,approval,no
+2005-04,All types,2491,228000,2462,0,approval,no
+2005-04,1-room,4,,,0,approval,no
+2005-04,2-room,32,115500,2571,0,approval,no
+2005-04,3-room,833,172000,2534,0,approval,no
+2005-04,4-room,955,233000,2385,0,approval,no
+2005-04,5-room,505,298000,2455,0,approval,no
+2005-04,Executive,160,362000,2497,0,approval,no
+2005-04,Multi-generation,2,,,0,approval,no
+2005-05,All types,2320,225000,2440,0,approval,no
+2005-05,2-room,20,110000,2405,0,approval,no
+2005-05,3-room,787,170000,2497,0,approval,no
+2005-05,4-room,921,230000,2366,0,approval,no
+2005-05,5-room,457,296000,2478,0,approval,no
+2005-05,Executive,135,375000,2518,0,approval,no
+2005-06,All types,2564,224000,2413,0,approval,no
+2005-06,1-room,2,,,0,approval,no
+2005-06,2-room,37,110000,2457,0,approval,no
+2005-06,3-room,838,165000,2448,0,approval,no
+2005-06,4-room,974,229100,2357,0,approval,no
+2005-06,5-room,536,290000,2420,0,approval,no
+2005-06,Executive,177,352000,2469,0,approval,no
+2005-07,All types,2375,221000,2389,0,approval,no
+2005-07,1-room,2,,,0,approval,no
+2005-07,2-room,29,112000,2405,0,approval,no
+2005-07,3-room,786,160050,2408,0,approval,no
+2005-07,4-room,927,227000,2342,0,approval,no
+2005-07,5-room,485,290000,2414,0,approval,no
+2005-07,Executive,146,357000,2453,0,approval,no
+2005-08,All types,2559,222000,2388,0,approval,no
+2005-08,1-room,1,,,0,approval,no
+2005-08,2-room,28,113750,2516,0,approval,no
+2005-08,3-room,846,163000,2403,0,approval,no
+2005-08,4-room,990,226500,2344,0,approval,no
+2005-08,5-room,533,290000,2417,0,approval,no
+2005-08,Executive,160,350000,2446,0,approval,no
+2005-08,Multi-generation,1,,,0,approval,no
+2005-09,All types,2512,222750,2388,0,approval,no
+2005-09,1-room,2,,,0,approval,no
+2005-09,2-room,33,115000,2510,0,approval,no
+2005-09,3-room,779,163000,2420,0,approval,no
+2005-09,4-room,1016,227000,2345,0,approval,no
+2005-09,5-room,533,288000,2397,0,approval,no
+2005-09,Executive,149,347000,2397,0,approval,no
+2005-10,All types,2506,228000,2388,0,approval,no
+2005-10,1-room,3,,,0,approval,no
+2005-10,2-room,20,111444,2457,0,approval,no
+2005-10,3-room,772,162000,2410,0,approval,no
+2005-10,4-room,936,228000,2356,0,approval,no
+2005-10,5-room,591,285000,2379,0,approval,no
+2005-10,Executive,184,350000,2436,0,approval,no
+2005-11,All types,2408,227000,2396,0,approval,no
+2005-11,1-room,3,,,0,approval,no
+2005-11,2-room,24,115000,2511,0,approval,no
+2005-11,3-room,726,163000,2415,0,approval,no
+2005-11,4-room,972,230000,2367,0,approval,no
+2005-11,5-room,518,287500,2406,0,approval,no
+2005-11,Executive,165,350000,2408,0,approval,no
+2005-12,All types,2263,230000,2389,0,approval,no
+2005-12,2-room,16,112500,2417,0,approval,no
+2005-12,3-room,700,160000,2388,0,approval,no
+2005-12,4-room,838,230000,2368,0,approval,no
+2005-12,5-room,534,286000,2406,0,approval,no
+2005-12,Executive,175,348000,2391,0,approval,no
+2006-01,All types,2039,225588,2396,0,approval,no
+2006-01,1-room,2,,,0,approval,no
+2006-01,2-room,27,114200,2500,0,approval,no
+2006-01,3-room,635,162000,2407,0,approval,no
+2006-01,4-room,786,228000,2356,0,approval,no
+2006-01,5-room,437,290000,2417,0,approval,no
+2006-01,Executive,151,352000,2429,0,approval,no
+2006-01,Multi-generation,1,,,0,approval,no
+2006-02,All types,2183,227000,2380,0,approval,no
+2006-02,1-room,4,,,0,approval,no
+2006-02,2-room,28,111000,2404,0,approval,no
+2006-02,3-room,651,161500,2411,0,approval,no
+2006-02,4-room,847,228000,2338,0,approval,no
+2006-02,5-room,479,285000,2375,0,approval,no
+2006-02,Executive,173,354000,2443,0,approval,no
+2006-02,Multi-generation,1,,,0,approval,no
+2006-03,All types,2463,227000,2398,0,approval,no
+2006-03,1-room,4,,,0,approval,no
+2006-03,2-room,21,108000,2400,0,approval,no
+2006-03,3-room,770,162000,2409,0,approval,no
+2006-03,4-room,940,230000,2363,0,approval,no
+2006-03,5-room,542,289000,2423,0,approval,no
+2006-03,Executive,185,350000,2418,0,approval,no
+2006-03,Multi-generation,1,,,0,approval,no
+2006-04,All types,2093,231000,2403,0,approval,no
+2006-04,2-room,18,113650,2568,0,approval,no
+2006-04,3-room,625,162000,2400,0,approval,no
+2006-04,4-room,819,231000,2380,0,approval,no
+2006-04,5-room,476,290000,2430,0,approval,no
+2006-04,Executive,155,347000,2430,0,approval,no
+2006-05,All types,2406,228000,2418,0,approval,no
+2006-05,1-room,1,,,0,approval,no
+2006-05,2-room,21,121000,2727,0,approval,no
+2006-05,3-room,781,163000,2431,0,approval,no
+2006-05,4-room,863,230000,2375,0,approval,no
+2006-05,5-room,562,288000,2459,0,approval,no
+2006-05,Executive,177,355000,2433,0,approval,no
+2006-05,Multi-generation,1,,,0,approval,no
+2006-06,All types,2546,227000,2405,0,approval,no
+2006-06,1-room,3,,,0,approval,no
+2006-06,2-room,26,116500,2564,0,approval,no
+2006-06,3-room,810,163000,2399,0,approval,no
+2006-06,4-room,980,230000,2375,0,approval,no
+2006-06,5-room,528,289500,2463,0,approval,no
+2006-06,Executive,199,350000,2414,0,approval,no
+2006-07,All types,2400,226650,2411,0,approval,no
+2006-07,1-room,3,,,0,approval,no
+2006-07,2-room,24,114500,2618,0,approval,no
+2006-07,3-room,805,160000,2396,0,approval,no
+2006-07,4-room,869,231000,2393,0,approval,no
+2006-07,5-room,516,288000,2465,0,approval,no
+2006-07,Executive,179,347000,2430,0,approval,no
+2006-07,Multi-generation,4,,,0,approval,no
+2006-08,All types,2452,228650,2411,0,approval,no
+2006-08,1-room,2,,,0,approval,no
+2006-08,2-room,23,125000,2660,0,approval,no
+2006-08,3-room,798,161000,2397,0,approval,no
+2006-08,4-room,901,231500,2404,0,approval,no
+2006-08,5-room,552,286000,2446,0,approval,no
+2006-08,Executive,175,340000,2387,0,approval,no
+2006-08,Multi-generation,1,,,0,approval,no
+2006-09,All types,2418,228000,2435,0,approval,no
+2006-09,1-room,1,,,0,approval,no
+2006-09,2-room,26,118500,2612,0,approval,no
+2006-09,3-room,788,163000,2424,0,approval,no
+2006-09,4-room,929,232000,2424,0,approval,no
+2006-09,5-room,507,290000,2461,0,approval,no
+2006-09,Executive,166,355000,2467,0,approval,no
+2006-09,Multi-generation,1,,,0,approval,no
+2006-10,All types,2190,227000,2424,0,approval,no
+2006-10,1-room,2,,,0,approval,no
+2006-10,2-room,26,120000,2741,0,approval,no
+2006-10,3-room,711,162100,2424,0,approval,no
+2006-10,4-room,782,228250,2387,0,approval,no
+2006-10,5-room,505,292000,2460,0,approval,no
+2006-10,Executive,164,350000,2422,0,approval,no
+2006-11,All types,2284,226650,2433,0,approval,no
+2006-11,1-room,1,,,0,approval,no
+2006-11,2-room,35,123000,2689,0,approval,no
+2006-11,3-room,741,164000,2438,0,approval,no
+2006-11,4-room,883,231000,2407,0,approval,no
+2006-11,5-room,452,288000,2435,0,approval,no
+2006-11,Executive,171,357000,2460,0,approval,no
+2006-11,Multi-generation,1,,,0,approval,no
+2006-12,All types,1953,228000,2440,0,approval,no
+2006-12,1-room,1,,,0,approval,no
+2006-12,2-room,23,120000,2643,0,approval,no
+2006-12,3-room,628,163000,2428,0,approval,no
+2006-12,4-room,730,230000,2385,0,approval,no
+2006-12,5-room,427,293000,2535,0,approval,no
+2006-12,Executive,142,347500,2410,0,approval,no
+2006-12,Multi-generation,2,,,0,approval,no
+2007-01,All types,2289,236000,2462,0,approval,no
+2007-01,1-room,2,,,0,approval,no
+2007-01,2-room,17,120000,2733,0,approval,no
+2007-01,3-room,665,164000,2460,0,approval,no
+2007-01,4-room,857,234000,2411,0,approval,no
+2007-01,5-room,545,295000,2520,0,approval,no
+2007-01,Executive,203,358000,2482,0,approval,no
+2007-02,All types,1933,235000,2460,0,approval,no
+2007-02,2-room,19,124500,2667,0,approval,no
+2007-02,3-room,567,164000,2451,0,approval,no
+2007-02,4-room,748,235000,2423,0,approval,no
+2007-02,5-room,439,297000,2527,0,approval,no
+2007-02,Executive,157,354000,2397,0,approval,no
+2007-02,Multi-generation,3,,,0,approval,no
+2007-03,All types,2364,239000,2478,0,approval,no
+2007-03,1-room,1,,,0,approval,no
+2007-03,2-room,22,124000,2769,0,approval,no
+2007-03,3-room,690,166000,2467,0,approval,no
+2007-03,4-room,900,236000,2440,0,approval,no
+2007-03,5-room,548,298000,2569,0,approval,no
+2007-03,Executive,200,354000,2463,0,approval,no
+2007-03,Multi-generation,3,,,0,approval,no
+2007-04,All types,2066,235000,2485,0,approval,no
+2007-04,1-room,2,,,0,approval,no
+2007-04,2-room,20,120500,2713,0,approval,no
+2007-04,3-room,628,168250,2497,0,approval,no
+2007-04,4-room,803,235000,2447,0,approval,no
+2007-04,5-room,468,296500,2528,0,approval,no
+2007-04,Executive,144,355000,2449,0,approval,no
+2007-04,Multi-generation,1,,,0,approval,no
+2007-05,All types,2164,240000,2500,0,approval,no
+2007-05,1-room,2,,,0,approval,no
+2007-05,2-room,19,130000,2821,0,approval,no
+2007-05,3-room,640,168000,2505,0,approval,no
+2007-05,4-room,788,238000,2467,0,approval,no
+2007-05,5-room,528,295000,2539,0,approval,no
+2007-05,Executive,186,353500,2446,0,approval,no
+2007-05,Multi-generation,1,,,0,approval,no
+2007-06,All types,2224,248000,2519,0,approval,no
+2007-06,2-room,15,132000,2935,0,approval,no
+2007-06,3-room,578,170000,2517,0,approval,no
+2007-06,4-room,837,239000,2481,0,approval,no
+2007-06,5-room,582,300000,2583,0,approval,no
+2007-06,Executive,210,362000,2485,0,approval,no
+2007-06,Multi-generation,2,,,0,approval,no
+2007-07,All types,2364,252000,2553,0,approval,no
+2007-07,1-room,1,,,0,approval,no
+2007-07,2-room,21,130000,2976,0,approval,no
+2007-07,3-room,662,172000,2553,0,approval,no
+2007-07,4-room,825,242000,2510,0,approval,no
+2007-07,5-room,615,300000,2565,0,approval,no
+2007-07,Executive,239,370000,2557,0,approval,no
+2007-07,Multi-generation,1,,,0,approval,no
+2007-08,All types,2523,257000,2582,0,approval,no
+2007-08,1-room,2,,,0,approval,no
+2007-08,2-room,23,133000,2978,0,approval,no
+2007-08,3-room,698,173000,2572,0,approval,no
+2007-08,4-room,857,248000,2562,0,approval,no
+2007-08,5-room,726,306500,2623,0,approval,no
+2007-08,Executive,213,362000,2500,0,approval,no
+2007-08,Multi-generation,4,,,0,approval,no
+2007-09,All types,2361,260100,2676,0,approval,no
+2007-09,2-room,22,138000,3068,0,approval,no
+2007-09,3-room,643,180000,2676,0,approval,no
+2007-09,4-room,852,252000,2619,0,approval,no
+2007-09,5-room,625,313000,2727,0,approval,no
+2007-09,Executive,218,380000,2632,0,approval,no
+2007-09,Multi-generation,1,,,0,approval,no
+2007-10,All types,2442,266000,2722,0,approval,no
+2007-10,1-room,1,,,0,approval,no
+2007-10,2-room,20,142500,3239,0,approval,no
+2007-10,3-room,682,188000,2768,0,approval,no
+2007-10,4-room,920,258000,2667,0,approval,no
+2007-10,5-room,601,322000,2754,0,approval,no
+2007-10,Executive,216,394000,2694,0,approval,no
+2007-10,Multi-generation,2,,,0,approval,no
+2007-11,All types,2322,265000,2785,0,approval,no
+2007-11,1-room,2,,,0,approval,no
+2007-11,2-room,21,153000,3341,0,approval,no
+2007-11,3-room,652,189500,2814,0,approval,no
+2007-11,4-room,870,260000,2706,0,approval,no
+2007-11,5-room,573,329000,2864,0,approval,no
+2007-11,Executive,201,406800,2824,0,approval,no
+2007-11,Multi-generation,3,,,0,approval,no
+2007-12,All types,1930,270000,2859,0,approval,no
+2007-12,1-room,1,,,0,approval,no
+2007-12,2-room,18,149500,3401,0,approval,no
+2007-12,3-room,537,195000,2910,0,approval,no
+2007-12,4-room,759,266000,2778,0,approval,no
+2007-12,5-room,472,333000,2868,0,approval,no
+2007-12,Executive,143,410000,2838,0,approval,no
+2008-01,All types,2285,285000,2917,0,approval,no
+2008-01,1-room,6,,,0,approval,no
+2008-01,2-room,28,145250,3312,0,approval,no
+2008-01,3-room,647,198000,2912,0,approval,no
+2008-01,4-room,827,279000,2910,0,approval,no
+2008-01,5-room,588,345500,2936,0,approval,no
+2008-01,Executive,188,420000,2875,0,approval,no
+2008-01,Multi-generation,1,,,0,approval,no
+2008-02,All types,2028,277750,2964,0,approval,no
+2008-02,1-room,2,,,0,approval,no
+2008-02,2-room,23,150000,3333,0,approval,no
+2008-02,3-room,611,202000,3024,0,approval,no
+2008-02,4-room,760,277000,2870,0,approval,no
+2008-02,5-room,486,345000,2972,0,approval,no
+2008-02,Executive,146,426500,2982,0,approval,no
+2008-03,All types,2145,288888,2984,0,approval,no
+2008-03,1-room,2,,,0,approval,no
+2008-03,2-room,18,155000,3457,0,approval,no
+2008-03,3-room,611,204300,3024,0,approval,no
+2008-03,4-room,800,282000,2913,0,approval,no
+2008-03,5-room,558,350000,3009,0,approval,no
+2008-03,Executive,153,428000,2948,0,approval,no
+2008-03,Multi-generation,3,,,0,approval,no
+2008-04,All types,2341,292000,3070,0,approval,no
+2008-04,2-room,25,160000,3452,0,approval,no
+2008-04,3-room,658,208250,3096,0,approval,no
+2008-04,4-room,901,290000,2989,0,approval,no
+2008-04,5-room,596,360000,3113,0,approval,no
+2008-04,Executive,161,440000,3066,0,approval,no
+2008-05,All types,2178,298000,3117,0,approval,no
+2008-05,1-room,1,,,0,approval,no
+2008-05,2-room,22,158500,3484,0,approval,no
+2008-05,3-room,630,217000,3215,0,approval,no
+2008-05,4-room,812,294000,3044,0,approval,no
+2008-05,5-room,539,365000,3091,0,approval,no
+2008-05,Executive,172,441000,3091,0,approval,no
+2008-05,Multi-generation,2,,,0,approval,no
+2008-06,All types,2270,303000,3161,0,approval,no
+2008-06,1-room,5,,,0,approval,no
+2008-06,2-room,25,155200,3479,0,approval,no
+2008-06,3-room,624,217000,3213,0,approval,no
+2008-06,4-room,845,300000,3089,0,approval,no
+2008-06,5-room,578,368844,3182,0,approval,no
+2008-06,Executive,191,448000,3079,0,approval,no
+2008-06,Multi-generation,2,,,0,approval,no
+2008-07,All types,2458,313000,3207,0,approval,no
+2008-07,2-room,14,164500,3667,0,approval,no
+2008-07,3-room,648,220000,3284,0,approval,no
+2008-07,4-room,908,303000,3154,0,approval,no
+2008-07,5-room,675,369000,3198,0,approval,no
+2008-07,Executive,212,450000,3133,0,approval,no
+2008-07,Multi-generation,1,,,0,approval,no
+2008-08,All types,2197,310000,3255,0,approval,no
+2008-08,2-room,23,160000,3667,0,approval,no
+2008-08,3-room,647,226500,3356,0,approval,no
+2008-08,4-room,764,305000,3156,0,approval,no
+2008-08,5-room,576,370000,3214,0,approval,no
+2008-08,Executive,186,445000,3146,0,approval,no
+2008-08,Multi-generation,1,,,0,approval,no
+2008-09,All types,2492,320000,3299,0,approval,no
+2008-09,1-room,1,,,0,approval,no
+2008-09,2-room,17,165000,3667,0,approval,no
+2008-09,3-room,690,230000,3401,0,approval,no
+2008-09,4-room,909,312000,3244,0,approval,no
+2008-09,5-room,684,380000,3273,0,approval,no
+2008-09,Executive,190,456500,3180,0,approval,no
+2008-09,Multi-generation,1,,,0,approval,no
+2008-10,All types,2395,320000,3322,0,approval,no
+2008-10,2-room,17,180000,3830,0,approval,no
+2008-10,3-room,667,234000,3435,0,approval,no
+2008-10,4-room,896,314250,3253,0,approval,no
+2008-10,5-room,633,380000,3299,0,approval,no
+2008-10,Executive,181,458000,3254,0,approval,no
+2008-10,Multi-generation,1,,,0,approval,no
+2008-11,All types,2424,325000,3332,0,approval,no
+2008-11,1-room,1,,,0,approval,no
+2008-11,2-room,13,182000,3782,0,approval,no
+2008-11,3-room,666,236000,3468,0,approval,no
+2008-11,4-room,855,315000,3255,0,approval,no
+2008-11,5-room,697,388000,3345,0,approval,no
+2008-11,Executive,192,458000,3175,0,approval,no
+2008-12,All types,2049,322000,3333,0,approval,no
+2008-12,1-room,1,,,0,approval,no
+2008-12,2-room,19,190000,4160,0,approval,no
+2008-12,3-room,571,238000,3493,0,approval,no
+2008-12,4-room,761,318000,3267,0,approval,no
+2008-12,5-room,537,380000,3273,0,approval,no
+2008-12,Executive,157,463000,3253,0,approval,no
+2008-12,Multi-generation,3,,,0,approval,no
+2009-01,All types,2006,315000,3327,0,approval,no
+2009-01,1-room,3,,,0,approval,no
+2009-01,2-room,18,180000,3957,0,approval,no
+2009-01,3-room,581,237000,3485,0,approval,no
+2009-01,4-room,770,312000,3222,0,approval,no
+2009-01,5-room,508,378000,3269,0,approval,no
+2009-01,Executive,126,460000,3217,0,approval,no
+2009-02,All types,1817,310000,3324,0,approval,no
+2009-02,1-room,1,,,0,approval,no
+2009-02,2-room,20,177500,3913,0,approval,no
+2009-02,3-room,565,235000,3448,0,approval,no
+2009-02,4-room,699,313000,3241,0,approval,no
+2009-02,5-room,400,375000,3284,0,approval,no
+2009-02,Executive,131,450000,3142,0,approval,no
+2009-02,Multi-generation,1,,,0,approval,no
+2009-03,All types,2480,310000,3279,0,approval,no
+2009-03,1-room,2,,,0,approval,no
+2009-03,2-room,23,183000,4067,0,approval,no
+2009-03,3-room,764,235000,3485,0,approval,no
+2009-03,4-room,995,313000,3204,0,approval,no
+2009-03,5-room,571,375000,3174,0,approval,no
+2009-03,Executive,124,449000,3065,0,approval,no
+2009-03,Multi-generation,1,,,0,approval,no
+2009-04,All types,2299,315000,3343,0,approval,no
+2009-04,1-room,2,,,0,approval,no
+2009-04,2-room,21,187000,4039,0,approval,no
+2009-04,3-room,715,236000,3493,0,approval,no
+2009-04,4-room,842,315000,3238,0,approval,no
+2009-04,5-room,584,378000,3238,0,approval,no
+2009-04,Executive,135,443000,3121,0,approval,no
+2009-05,All types,2222,318000,3356,0,approval,no
+2009-05,2-room,13,185000,4044,0,approval,no
+2009-05,3-room,656,236000,3507,0,approval,no
+2009-05,4-room,870,318000,3283,0,approval,no
+2009-05,5-room,543,380000,3273,0,approval,no
+2009-05,Executive,140,448000,3071,0,approval,no
+2009-06,All types,2440,320000,3365,0,approval,no
+2009-06,2-room,18,181500,4032,0,approval,no
+2009-06,3-room,716,240000,3557,0,approval,no
+2009-06,4-room,889,318000,3265,0,approval,no
+2009-06,5-room,630,379500,3255,0,approval,no
+2009-06,Executive,185,454000,3154,0,approval,no
+2009-06,Multi-generation,2,,,0,approval,no
+2009-07,All types,2672,328000,3407,0,approval,no
+2009-07,2-room,34,180000,3957,0,approval,no
+2009-07,3-room,702,240000,3582,0,approval,no
+2009-07,4-room,991,320000,3317,0,approval,no
+2009-07,5-room,736,380000,3336,0,approval,no
+2009-07,Executive,209,455000,3168,0,approval,no
+2009-08,All types,2550,335000,3433,0,approval,no
+2009-08,1-room,4,,,0,approval,no
+2009-08,2-room,25,180000,4000,0,approval,no
+2009-08,3-room,664,243000,3585,0,approval,no
+2009-08,4-room,906,324000,3372,0,approval,no
+2009-08,5-room,736,385000,3364,0,approval,no
+2009-08,Executive,213,455000,3219,0,approval,no
+2009-08,Multi-generation,2,,,0,approval,no
+2009-09,All types,2916,333000,3447,0,approval,no
+2009-09,1-room,1,,,0,approval,no
+2009-09,2-room,25,190000,4196,0,approval,no
+2009-09,3-room,816,243500,3617,0,approval,no
+2009-09,4-room,1007,325000,3385,0,approval,no
+2009-09,5-room,811,385000,3352,0,approval,no
+2009-09,Executive,256,460000,3288,0,approval,no
+2009-10,All types,3432,347000,3466,0,approval,no
+2009-10,1-room,2,,,0,approval,no
+2009-10,2-room,23,191000,4300,0,approval,no
+2009-10,3-room,795,249000,3671,0,approval,no
+2009-10,4-room,1219,330000,3450,0,approval,no
+2009-10,5-room,1071,388000,3374,0,approval,no
+2009-10,Executive,321,465000,3308,0,approval,no
+2009-10,Multi-generation,1,,,0,approval,no
+2009-11,All types,2853,345000,3511,0,approval,no
+2009-11,1-room,2,,,0,approval,no
+2009-11,2-room,24,191500,4338,0,approval,no
+2009-11,3-room,739,256000,3768,0,approval,no
+2009-11,4-room,953,333000,3416,0,approval,no
+2009-11,5-room,858,395000,3425,0,approval,no
+2009-11,Executive,277,470000,3279,0,approval,no
+2009-12,All types,2795,350000,3582,0,approval,no
+2009-12,1-room,1,,,0,approval,no
+2009-12,2-room,27,192000,4348,0,approval,no
+2009-12,3-room,740,260000,3813,0,approval,no
+2009-12,4-room,981,340000,3495,0,approval,no
+2009-12,5-room,790,403944,3481,0,approval,no
+2009-12,Executive,254,482000,3334,0,approval,no
+2009-12,Multi-generation,2,,,0,approval,no
+2010-01,All types,2825,347000,3590,0,approval,no
+2010-01,2-room,35,198888,4457,0,approval,no
+2010-01,3-room,774,258000,3806,0,approval,no
+2010-01,4-room,1041,339000,3481,0,approval,no
+2010-01,5-room,728,409000,3526,0,approval,no
+2010-01,Executive,246,485000,3356,0,approval,no
+2010-01,Multi-generation,1,,,0,approval,no
+2010-02,All types,2418,348000,3624,0,approval,no
+2010-02,1-room,1,,,0,approval,no
+2010-02,2-room,23,202000,4405,0,approval,no
+2010-02,3-room,679,263000,3857,0,approval,no
+2010-02,4-room,905,340800,3511,0,approval,no
+2010-02,5-room,597,408000,3485,0,approval,no
+2010-02,Executive,211,490000,3404,0,approval,no
+2010-02,Multi-generation,2,,,0,approval,no
+2010-03,All types,3264,350000,3650,0,approval,no
+2010-03,1-room,3,,,0,approval,no
+2010-03,2-room,17,202000,4413,0,approval,no
+2010-03,3-room,891,266000,3945,0,approval,no
+2010-03,4-room,1287,343000,3549,0,approval,no
+2010-03,5-room,803,408000,3496,0,approval,no
+2010-03,Executive,263,490000,3380,0,approval,no
+2010-04,All types,3036,351500,3704,0,approval,no
+2010-04,1-room,1,,,0,approval,no
+2010-04,2-room,37,207000,4600,0,approval,no
+2010-04,3-room,842,270000,3970,0,approval,no
+2010-04,4-room,1143,347000,3573,0,approval,no
+2010-04,5-room,754,418500,3587,0,approval,no
+2010-04,Executive,258,496500,3452,0,approval,no
+2010-04,Multi-generation,1,,,0,approval,no
+2010-05,All types,2812,360000,3781,0,approval,no
+2010-05,1-room,1,,,0,approval,no
+2010-05,2-room,27,211000,4674,0,approval,no
+2010-05,3-room,790,275000,4044,0,approval,no
+2010-05,4-room,1072,355000,3663,0,approval,no
+2010-05,5-room,694,427000,3694,0,approval,no
+2010-05,Executive,228,500000,3493,0,approval,no
+2010-06,All types,3517,363000,3836,0,approval,no
+2010-06,1-room,3,,,0,approval,no
+2010-06,2-room,35,210000,4705,0,approval,no
+2010-06,3-room,1016,280000,4108,0,approval,no
+2010-06,4-room,1270,358000,3707,0,approval,no
+2010-06,5-room,901,430000,3689,0,approval,no
+2010-06,Executive,291,510000,3545,0,approval,no
+2010-06,Multi-generation,1,,,0,approval,no
+2010-07,All types,3679,370500,3902,0,approval,no
+2010-07,1-room,1,,,0,approval,no
+2010-07,2-room,40,218944,4810,0,approval,no
+2010-07,3-room,1043,282000,4174,0,approval,no
+2010-07,4-room,1363,368000,3786,0,approval,no
+2010-07,5-room,927,435000,3769,0,approval,no
+2010-07,Executive,304,515000,3571,0,approval,no
+2010-07,Multi-generation,1,,,0,approval,no
+2010-08,All types,3298,374500,3968,0,approval,no
+2010-08,1-room,3,,,0,approval,no
+2010-08,2-room,24,221500,4913,0,approval,no
+2010-08,3-room,985,289000,4279,0,approval,no
+2010-08,4-room,1224,370000,3821,0,approval,no
+2010-08,5-room,787,440000,3756,0,approval,no
+2010-08,Executive,275,521000,3669,0,approval,no
+2010-09,All types,3002,385000,4030,0,approval,no
+2010-09,2-room,34,226500,4888,0,approval,no
+2010-09,3-room,844,293000,4349,0,approval,no
+2010-09,4-room,1093,380000,3927,0,approval,no
+2010-09,5-room,759,448000,3864,0,approval,no
+2010-09,Executive,272,529000,3639,0,approval,no
+2010-10,All types,2773,386000,4064,0,approval,no
+2010-10,1-room,1,,,0,approval,no
+2010-10,2-room,29,229000,5095,0,approval,no
+2010-10,3-room,768,298000,4393,0,approval,no
+2010-10,4-room,999,380000,3894,0,approval,no
+2010-10,5-room,731,455000,3877,0,approval,no
+2010-10,Executive,242,538550,3729,0,approval,no
+2010-10,Multi-generation,3,,,0,approval,no
+2010-11,All types,2208,382444,4084,0,approval,no
+2010-11,1-room,2,,,0,approval,no
+2010-11,2-room,21,232000,5227,0,approval,no
+2010-11,3-room,677,300000,4411,0,approval,no
+2010-11,4-room,803,381000,3926,0,approval,no
+2010-11,5-room,534,455000,3887,0,approval,no
+2010-11,Executive,171,543000,3733,0,approval,no
+2010-12,All types,2022,385000,4142,0,approval,no
+2010-12,1-room,5,,,0,approval,no
+2010-12,2-room,19,233000,5319,0,approval,no
+2010-12,3-room,605,299000,4397,0,approval,no
+2010-12,4-room,738,382000,3952,0,approval,no
+2010-12,5-room,490,465000,3988,0,approval,no
+2010-12,Executive,162,538000,3834,0,approval,no
+2010-12,Multi-generation,3,,,0,approval,no
+2011-01,All types,2131,388000,4155,0,approval,no
+2011-01,1-room,2,,,0,approval,no
+2011-01,2-room,27,233000,5278,0,approval,no
+2011-01,3-room,676,300000,4441,0,approval,no
+2011-01,4-room,737,388000,3980,0,approval,no
+2011-01,5-room,509,461000,3975,0,approval,no
+2011-01,Executive,179,551000,3824,0,approval,no
+2011-01,Multi-generation,1,,,0,approval,no
+2011-02,All types,1747,397000,4178,0,approval,no
+2011-02,1-room,1,,,0,approval,no
+2011-02,2-room,23,237000,5435,0,approval,no
+2011-02,3-room,499,303000,4450,0,approval,no
+2011-02,4-room,628,395000,4081,0,approval,no
+2011-02,5-room,437,468000,3984,0,approval,no
+2011-02,Executive,158,555000,3868,0,approval,no
+2011-02,Multi-generation,1,,,0,approval,no
+2011-03,All types,1991,395000,4178,0,approval,no
+2011-03,1-room,1,,,0,approval,no
+2011-03,2-room,11,241000,5289,0,approval,no
+2011-03,3-room,564,305000,4506,0,approval,no
+2011-03,4-room,761,393000,4069,0,approval,no
+2011-03,5-room,514,460000,3941,0,approval,no
+2011-03,Executive,139,543000,3752,0,approval,no
+2011-03,Multi-generation,1,,,0,approval,no
+2011-04,All types,1980,398000,4231,0,approval,no
+2011-04,1-room,1,,,0,approval,no
+2011-04,2-room,24,245000,5422,0,approval,no
+2011-04,3-room,549,308000,4538,0,approval,no
+2011-04,4-room,757,397000,4154,0,approval,no
+2011-04,5-room,504,463500,3964,0,approval,no
+2011-04,Executive,143,561000,3881,0,approval,no
+2011-04,Multi-generation,2,,,0,approval,no
+2011-05,All types,1958,403000,4290,0,approval,no
+2011-05,2-room,17,250000,5717,0,approval,no
+2011-05,3-room,557,311000,4588,0,approval,no
+2011-05,4-room,731,400000,4151,0,approval,no
+2011-05,5-room,494,473000,4016,0,approval,no
+2011-05,Executive,158,566400,3973,0,approval,no
+2011-05,Multi-generation,1,,,0,approval,no
+2011-06,All types,2026,408944,4349,0,approval,no
+2011-06,1-room,2,,,0,approval,no
+2011-06,2-room,27,242000,5535,0,approval,no
+2011-06,3-room,544,315000,4701,0,approval,no
+2011-06,4-room,756,405000,4206,0,approval,no
+2011-06,5-room,522,480000,4100,0,approval,no
+2011-06,Executive,173,568000,3973,0,approval,no
+2011-06,Multi-generation,2,,,0,approval,no
+2011-07,All types,1996,415000,4418,0,approval,no
+2011-07,1-room,2,,,0,approval,no
+2011-07,2-room,21,255000,5426,0,approval,no
+2011-07,3-room,593,322000,4765,0,approval,no
+2011-07,4-room,702,415000,4297,0,approval,no
+2011-07,5-room,532,485000,4151,0,approval,no
+2011-07,Executive,146,569000,3929,0,approval,no
+2011-08,All types,1730,419500,4461,0,approval,no
+2011-08,1-room,1,,,0,approval,no
+2011-08,2-room,23,265000,6023,0,approval,no
+2011-08,3-room,495,325000,4784,0,approval,no
+2011-08,4-room,638,415000,4318,0,approval,no
+2011-08,5-room,436,493000,4262,0,approval,no
+2011-08,Executive,136,580000,4088,0,approval,no
+2011-08,Multi-generation,1,,,0,approval,no
+2011-09,All types,1790,420000,4535,0,approval,no
+2011-09,1-room,4,,,0,approval,no
+2011-09,2-room,21,262000,5682,0,approval,no
+2011-09,3-room,534,325750,4821,0,approval,no
+2011-09,4-room,666,423000,4431,0,approval,no
+2011-09,5-room,431,500000,4300,0,approval,no
+2011-09,Executive,133,590000,4062,0,approval,no
+2011-09,Multi-generation,1,,,0,approval,no
+2011-10,All types,1615,432000,4565,0,approval,no
+2011-10,2-room,15,260000,5860,0,approval,no
+2011-10,3-room,453,333000,4922,0,approval,no
+2011-10,4-room,588,426500,4426,0,approval,no
+2011-10,5-room,406,499344,4271,0,approval,no
+2011-10,Executive,153,585000,4120,0,approval,no
+2011-11,All types,1745,425000,4515,0,approval,no
+2011-11,2-room,22,260000,5778,0,approval,no
+2011-11,3-room,471,330000,4922,0,approval,no
+2011-11,4-room,681,420000,4362,0,approval,no
+2011-11,5-room,424,500000,4355,0,approval,no
+2011-11,Executive,147,592000,4113,0,approval,no
+2011-12,All types,1572,433250,4567,0,approval,no
+2011-12,1-room,2,,,0,approval,no
+2011-12,2-room,22,257500,5773,0,approval,no
+2011-12,3-room,439,334000,4915,0,approval,no
+2011-12,4-room,572,428000,4443,0,approval,no
+2011-12,5-room,397,510000,4336,0,approval,no
+2011-12,Executive,140,580000,4088,0,approval,no
+2012-01,All types,1559,432888,4595,0,approval,no
+2012-01,1-room,2,,,0,approval,no
+2012-01,2-room,14,260000,5884,0,approval,no
+2012-01,3-room,450,334000,4924,0,approval,no
+2012-01,4-room,562,428000,4432,0,approval,no
+2012-01,5-room,404,510000,4340,0,approval,no
+2012-01,Executive,126,610000,4217,0,approval,no
+2012-01,Multi-generation,1,,,0,approval,no
+2012-02,All types,1629,430000,4571,0,approval,no
+2012-02,2-room,13,258000,5786,0,approval,no
+2012-02,3-room,464,332000,4925,0,approval,no
+2012-02,4-room,633,430000,4452,0,approval,no
+2012-02,5-room,384,505000,4271,0,approval,no
+2012-02,Executive,135,600000,4192,0,approval,no
+2012-03,All types,2360,435000,4625,0,registration,no
+2012-03,2-room,25,265000,5761,0,registration,no
+2012-03,3-room,662,333000,4958,0,registration,no
+2012-03,4-room,921,432000,4476,0,registration,no
+2012-03,5-room,571,510000,4350,0,registration,no
+2012-03,Executive,179,603000,4267,0,registration,no
+2012-03,Multi-generation,2,,,0,registration,no
+2012-04,All types,2155,436000,4640,0,registration,no
+2012-04,2-room,23,268000,5778,0,registration,no
+2012-04,3-room,595,339000,5000,0,registration,no
+2012-04,4-room,850,432000,4500,0,registration,no
+2012-04,5-room,493,509000,4345,0,registration,no
+2012-04,Executive,193,605000,4231,0,registration,no
+2012-04,Multi-generation,1,,,0,registration,no
+2012-05,All types,2323,440000,4685,0,registration,no
+2012-05,2-room,19,265000,5911,0,registration,no
+2012-05,3-room,637,340000,5000,0,registration,no
+2012-05,4-room,915,435000,4578,0,registration,no
+2012-05,5-room,539,518888,4455,0,registration,no
+2012-05,Executive,210,610000,4312,0,registration,no
+2012-05,Multi-generation,3,,,0,registration,no
+2012-06,All types,1993,443000,4669,0,registration,no
+2012-06,1-room,1,,,0,registration,no
+2012-06,2-room,21,265000,5814,0,registration,no
+2012-06,3-room,548,340000,5000,0,registration,no
+2012-06,4-room,743,435000,4515,0,registration,no
+2012-06,5-room,481,518000,4409,0,registration,no
+2012-06,Executive,198,608500,4307,0,registration,no
+2012-06,Multi-generation,1,,,0,registration,no
+2012-07,All types,2179,442800,4690,1,registration,no
+2012-07,1-room,4,,,0,registration,no
+2012-07,2-room,22,267500,5898,0,registration,no
+2012-07,3-room,601,343000,5092,0,registration,no
+2012-07,4-room,819,438000,4556,0,registration,no
+2012-07,5-room,534,518000,4426,0,registration,no
+2012-07,Executive,199,605000,4306,1,registration,no
+2012-08,All types,2075,450000,4760,0,registration,no
+2012-08,1-room,3,,,0,registration,no
+2012-08,2-room,23,273000,6159,0,registration,no
+2012-08,3-room,551,347500,5147,0,registration,no
+2012-08,4-room,794,445000,4615,0,registration,no
+2012-08,5-room,524,522000,4500,0,registration,no
+2012-08,Executive,180,616500,4296,0,registration,no
+2012-09,All types,1760,455000,4782,0,registration,no
+2012-09,1-room,4,,,0,registration,no
+2012-09,2-room,22,264500,6111,0,registration,no
+2012-09,3-room,493,350000,5164,0,registration,no
+2012-09,4-room,635,450000,4628,0,registration,no
+2012-09,5-room,431,527000,4527,0,registration,no
+2012-09,Executive,173,618000,4459,0,registration,no
+2012-09,Multi-generation,2,,,0,registration,no
+2012-10,All types,1937,457000,4836,1,registration,no
+2012-10,2-room,15,280000,5956,0,registration,no
+2012-10,3-room,521,347000,5162,0,registration,no
+2012-10,4-room,764,452000,4712,0,registration,no
+2012-10,5-room,474,532500,4506,0,registration,no
+2012-10,Executive,163,630000,4539,1,registration,no
+2012-11,All types,1735,456000,4821,0,registration,no
+2012-11,1-room,2,,,0,registration,no
+2012-11,2-room,16,276000,6153,0,registration,no
+2012-11,3-room,483,350000,5206,0,registration,no
+2012-11,4-room,663,455000,4707,0,registration,no
+2012-11,5-room,401,535000,4564,0,registration,no
+2012-11,Executive,169,624000,4474,0,registration,no
+2012-11,Multi-generation,1,,,0,registration,no
+2012-12,All types,1493,458000,4819,0,registration,no
+2012-12,2-room,16,274000,5944,0,registration,no
+2012-12,3-room,429,353000,5221,0,registration,no
+2012-12,4-room,550,452000,4628,0,registration,no
+2012-12,5-room,353,526500,4478,0,registration,no
+2012-12,Executive,144,636000,4440,0,registration,no
+2012-12,Multi-generation,1,,,0,registration,no
+2013-01,All types,1633,460000,4857,0,registration,no
+2013-01,1-room,1,,,0,registration,no
+2013-01,2-room,25,278000,6043,0,registration,no
+2013-01,3-room,459,354000,5231,0,registration,no
+2013-01,4-room,571,450000,4679,0,registration,no
+2013-01,5-room,424,526500,4545,0,registration,no
+2013-01,Executive,151,622000,4423,0,registration,no
+2013-01,Multi-generation,2,,,0,registration,no
+2013-02,All types,886,452000,4954,0,registration,no
+2013-02,2-room,13,280000,6338,0,registration,no
+2013-02,3-room,269,352000,5224,0,registration,no
+2013-02,4-room,345,455000,4740,0,registration,no
+2013-02,5-room,204,550000,4553,0,registration,no
+2013-02,Executive,55,653000,4606,0,registration,no
+2013-03,All types,1306,455000,4946,0,registration,no
+2013-03,2-room,11,280000,6000,0,registration,no
+2013-03,3-room,405,353000,5274,0,registration,no
+2013-03,4-room,505,460000,4780,0,registration,no
+2013-03,5-room,281,540000,4573,0,registration,no
+2013-03,Executive,103,648000,4601,0,registration,no
+2013-03,Multi-generation,1,,,0,registration,no
+2013-04,All types,1692,470000,4923,1,registration,no
+2013-04,2-room,23,285000,6087,0,registration,no
+2013-04,3-room,465,355000,5235,1,registration,no
+2013-04,4-room,676,463000,4808,0,registration,no
+2013-04,5-room,371,548888,4691,0,registration,no
+2013-04,Executive,156,633444,4459,0,registration,no
+2013-04,Multi-generation,1,,,0,registration,no
+2013-05,All types,1605,463000,4959,1,registration,no
+2013-05,1-room,1,,,0,registration,no
+2013-05,2-room,19,278500,6250,0,registration,no
+2013-05,3-room,501,355000,5254,0,registration,no
+2013-05,4-room,594,465000,4856,0,registration,no
+2013-05,5-room,343,540000,4664,0,registration,no
+2013-05,Executive,147,643000,4493,1,registration,no
+2013-06,All types,1317,458000,4940,0,registration,no
+2013-06,1-room,1,,,0,registration,no
+2013-06,2-room,19,275000,6000,0,registration,no
+2013-06,3-room,397,355888,5247,0,registration,no
+2013-06,4-room,507,461000,4815,0,registration,no
+2013-06,5-room,299,533000,4533,0,registration,no
+2013-06,Executive,93,665000,4555,0,registration,no
+2013-06,Multi-generation,1,,,0,registration,no
+2013-07,All types,1484,460000,4867,0,registration,no
+2013-07,2-room,21,270000,5977,0,registration,no
+2013-07,3-room,424,354000,5191,0,registration,no
+2013-07,4-room,569,460000,4758,0,registration,no
+2013-07,5-room,347,538000,4645,0,registration,no
+2013-07,Executive,123,655000,4615,0,registration,no
+2013-08,All types,1354,458888.5,4923,0,registration,no
+2013-08,1-room,1,,,0,registration,no
+2013-08,2-room,10,274000,5980,0,registration,no
+2013-08,3-room,412,355000,5182,0,registration,no
+2013-08,4-room,515,460000,4736,0,registration,no
+2013-08,5-room,308,540000,4605,0,registration,no
+2013-08,Executive,107,640000,4521,0,registration,no
+2013-08,Multi-generation,1,,,0,registration,no
+2013-09,All types,1212,450000,4879,0,registration,no
+2013-09,1-room,1,,,0,registration,no
+2013-09,2-room,14,280000,6225,0,registration,no
+2013-09,3-room,375,350000,5149,0,registration,no
+2013-09,4-room,465,450000,4714,0,registration,no
+2013-09,5-room,260,540000,4636,0,registration,no
+2013-09,Executive,97,650000,4493,0,registration,no
+2013-10,All types,1391,448000,4836,0,registration,no
+2013-10,1-room,1,,,0,registration,no
+2013-10,2-room,22,276500,5811,0,registration,no
+2013-10,3-room,432,345000,5119,0,registration,no
+2013-10,4-room,512,450000,4680,0,registration,no
+2013-10,5-room,314,530500,4430,0,registration,no
+2013-10,Executive,109,655000,4623,0,registration,no
+2013-10,Multi-generation,1,,,0,registration,no
+2013-11,All types,1209,442000,4795,1,registration,no
+2013-11,2-room,16,271500,6033,0,registration,no
+2013-11,3-room,368,343000,5113,0,registration,no
+2013-11,4-room,499,446800,4615,0,registration,no
+2013-11,5-room,225,522000,4390,0,registration,no
+2013-11,Executive,101,640000,4361,1,registration,no
+2013-12,All types,1008,440000,4811,0,registration,no
+2013-12,2-room,15,263000,5714,0,registration,no
+2013-12,3-room,306,341500,5067,0,registration,no
+2013-12,4-room,407,445000,4634,0,registration,no
+2013-12,5-room,200,530944,4524,0,registration,no
+2013-12,Executive,80,642500,4427,0,registration,no
+2014-01,All types,1098,435000,4765,0,registration,no
+2014-01,1-room,2,,,0,registration,no
+2014-01,2-room,12,270250,6118,0,registration,no
+2014-01,3-room,378,341194,5042,0,registration,no
+2014-01,4-room,412,445000,4633,0,registration,no
+2014-01,5-room,224,515000,4333,0,registration,no
+2014-01,Executive,70,642500,4498,0,registration,no
+2014-02,All types,959,425000,4685,0,registration,no
+2014-02,1-room,2,,,0,registration,no
+2014-02,2-room,11,265000,5833,0,registration,no
+2014-02,3-room,302,335000,4932,0,registration,no
+2014-02,4-room,395,439000,4528,0,registration,no
+2014-02,5-room,181,520000,4380,0,registration,no
+2014-02,Executive,68,629000,4397,0,registration,no
+2014-03,All types,1444,430000,4720,0,registration,no
+2014-03,2-room,22,263000,5802,0,registration,no
+2014-03,3-room,474,338000,4910,0,registration,no
+2014-03,4-room,573,440000,4588,0,registration,no
+2014-03,5-room,296,517750,4421,0,registration,no
+2014-03,Executive,78,622000,4437,0,registration,no
+2014-03,Multi-generation,1,,,0,registration,no
+2014-04,All types,1557,425000,4688,0,registration,no
+2014-04,2-room,20,265000,5856,0,registration,no
+2014-04,3-room,523,340000,5000,0,registration,no
+2014-04,4-room,561,433000,4510,0,registration,no
+2014-04,5-room,352,515000,4380,0,registration,no
+2014-04,Executive,101,623000,4497,0,registration,no
+2014-05,All types,1447,420000,4647,0,registration,no
+2014-05,1-room,1,,,0,registration,no
+2014-05,2-room,18,270500,5753,0,registration,no
+2014-05,3-room,446,332000,4910,0,registration,no
+2014-05,4-room,598,427500,4515,0,registration,no
+2014-05,5-room,293,508000,4418,0,registration,no
+2014-05,Executive,90,627500,4309,0,registration,no
+2014-05,Multi-generation,1,,,0,registration,no
+2014-06,All types,1223,420000,4591,0,registration,no
+2014-06,1-room,1,,,0,registration,no
+2014-06,2-room,14,256500,5652,0,registration,no
+2014-06,3-room,387,330000,4875,0,registration,no
+2014-06,4-room,479,425000,4400,0,registration,no
+2014-06,5-room,265,500000,4303,0,registration,no
+2014-06,Executive,77,638000,4514,0,registration,no
+2014-07,All types,1352,414400,4553,0,registration,no
+2014-07,1-room,3,,,0,registration,no
+2014-07,2-room,18,261500,5674,0,registration,no
+2014-07,3-room,436,325000,4850,0,registration,no
+2014-07,4-room,517,416000,4345,0,registration,no
+2014-07,5-room,276,505000,4316,0,registration,no
+2014-07,Executive,102,637500,4440,0,registration,no
+2014-08,All types,1329,420000,4478,0,registration,no
+2014-08,2-room,9,,,0,registration,no
+2014-08,3-room,389,325000,4797,0,registration,no
+2014-08,4-room,541,420000,4311,0,registration,no
+2014-08,5-room,306,500000,4283,0,registration,no
+2014-08,Executive,84,610000,4287,0,registration,no
+2014-09,All types,1472,410000,4462,0,registration,no
+2014-09,1-room,1,,,0,registration,no
+2014-09,2-room,12,263000,5932,0,registration,no
+2014-09,3-room,459,322500,4776,0,registration,no
+2014-09,4-room,570,408500,4266,0,registration,no
+2014-09,5-room,328,485000,4157,0,registration,no
+2014-09,Executive,101,620000,4346,0,registration,no
+2014-09,Multi-generation,1,,,0,registration,no
+2014-10,All types,1560,417000,4438,1,registration,no
+2014-10,1-room,4,,,0,registration,no
+2014-10,2-room,13,255000,5714,0,registration,no
+2014-10,3-room,455,320000,4727,0,registration,no
+2014-10,4-room,616,415000,4297,0,registration,no
+2014-10,5-room,375,485000,4167,0,registration,no
+2014-10,Executive,97,622500,4349,1,registration,no
+2014-11,All types,1351,408000,4403,0,registration,no
+2014-11,1-room,2,,,0,registration,no
+2014-11,2-room,10,268000,5867,0,registration,no
+2014-11,3-room,410,320000,4702,0,registration,no
+2014-11,4-room,546,410000,4217,0,registration,no
+2014-11,5-room,288,488500,4170,0,registration,no
+2014-11,Executive,95,590500,4212,0,registration,no
+2014-12,All types,1304,410000,4385,1,registration,no
+2014-12,1-room,4,,,0,registration,no
+2014-12,2-room,12,264000,5659,0,registration,no
+2014-12,3-room,380,315000,4659,0,registration,no
+2014-12,4-room,523,412000,4278,0,registration,no
+2014-12,5-room,284,485000,4101,0,registration,no
+2014-12,Executive,101,593000,4320,1,registration,no
+2015-01,All types,1250,415000,4360,0,registration,no
+2015-01,2-room,7,,,0,registration,no
+2015-01,3-room,357,313000,4615,0,registration,no
+2015-01,4-room,500,410000,4262,0,registration,no
+2015-01,5-room,292,489000,4173,0,registration,no
+2015-01,Executive,94,592500,4178,0,registration,no
+2015-02,All types,1151,405000,4328,3,registration,no
+2015-02,1-room,1,,,0,registration,no
+2015-02,2-room,9,,,0,registration,no
+2015-02,3-room,324,318000,4615,0,registration,no
+2015-02,4-room,475,405000,4222,0,registration,no
+2015-02,5-room,268,471500,4061,3,registration,no
+2015-02,Executive,74,600000,4128,0,registration,no
+2015-03,All types,1348,403000,4342,2,registration,no
+2015-03,1-room,1,,,0,registration,no
+2015-03,2-room,14,247844,5468,0,registration,no
+2015-03,3-room,412,310000,4566,1,registration,no
+2015-03,4-room,523,405000,4172,0,registration,no
+2015-03,5-room,306,485000,4054,1,registration,no
+2015-03,Executive,92,614500,4352,0,registration,no
+2015-04,All types,1630,406000,4338,3,registration,no
+2015-04,1-room,1,,,0,registration,no
+2015-04,2-room,27,245000,5477,0,registration,no
+2015-04,3-room,452,310000,4589,0,registration,no
+2015-04,4-room,658,408444,4278,0,registration,no
+2015-04,5-room,390,470000,4016,2,registration,no
+2015-04,Executive,102,591000,4155,1,registration,no
+2015-05,All types,1567,410000,4297,0,registration,no
+2015-05,1-room,1,,,0,registration,no
+2015-05,2-room,9,,,0,registration,no
+2015-05,3-room,400,310000,4552,0,registration,no
+2015-05,4-room,660,400000,4137,0,registration,no
+2015-05,5-room,367,475000,4050,0,registration,no
+2015-05,Executive,130,610000,4311,0,registration,no
+2015-06,All types,1706,405000,4373,0,registration,no
+2015-06,2-room,12,246444,5625,0,registration,no
+2015-06,3-room,523,310000,4588,0,registration,no
+2015-06,4-room,673,405000,4222,0,registration,no
+2015-06,5-room,381,480000,4136,0,registration,no
+2015-06,Executive,116,617500,4319,0,registration,no
+2015-06,Multi-generation,1,,,0,registration,no
+2015-07,All types,1551,405000,4265,0,registration,no
+2015-07,2-room,8,,,0,registration,no
+2015-07,3-room,416,310000,4591,0,registration,no
+2015-07,4-room,637,398000,4167,0,registration,no
+2015-07,5-room,382,460000,3922,0,registration,no
+2015-07,Executive,108,617500,4252,0,registration,no
+2015-08,All types,1449,403000,4299,1,registration,no
+2015-08,2-room,11,238000,5357,0,registration,no
+2015-08,3-room,410,310000,4567,0,registration,no
+2015-08,4-room,571,400000,4192,0,registration,no
+2015-08,5-room,347,475000,4000,1,registration,no
+2015-08,Executive,110,593750,4146,0,registration,no
+2015-09,All types,1498,405500,4260,1,registration,no
+2015-09,1-room,2,,,0,registration,no
+2015-09,2-room,6,,,0,registration,no
+2015-09,3-room,402,310000,4552,0,registration,no
+2015-09,4-room,596,400000,4175,0,registration,no
+2015-09,5-room,358,470000,4028,0,registration,no
+2015-09,Executive,134,581000,4155,1,registration,no
+2015-10,All types,1748,400000,4280,0,registration,no
+2015-10,1-room,2,,,0,registration,no
+2015-10,2-room,15,246500,5455,0,registration,no
+2015-10,3-room,498,308000,4552,0,registration,no
+2015-10,4-room,716,400000,4146,0,registration,no
+2015-10,5-room,383,461000,3982,0,registration,no
+2015-10,Executive,134,600000,4223,0,registration,no
+2015-11,All types,1470,408000,4286,1,registration,no
+2015-11,1-room,1,,,0,registration,no
+2015-11,2-room,16,240000,5404,0,registration,no
+2015-11,3-room,395,310000,4545,0,registration,no
+2015-11,4-room,590,402000,4225,0,registration,no
+2015-11,5-room,334,475000,4018,1,registration,no
+2015-11,Executive,134,600000,4171,0,registration,no
+2015-12,All types,1412,410000,4292,1,registration,no
+2015-12,2-room,12,239500,5588,0,registration,no
+2015-12,3-room,394,308444,4548,0,registration,no
+2015-12,4-room,541,402000,4176,0,registration,no
+2015-12,5-room,342,476500,4091,1,registration,no
+2015-12,Executive,123,602500,4231,0,registration,no
+2016-01,All types,1280,400000,4273,2,registration,no
+2016-01,2-room,10,228500,5288,0,registration,no
+2016-01,3-room,354,310000,4495,0,registration,no
+2016-01,4-room,539,400000,4167,0,registration,no
+2016-01,5-room,284,479000,4097,2,registration,no
+2016-01,Executive,93,620000,4354,0,registration,no
+2016-02,All types,1200,405500,4291,0,registration,no
+2016-02,1-room,1,,,0,registration,no
+2016-02,2-room,8,,,0,registration,no
+2016-02,3-room,310,305000,4500,0,registration,no
+2016-02,4-room,494,400000,4205,0,registration,no
+2016-02,5-room,290,476500,4054,0,registration,no
+2016-02,Executive,97,613888,4286,0,registration,no
+2016-03,All types,1655,410000,4308,2,registration,no
+2016-03,2-room,17,245000,5331,0,registration,no
+2016-03,3-room,441,309000,4552,0,registration,no
+2016-03,4-room,662,405000,4206,0,registration,no
+2016-03,5-room,388,478444,4057,2,registration,no
+2016-03,Executive,146,590000,4091,0,registration,no
+2016-03,Multi-generation,1,,,0,registration,no
+2016-04,All types,1824,410000,4276,0,registration,no
+2016-04,2-room,19,250000,5556,0,registration,no
+2016-04,3-room,456,310000,4563,0,registration,no
+2016-04,4-room,792,402352.5,4201,0,registration,no
+2016-04,5-room,433,470000,4036,0,registration,no
+2016-04,Executive,124,595000,4136,0,registration,no
+2016-05,All types,1829,414000,4273,2,registration,no
+2016-05,1-room,3,,,0,registration,no
+2016-05,2-room,15,250000,5435,0,registration,no
+2016-05,3-room,429,310000,4552,0,registration,no
+2016-05,4-room,800,406044,4184,0,registration,no
+2016-05,5-room,433,470000,4081,2,registration,no
+2016-05,Executive,148,593444,4124,0,registration,no
+2016-05,Multi-generation,1,,,0,registration,no
+2016-06,All types,1827,408000,4282,1,registration,no
+2016-06,2-room,22,239500,5450,0,registration,no
+2016-06,3-room,493,310000,4531,0,registration,no
+2016-06,4-room,740,402100,4198,0,registration,no
+2016-06,5-room,437,475000,4050,1,registration,no
+2016-06,Executive,135,600000,4216,0,registration,no
+2016-07,All types,1572,416750,4364,2,registration,no
+2016-07,2-room,18,240000,5755,0,registration,no
+2016-07,3-room,428,309500,4522,0,registration,no
+2016-07,4-room,641,412000,4311,0,registration,no
+2016-07,5-room,355,480000,4167,2,registration,no
+2016-07,Executive,130,626000,4313,0,registration,no
+2016-08,All types,1882,403000,4308,4,registration,no
+2016-08,2-room,19,240000,5333,0,registration,no
+2016-08,3-room,498,310000,4530,0,registration,no
+2016-08,4-room,781,405000,4255,0,registration,no
+2016-08,5-room,433,465000,3982,3,registration,no
+2016-08,Executive,151,615000,4354,1,registration,no
+2016-09,All types,1668,410000,4296,2,registration,no
+2016-09,2-room,17,260000,5426,0,registration,no
+2016-09,3-room,426,300000,4464,0,registration,no
+2016-09,4-room,682,405000,4208,0,registration,no
+2016-09,5-room,412,485444,4170,2,registration,no
+2016-09,Executive,130,601500,4195,0,registration,no
+2016-09,Multi-generation,1,,,0,registration,no
+2016-10,All types,1678,408500,4308,1,registration,no
+2016-10,1-room,1,,,0,registration,no
+2016-10,2-room,21,250000,5682,0,registration,no
+2016-10,3-room,446,305000,4522,0,registration,no
+2016-10,4-room,692,410000,4286,0,registration,no
+2016-10,5-room,403,470000,4000,1,registration,no
+2016-10,Executive,115,595000,4156,0,registration,no
+2016-11,All types,1580,410000,4281,3,registration,no
+2016-11,2-room,11,235000,5600,0,registration,no
+2016-11,3-room,404,305000,4508,0,registration,no
+2016-11,4-room,666,405000,4209,0,registration,no
+2016-11,5-room,368,475000,4056,3,registration,no
+2016-11,Executive,131,600000,4120,0,registration,no
+2016-12,All types,1378,410000,4314,1,registration,no
+2016-12,2-room,25,245000,5319,0,registration,no
+2016-12,3-room,353,305000,4533,1,registration,no
+2016-12,4-room,561,410000,4295,0,registration,no
+2016-12,5-room,349,465000,3946,0,registration,no
+2016-12,Executive,89,600000,4200,0,registration,no
+2016-12,Multi-generation,1,,,0,registration,no
+2017-01,All types,1185,405000,4294,2,registration,no
+2017-01,2-room,18,239000,5301,0,registration,no
+2017-01,3-room,332,305000,4532,0,registration,no
+2017-01,4-room,500,410000,4178,0,registration,no
+2017-01,5-room,256,476944,4044,2,registration,no
+2017-01,Executive,79,600000,4164,0,registration,no
+2017-02,All types,1085,415000,4322,1,registration,no
+2017-02,2-room,15,238000,5409,0,registration,no
+2017-02,3-room,262,305000,4531,0,registration,no
+2017-02,4-room,430,408000,4310,0,registration,no
+2017-02,5-room,274,483500,4076,1,registration,no
+2017-02,Executive,104,587000,4239,0,registration,no
+2017-03,All types,1903,415000,4331,4,registration,no
+2017-03,1-room,2,,,0,registration,no
+2017-03,2-room,16,255500,5367,0,registration,no
+2017-03,3-room,492,306000,4478,0,registration,no
+2017-03,4-room,795,418000,4388,0,registration,no
+2017-03,5-room,453,477000,4000,3,registration,no
+2017-03,Executive,145,600000,4242,1,registration,no
+2017-04,All types,1839,408000,4299,2,registration,no
+2017-04,2-room,19,235000,5375,0,registration,no
+2017-04,3-room,463,305000,4456,0,registration,no
+2017-04,4-room,804,400000,4208,0,registration,no
+2017-04,5-room,426,486444,4134,2,registration,no
+2017-04,Executive,127,592000,4173,0,registration,no
+2017-05,All types,1980,410000,4270,6,registration,no
+2017-05,1-room,1,,,0,registration,no
+2017-05,2-room,18,249000,5370,0,registration,no
+2017-05,3-room,504,305000,4433,0,registration,no
+2017-05,4-room,825,408000,4238,0,registration,no
+2017-05,5-room,488,480000,4107,5,registration,no
+2017-05,Executive,144,587500,4159,1,registration,no
+2017-06,All types,1747,415000,4293,5,registration,no
+2017-06,2-room,24,242000,5400,0,registration,no
+2017-06,3-room,418,308000,4473,0,registration,no
+2017-06,4-room,737,408000,4293,0,registration,no
+2017-06,5-room,414,468000,3986,4,registration,no
+2017-06,Executive,154,610000,4221,1,registration,no
+2017-07,All types,1780,405000,4243,9,registration,no
+2017-07,1-room,2,,,0,registration,no
+2017-07,2-room,24,240000,4923,0,registration,no
+2017-07,3-room,433,300000,4403,0,registration,no
+2017-07,4-room,764,400004,4189,0,registration,no
+2017-07,5-room,418,468000,4091,6,registration,no
+2017-07,Executive,139,605000,4258,3,registration,no
+2017-08,All types,1960,415000,4280,3,registration,no
+2017-08,1-room,1,,,0,registration,no
+2017-08,2-room,22,237500,5200,0,registration,no
+2017-08,3-room,482,300000,4407,0,registration,no
+2017-08,4-room,794,414000,4301,0,registration,no
+2017-08,5-room,509,475000,4091,3,registration,no
+2017-08,Executive,152,620000,4251,0,registration,no
+2017-09,All types,1680,418000,4278,3,registration,no
+2017-09,1-room,2,,,0,registration,no
+2017-09,2-room,14,237500,5256,0,registration,no
+2017-09,3-room,359,300000,4408,0,registration,no
+2017-09,4-room,748,410000,4278,0,registration,no
+2017-09,5-room,430,474500,4045,2,registration,no
+2017-09,Executive,126,611500,4289,1,registration,no
+2017-09,Multi-generation,1,,,0,registration,no
+2017-10,All types,1785,410000,4269,2,registration,no
+2017-10,2-room,9,,,0,registration,no
+2017-10,3-room,460,300000,4410,0,registration,no
+2017-10,4-room,739,400000,4216,0,registration,no
+2017-10,5-room,418,480000,4074,2,registration,no
+2017-10,Executive,159,590000,4212,0,registration,no
+2017-11,All types,1980,410000,4254,5,registration,no
+2017-11,1-room,1,,,0,registration,no
+2017-11,2-room,25,223998,5106,0,registration,no
+2017-11,3-room,483,298000,4324,0,registration,no
+2017-11,4-room,825,407000,4280,0,registration,no
+2017-11,5-room,491,485000,4091,5,registration,no
+2017-11,Executive,153,605000,4211,0,registration,no
+2017-11,Multi-generation,2,,,0,registration,no
+2017-12,All types,1585,418000,4252,4,registration,no
+2017-12,2-room,15,250000,5375,0,registration,no
+2017-12,3-room,359,292000,4343,1,registration,no
+2017-12,4-room,643,405000,4233,0,registration,no
+2017-12,5-room,425,475000,4062,2,registration,no
+2017-12,Executive,142,603500,4254,1,registration,no
+2017-12,Multi-generation,1,,,0,registration,no
+2018-01,All types,1072,415000,4286,1,registration,no
+2018-01,2-room,15,230000,5271,0,registration,no
+2018-01,3-room,261,295000,4338,0,registration,no
+2018-01,4-room,427,410000,4286,0,registration,no
+2018-01,5-room,264,485000,4044,0,registration,no
+2018-01,Executive,105,628000,4301,1,registration,no
+2018-02,All types,1183,408000,4245,3,registration,no
+2018-02,1-room,1,,,0,registration,no
+2018-02,2-room,14,225434,5010,0,registration,no
+2018-02,3-room,275,289000,4293,0,registration,no
+2018-02,4-room,494,400000,4168,0,registration,no
+2018-02,5-room,286,490000,4165,3,registration,no
+2018-02,Executive,113,605000,4262,0,registration,no
+2018-03,All types,1881,418000,4239,8,registration,no
+2018-03,2-room,23,235000,5222,0,registration,no
+2018-03,3-room,407,295000,4328,0,registration,no
+2018-03,4-room,763,410000,4333,0,registration,no
+2018-03,5-room,497,485000,4073,7,registration,no
+2018-03,Executive,191,585000,4136,1,registration,no
+2018-04,All types,1838,410000,4235,5,registration,no
+2018-04,2-room,21,228000,4894,0,registration,no
+2018-04,3-room,438,293650,4306,0,registration,no
+2018-04,4-room,734,405000,4186,0,registration,no
+2018-04,5-room,466,480000,4112,3,registration,no
+2018-04,Executive,178,610000,4244,2,registration,no
+2018-04,Multi-generation,1,,,0,registration,no
+2018-05,All types,1740,412000,4231,1,registration,no
+2018-05,2-room,24,229000,5144,0,registration,no
+2018-05,3-room,386,293675,4328,0,registration,no
+2018-05,4-room,695,400000,4211,0,registration,no
+2018-05,5-room,462,480000,4036,1,registration,no
+2018-05,Executive,172,628000,4375,0,registration,no
+2018-05,Multi-generation,1,,,0,registration,no
+2018-06,All types,1975,410000,4208,11,registration,no
+2018-06,1-room,3,,,0,registration,no
+2018-06,2-room,31,240000,5319,0,registration,no
+2018-06,3-room,473,293000,4328,0,registration,no
+2018-06,4-room,779,405000,4194,1,registration,no
+2018-06,5-room,534,475000,4000,9,registration,no
+2018-06,Executive,154,590000,4125,1,registration,no
+2018-06,Multi-generation,1,,,0,registration,no
+2018-07,All types,2539,415000,4211,6,registration,no
+2018-07,1-room,1,,,0,registration,no
+2018-07,2-room,30,238500,5111,0,registration,no
+2018-07,3-room,582,293000,4284,0,registration,no
+2018-07,4-room,1008,405000,4222,2,registration,no
+2018-07,5-room,675,471000,4032,2,registration,no
+2018-07,Executive,242,615000,4239,2,registration,no
+2018-07,Multi-generation,1,,,0,registration,no
+2018-08,All types,2067,405000,4233,9,registration,no
+2018-08,1-room,2,,,0,registration,no
+2018-08,2-room,34,230000,5000,0,registration,no
+2018-08,3-room,492,290000,4262,0,registration,no
+2018-08,4-room,840,400000,4207,0,registration,no
+2018-08,5-room,525,480000,4064,8,registration,no
+2018-08,Executive,172,630000,4351,1,registration,no
+2018-08,Multi-generation,2,,,0,registration,no
+2018-09,All types,1985,400000,4179,7,registration,no
+2018-09,2-room,23,230000,5000,0,registration,no
+2018-09,3-room,490,285000,4245,1,registration,no
+2018-09,4-room,798,400000,4205,1,registration,no
+2018-09,5-room,499,460000,3919,4,registration,no
+2018-09,Executive,173,618000,4301,1,registration,no
+2018-09,Multi-generation,2,,,0,registration,no
+2018-10,All types,1992,398500,4146,8,registration,no
+2018-10,2-room,22,235000,5000,0,registration,no
+2018-10,3-room,506,290000,4263,0,registration,no
+2018-10,4-room,840,396000,4118,0,registration,no
+2018-10,5-room,484,470000,4015,6,registration,no
+2018-10,Executive,134,606500,4187,2,registration,no
+2018-10,Multi-generation,6,,,0,registration,no
+2018-11,All types,1866,395500,4165,8,registration,no
+2018-11,1-room,2,,,0,registration,no
+2018-11,2-room,29,218000,4851,0,registration,no
+2018-11,3-room,452,288000,4205,0,registration,no
+2018-11,4-room,794,395000,4173,4,registration,no
+2018-11,5-room,443,465000,3968,1,registration,no
+2018-11,Executive,145,620000,4252,3,registration,no
+2018-11,Multi-generation,1,,,0,registration,no
+2018-12,All types,1423,395000,4178,4,registration,no
+2018-12,2-room,20,220000,4807,0,registration,no
+2018-12,3-room,357,285000,4242,0,registration,no
+2018-12,4-room,597,395000,4144,1,registration,no
+2018-12,5-room,352,477444,4072,3,registration,no
+2018-12,Executive,97,600000,4196,0,registration,no
+2019-01,All types,1550,395000,4135,6,registration,no
+2019-01,1-room,1,,,0,registration,no
+2019-01,2-room,18,236000,5151,0,registration,no
+2019-01,3-room,393,285000,4179,0,registration,no
+2019-01,4-room,650,395000,4130,0,registration,no
+2019-01,5-room,366,470000,3991,6,registration,no
+2019-01,Executive,122,600000,4151,0,registration,no
+2019-02,All types,1304,393000,4176,4,registration,no
+2019-02,1-room,2,,,0,registration,no
+2019-02,2-room,25,225000,4889,0,registration,no
+2019-02,3-room,330,283000,4163,0,registration,no
+2019-02,4-room,543,393888,4146,0,registration,no
+2019-02,5-room,312,475000,4091,3,registration,no
+2019-02,Executive,91,600000,4178,1,registration,no
+2019-02,Multi-generation,1,,,0,registration,no
+2019-03,All types,1653,400000,4194,7,registration,no
+2019-03,1-room,3,,,0,registration,no
+2019-03,2-room,31,225000,4778,0,registration,no
+2019-03,3-room,406,280000,4146,0,registration,no
+2019-03,4-room,701,400000,4217,0,registration,no
+2019-03,5-room,401,488000,4091,5,registration,no
+2019-03,Executive,111,600888,4218,2,registration,no
+2019-04,All types,1915,400000,4154,5,registration,no
+2019-04,1-room,1,,,0,registration,no
+2019-04,2-room,26,232500,5084,0,registration,no
+2019-04,3-room,454,280000,4137,0,registration,no
+2019-04,4-room,828,398500,4139,0,registration,no
+2019-04,5-room,464,499000,4151,4,registration,no
+2019-04,Executive,141,585000,4120,1,registration,no
+2019-04,Multi-generation,1,,,0,registration,no
+2019-05,All types,2070,400000,4167,8,registration,no
+2019-05,1-room,3,,,0,registration,no
+2019-05,2-room,32,229000,4894,0,registration,no
+2019-05,3-room,494,280000,4180,0,registration,no
+2019-05,4-room,865,395000,4143,2,registration,no
+2019-05,5-room,506,475000,4088,5,registration,no
+2019-05,Executive,168,593500,4110,1,registration,no
+2019-05,Multi-generation,2,,,0,registration,no
+2019-06,All types,1884,400000,4130,6,registration,no
+2019-06,2-room,30,225000,4731,0,registration,no
+2019-06,3-room,452,280000,4110,0,registration,no
+2019-06,4-room,791,400000,4151,1,registration,no
+2019-06,5-room,472,476500,4034,5,registration,no
+2019-06,Executive,136,585000,4112,0,registration,no
+2019-06,Multi-generation,3,,,0,registration,no
+2019-07,All types,2114,405000,4165,8,registration,no
+2019-07,2-room,47,227000,4894,0,registration,no
+2019-07,3-room,502,281500,4104,0,registration,no
+2019-07,4-room,848,400000,4185,2,registration,no
+2019-07,5-room,556,484000,4103,4,registration,no
+2019-07,Executive,158,597500,4137,2,registration,no
+2019-07,Multi-generation,3,,,0,registration,no
+2019-08,All types,1902,405000,4205,9,registration,no
+2019-08,2-room,44,225500,4837,0,registration,no
+2019-08,3-room,440,288000,4204,0,registration,no
+2019-08,4-room,804,400000,4239,2,registration,no
+2019-08,5-room,452,480000,4136,7,registration,no
+2019-08,Executive,160,571900,3985,0,registration,no
+2019-08,Multi-generation,2,,,0,registration,no
+2019-09,All types,1830,400000,4152,4,registration,no
+2019-09,1-room,1,,,0,registration,no
+2019-09,2-room,42,226500,4894,0,registration,no
+2019-09,3-room,467,280000,4154,0,registration,no
+2019-09,4-room,719,397000,4162,1,registration,no
+2019-09,5-room,459,480000,4073,2,registration,no
+2019-09,Executive,142,605500,4121,1,registration,no
+2019-10,All types,2206,400444,4195,1,registration,no
+2019-10,2-room,42,225500,4882,0,registration,no
+2019-10,3-room,561,285000,4153,0,registration,no
+2019-10,4-room,900,400000,4268,0,registration,no
+2019-10,5-room,535,488000,4139,1,registration,no
+2019-10,Executive,167,602888,4077,0,registration,no
+2019-10,Multi-generation,1,,,0,registration,no
+2019-11,All types,1910,405000,4212,4,registration,no
+2019-11,2-room,43,220000,4783,0,registration,no
+2019-11,3-room,449,285888,4179,0,registration,no
+2019-11,4-room,814,405000,4235,1,registration,no
+2019-11,5-room,473,490000,4100,2,registration,no
+2019-11,Executive,130,612000,4244,1,registration,no
+2019-11,Multi-generation,1,,,0,registration,no
+2019-12,All types,1848,405000,4194,2,registration,no
+2019-12,2-room,34,225500,4831,0,registration,no
+2019-12,3-room,475,285000,4110,0,registration,no
+2019-12,4-room,765,405000,4261,1,registration,no
+2019-12,5-room,431,485000,4107,0,registration,no
+2019-12,Executive,143,590000,4219,1,registration,no
+2020-01,All types,1911,400000,4201,4,registration,no
+2020-01,2-room,34,225750,4935,0,registration,no
+2020-01,3-room,453,290000,4219,0,registration,no
+2020-01,4-room,824,395000,4217,1,registration,no
+2020-01,5-room,469,493000,4126,2,registration,no
+2020-01,Executive,131,590000,4134,1,registration,no
+2020-02,All types,1661,408000,4239,4,registration,no
+2020-02,1-room,1,,,0,registration,no
+2020-02,2-room,38,231000,4968,0,registration,no
+2020-02,3-room,366,290000,4184,0,registration,no
+2020-02,4-room,736,400000,4226,0,registration,no
+2020-02,5-room,407,505000,4233,3,registration,no
+2020-02,Executive,113,606500,4207,1,registration,no
+2020-03,All types,1937,412000,4254,5,registration,no
+2020-03,1-room,2,,,0,registration,no
+2020-03,2-room,50,234500,4925,0,registration,no
+2020-03,3-room,458,280000,4154,0,registration,no
+2020-03,4-room,815,410000,4340,1,registration,no
+2020-03,5-room,473,500000,4211,3,registration,no
+2020-03,Executive,139,612000,4200,1,registration,no
+2020-04,All types,424,424000,4233,1,registration,no
+2020-04,2-room,4,,,0,registration,no
+2020-04,3-room,95,278000,4029,0,registration,no
+2020-04,4-room,174,410000,4348,0,registration,no
+2020-04,5-room,113,502000,4393,1,registration,no
+2020-04,Executive,38,587500,4133,0,registration,no
+2020-05,All types,363,430000,4242,2,registration,no
+2020-05,1-room,1,,,0,registration,no
+2020-05,2-room,8,,,0,registration,no
+2020-05,3-room,85,282000,4153,0,registration,no
+2020-05,4-room,129,422000,4511,0,registration,no
+2020-05,5-room,106,505000,4228,1,registration,no
+2020-05,Executive,34,575000,4029,1,registration,no
+2020-06,All types,2438,405000,4203,8,registration,no
+2020-06,1-room,2,,,0,registration,no
+2020-06,2-room,45,228000,4889,0,registration,no
+2020-06,3-room,639,285000,4143,0,registration,no
+2020-06,4-room,982,409000,4286,2,registration,no
+2020-06,5-room,588,488000,4110,6,registration,no
+2020-06,Executive,182,581500,4068,0,registration,no
+2020-07,All types,2456,413000,4287,9,registration,no
+2020-07,1-room,2,,,0,registration,no
+2020-07,2-room,62,225000,5033,0,registration,no
+2020-07,3-room,614,285000,4179,0,registration,no
+2020-07,4-room,985,410000,4368,2,registration,no
+2020-07,5-room,599,508000,4241,5,registration,no
+2020-07,Executive,193,580000,4102,2,registration,no
+2020-07,Multi-generation,1,,,0,registration,no
+2020-08,All types,2426,425000,4298,5,registration,no
+2020-08,2-room,42,221500,4892,0,registration,no
+2020-08,3-room,563,293000,4265,0,registration,no
+2020-08,4-room,974,418000,4435,1,registration,no
+2020-08,5-room,631,490000,4099,4,registration,no
+2020-08,Executive,215,615000,4225,0,registration,no
+2020-08,Multi-generation,1,,,0,registration,no
+2020-09,All types,2482,431000,4384,8,registration,no
+2020-09,2-room,38,233500,5000,0,registration,no
+2020-09,3-room,548,298500,4328,1,registration,no
+2020-09,4-room,1054,420000,4457,1,registration,no
+2020-09,5-room,643,510000,4318,4,registration,no
+2020-09,Executive,197,620000,4336,2,registration,no
+2020-09,Multi-generation,2,,,0,registration,no
+2020-10,All types,2427,450000,4516,13,registration,no
+2020-10,2-room,40,235500,5011,0,registration,no
+2020-10,3-room,504,308444,4460,0,registration,no
+2020-10,4-room,1008,436000,4628,3,registration,no
+2020-10,5-room,640,515000,4343,8,registration,no
+2020-10,Executive,232,632500,4333,2,registration,no
+2020-10,Multi-generation,3,,,0,registration,no
+2020-11,All types,2322,446888,4538,13,registration,no
+2020-11,1-room,2,,,0,registration,no
+2020-11,2-room,27,239800,5109,0,registration,no
+2020-11,3-room,512,310000,4507,0,registration,no
+2020-11,4-room,972,430000,4620,2,registration,no
+2020-11,5-room,618,525000,4460,10,registration,no
+2020-11,Executive,190,630000,4413,1,registration,no
+2020-11,Multi-generation,1,,,0,registration,no
+2020-12,All types,2486,450500,4577,10,registration,no
+2020-12,2-room,30,241000,5220,0,registration,no
+2020-12,3-room,547,305000,4478,0,registration,no
+2020-12,4-room,994,440000,4677,1,registration,no
+2020-12,5-room,697,530000,4500,8,registration,no
+2020-12,Executive,218,650000,4464,1,registration,no
+2021-01,All types,2491,460000,4624,13,registration,no
+2021-01,1-room,1,,,0,registration,no
+2021-01,2-room,38,245000,5441,0,registration,no
+2021-01,3-room,532,317000,4552,0,registration,no
+2021-01,4-room,1046,448000,4735,0,registration,no
+2021-01,5-room,651,535000,4504,11,registration,no
+2021-01,Executive,222,655000,4505,2,registration,no
+2021-01,Multi-generation,1,,,0,registration,no
+2021-02,All types,2160,460000,4728,23,registration,no
+2021-02,1-room,2,,,0,registration,no
+2021-02,2-room,32,259000,5511,0,registration,no
+2021-02,3-room,466,320000,4627,0,registration,no
+2021-02,4-room,877,448000,4783,3,registration,no
+2021-02,5-room,619,555000,4732,16,registration,no
+2021-02,Executive,162,660444,4585,4,registration,no
+2021-02,Multi-generation,2,,,0,registration,no
+2021-03,All types,2443,465000,4766,17,registration,no
+2021-03,1-room,2,,,0,registration,no
+2021-03,2-room,28,257000,5532,0,registration,no
+2021-03,3-room,559,320000,4661,0,registration,no
+2021-03,4-room,1061,455000,4856,3,registration,no
+2021-03,5-room,621,548000,4690,9,registration,no
+2021-03,Executive,170,674000,4684,5,registration,no
+2021-03,Multi-generation,2,,,0,registration,no
+2021-04,All types,2333,472000,4808,21,registration,no
+2021-04,1-room,1,,,0,registration,no
+2021-04,2-room,35,250000,5400,0,registration,no
+2021-04,3-room,462,325000,4720,2,registration,no
+2021-04,4-room,1031,460000,4870,3,registration,no
+2021-04,5-room,627,555000,4810,11,registration,no
+2021-04,Executive,175,690000,4630,5,registration,no
+2021-04,Multi-generation,2,,,0,registration,no
+2021-05,All types,1957,480000,4871,13,registration,no
+2021-05,1-room,1,,,0,registration,no
+2021-05,2-room,26,267500,5747,0,registration,no
+2021-05,3-room,408,335000,4839,0,registration,no
+2021-05,4-room,854,470000,5000,3,registration,no
+2021-05,5-room,524,560000,4742,9,registration,no
+2021-05,Executive,143,660000,4636,1,registration,no
+2021-05,Multi-generation,1,,,0,registration,no
+2021-06,All types,2302,482000,4880,19,registration,no
+2021-06,1-room,1,,,0,registration,no
+2021-06,2-room,29,243000,5625,0,registration,no
+2021-06,3-room,470,328500,4838,1,registration,no
+2021-06,4-room,985,470000,5000,6,registration,no
+2021-06,5-room,623,568000,4779,8,registration,no
+2021-06,Executive,191,685000,4726,4,registration,no
+2021-06,Multi-generation,3,,,0,registration,no
+2021-07,All types,2659,480000,4896,19,registration,no
+2021-07,1-room,1,,,0,registration,no
+2021-07,2-room,31,256000,5447,0,registration,no
+2021-07,3-room,584,330000,4851,1,registration,no
+2021-07,4-room,1098,468000,5000,3,registration,no
+2021-07,5-room,737,575000,4840,11,registration,no
+2021-07,Executive,208,676500,4707,4,registration,no
+2021-08,All types,2739,490000,5000,26,registration,no
+2021-08,2-room,28,270000,5920,0,registration,no
+2021-08,3-room,577,338000,4941,0,registration,no
+2021-08,4-room,1176,475500,5064,3,registration,no
+2021-08,5-room,748,570000,4863,19,registration,no
+2021-08,Executive,210,690000,4752,4,registration,no
+2021-09,All types,2516,492000,5000,23,registration,no
+2021-09,2-room,42,271000,5860,0,registration,no
+2021-09,3-room,534,340000,4925,1,registration,no
+2021-09,4-room,1077,480000,5109,3,registration,no
+2021-09,5-room,670,575000,4883,13,registration,no
+2021-09,Executive,192,718000,4881,6,registration,no
+2021-09,Multi-generation,1,,,0,registration,no
+2021-10,All types,2499,500000,5032,20,registration,no
+2021-10,2-room,29,272000,5889,0,registration,no
+2021-10,3-room,589,345000,4982,0,registration,no
+2021-10,4-room,1009,488000,5194,7,registration,no
+2021-10,5-room,679,580000,4891,12,registration,no
+2021-10,Executive,190,700000,4880,1,registration,no
+2021-10,Multi-generation,3,,,0,registration,no
+2021-11,All types,2566,503000,5089,29,registration,no
+2021-11,2-room,34,281000,6075,0,registration,no
+2021-11,3-room,550,350000,5075,0,registration,no
+2021-11,4-room,1081,488000,5165,3,registration,no
+2021-11,5-room,681,590000,5000,21,registration,no
+2021-11,Executive,219,710000,4894,5,registration,no
+2021-11,Multi-generation,1,,,0,registration,no
+2021-12,All types,2422,505000,5147,36,registration,no
+2021-12,2-room,33,280000,6196,0,registration,no
+2021-12,3-room,535,350000,5149,0,registration,no
+2021-12,4-room,1051,490000,5240,7,registration,no
+2021-12,5-room,624,588000,4957,20,registration,no
+2021-12,Executive,177,720000,5000,9,registration,no
+2021-12,Multi-generation,2,,,0,registration,no
+2022-01,All types,2442,500000,5134,27,registration,no
+2022-01,2-room,36,280000,6129,0,registration,no
+2022-01,3-room,585,360000,5194,0,registration,no
+2022-01,4-room,1023,490000,5213,2,registration,no
+2022-01,5-room,630,588444,4960,21,registration,no
+2022-01,Executive,167,720000,5000,4,registration,no
+2022-01,Multi-generation,1,,,0,registration,no
+2022-02,All types,1895,508000,5149,29,registration,no
+2022-02,2-room,32,283750,6164,0,registration,no
+2022-02,3-room,435,350000,5145,0,registration,no
+2022-02,4-room,814,485000,5163,2,registration,no
+2022-02,5-room,475,608000,5041,19,registration,no
+2022-02,Executive,136,777000,5174,8,registration,no
+2022-02,Multi-generation,3,,,0,registration,no
+2022-03,All types,2262,510000,5224,27,registration,no
+2022-03,1-room,2,,,0,registration,no
+2022-03,2-room,32,280000,6148,0,registration,no
+2022-03,3-room,545,360000,5312,0,registration,no
+2022-03,4-room,956,500000,5289,3,registration,no
+2022-03,5-room,558,600000,5044,16,registration,no
+2022-03,Executive,168,718444,5031,8,registration,no
+2022-03,Multi-generation,1,,,0,registration,no
+2022-04,All types,2262,520000,5265,22,registration,no
+2022-04,2-room,31,285000,6348,0,registration,no
+2022-04,3-room,492,360000,5233,0,registration,no
+2022-04,4-room,987,503000,5380,2,registration,no
+2022-04,5-room,583,610000,5106,16,registration,no
+2022-04,Executive,169,740000,5137,4,registration,no
+2022-05,All types,2154,520000,5340,30,registration,no
+2022-05,1-room,2,,,0,registration,no
+2022-05,2-room,32,286500,6404,0,registration,no
+2022-05,3-room,526,370000,5338,0,registration,no
+2022-05,4-room,914,510044,5447,2,registration,no
+2022-05,5-room,543,608000,5167,18,registration,no
+2022-05,Executive,135,745000,5137,10,registration,no
+2022-05,Multi-generation,2,,,0,registration,no
+2022-06,All types,2135,530000,5357,31,registration,no
+2022-06,1-room,1,,,0,registration,no
+2022-06,2-room,37,298000,6364,0,registration,no
+2022-06,3-room,472,369500,5417,0,registration,no
+2022-06,4-room,893,510000,5422,8,registration,no
+2022-06,5-room,576,615000,5228,20,registration,no
+2022-06,Executive,156,755000,5169,3,registration,no
+2022-07,All types,2361,530000,5446,33,registration,no
+2022-07,1-room,3,,,0,registration,no
+2022-07,2-room,34,302500,6666,0,registration,no
+2022-07,3-room,555,369000,5354,0,registration,no
+2022-07,4-room,990,520000,5538,1,registration,no
+2022-07,5-room,588,630750,5339,17,registration,no
+2022-07,Executive,191,780000,5315,15,registration,no
+2022-08,All types,2309,522000,5369,33,registration,no
+2022-08,2-room,47,298000,6413,0,registration,no
+2022-08,3-room,570,370000,5388,0,registration,no
+2022-08,4-room,952,515000,5413,2,registration,no
+2022-08,5-room,576,628000,5251,26,registration,no
+2022-08,Executive,164,780000,5284,5,registration,no
+2022-09,All types,2578,538000,5511,45,registration,no
+2022-09,2-room,48,307500,6681,0,registration,no
+2022-09,3-room,598,370000,5496,0,registration,no
+2022-09,4-room,1061,523888,5543,3,registration,no
+2022-09,5-room,689,633000,5388,25,registration,no
+2022-09,Executive,181,798000,5456,17,registration,no
+2022-09,Multi-generation,1,,,0,registration,no
+2022-10,All types,1958,542750,5556,38,registration,no
+2022-10,2-room,30,316500,6789,0,registration,no
+2022-10,3-room,461,380000,5552,0,registration,no
+2022-10,4-room,824,530000,5658,6,registration,no
+2022-10,5-room,507,636000,5398,19,registration,no
+2022-10,Executive,134,758000,5342,12,registration,no
+2022-10,Multi-generation,2,,,1,registration,no
+2022-11,All types,2130,538000,5512,26,registration,no
+2022-11,1-room,1,,,0,registration,no
+2022-11,2-room,44,310000,6598,0,registration,no
+2022-11,3-room,533,385000,5479,0,registration,no
+2022-11,4-room,900,530000,5599,2,registration,no
+2022-11,5-room,498,635000,5317,11,registration,no
+2022-11,Executive,152,779000,5405,13,registration,no
+2022-11,Multi-generation,2,,,0,registration,no
+2022-12,All types,2234,530000,5588,28,registration,no
+2022-12,1-room,1,,,0,registration,no
+2022-12,2-room,53,305888,6667,0,registration,no
+2022-12,3-room,563,380000,5589,0,registration,no
+2022-12,4-room,995,530000,5663,5,registration,no
+2022-12,5-room,490,625000,5273,13,registration,no
+2022-12,Executive,132,789000,5458,10,registration,no
+2023-01,All types,2551,535000,5591,40,registration,no
+2023-01,2-room,68,321500,6947,0,registration,no
+2023-01,3-room,674,390000,5616,1,registration,no
+2023-01,4-room,1074,530000,5619,7,registration,no
+2023-01,5-room,586,640000,5379,18,registration,no
+2023-01,Executive,148,780000,5391,13,registration,no
+2023-01,Multi-generation,1,,,1,registration,no
+2023-02,All types,1837,535800,5565,24,registration,no
+2023-02,2-room,53,318888,6915,0,registration,no
+2023-02,3-room,490,382944,5588,0,registration,no
+2023-02,4-room,770,535000,5649,5,registration,no
+2023-02,5-room,408,635000,5318,8,registration,no
+2023-02,Executive,116,797500,5382,11,registration,no
+2023-03,All types,2277,543800,5654,39,registration,no
+2023-03,1-room,1,,,0,registration,no
+2023-03,2-room,56,315000,7020,0,registration,no
+2023-03,3-room,579,390000,5672,0,registration,no
+2023-03,4-room,996,544400,5710,9,registration,no
+2023-03,5-room,512,640000,5436,19,registration,no
+2023-03,Executive,133,809000,5533,11,registration,no
+2023-04,All types,2177,550000,5708,37,registration,no
+2023-04,1-room,1,,,0,registration,no
+2023-04,2-room,50,322444,7213,0,registration,no
+2023-04,3-room,490,388888,5721,0,registration,no
+2023-04,4-room,1002,540000,5772,10,registration,no
+2023-04,5-room,494,651000,5500,16,registration,no
+2023-04,Executive,140,819000,5628,11,registration,no
+2023-05,All types,2245,550000,5672,34,registration,no
+2023-05,1-room,1,,,0,registration,no
+2023-05,2-room,48,319000,6931,0,registration,no
+2023-05,3-room,540,384500,5611,0,registration,no
+2023-05,4-room,1016,550000,5753,10,registration,no
+2023-05,5-room,534,651000,5535,12,registration,no
+2023-05,Executive,106,822500,5556,12,registration,no
+2023-06,All types,1853,550000,5699,34,registration,no
+2023-06,2-room,48,330000,7153,0,registration,no
+2023-06,3-room,420,392000,5746,0,registration,no
+2023-06,4-room,848,545000,5787,12,registration,no
+2023-06,5-room,439,650000,5462,17,registration,no
+2023-06,Executive,97,808000,5541,5,registration,no
+2023-06,Multi-generation,1,,,0,registration,no
+2023-07,All types,2052,555000,5707,32,registration,no
+2023-07,2-room,47,325000,7021,0,registration,no
+2023-07,3-room,476,395000,5746,0,registration,no
+2023-07,4-room,906,550000,5761,8,registration,no
+2023-07,5-room,499,655000,5455,12,registration,no
+2023-07,Executive,124,822500,5678,12,registration,no
+2023-08,All types,2467,555000,5773,54,registration,no
+2023-08,2-room,74,322000,7064,0,registration,no
+2023-08,3-room,627,390000,5699,0,registration,no
+2023-08,4-room,1068,559444,5956,16,registration,no
+2023-08,5-room,548,650000,5487,21,registration,no
+2023-08,Executive,150,829000,5644,17,registration,no
+2023-09,All types,1974,550000,5743,42,registration,no
+2023-09,2-room,61,323000,6979,0,registration,no
+2023-09,3-room,491,390000,5707,0,registration,no
+2023-09,4-room,870,555000,5828,6,registration,no
+2023-09,5-room,441,650000,5487,22,registration,no
+2023-09,Executive,111,820000,5685,14,registration,no
+2023-10,All types,2189,555000,5806,40,registration,no
+2023-10,1-room,2,,,0,registration,no
+2023-10,2-room,63,320000,6957,0,registration,no
+2023-10,3-room,535,390000,5735,1,registration,no
+2023-10,4-room,1006,558000,5894,13,registration,no
+2023-10,5-room,466,649444,5531,18,registration,no
+2023-10,Executive,117,840000,5690,8,registration,no
+2023-11,All types,2128,560000,5806,45,registration,no
+2023-11,1-room,1,,,0,registration,no
+2023-11,2-room,54,326500,7128,0,registration,no
+2023-11,3-room,529,400000,5797,1,registration,no
+2023-11,4-room,939,560000,5914,12,registration,no
+2023-11,5-room,460,655000,5525,17,registration,no
+2023-11,Executive,145,820888,5709,15,registration,no
+2023-12,All types,2004,560000,5818,48,registration,no
+2023-12,2-room,66,331500,7385,0,registration,no
+2023-12,3-room,504,395000,5747,0,registration,no
+2023-12,4-room,862,564000,5952,17,registration,no
+2023-12,5-room,455,660000,5615,21,registration,no
+2023-12,Executive,116,796500,5589,10,registration,no
+2023-12,Multi-generation,1,,,0,registration,no
+2024-01,All types,2621,570000,5875,74,registration,no
+2024-01,2-room,79,330000,7234,0,registration,no
+2024-01,3-room,612,400000,5847,0,registration,no
+2024-01,4-room,1159,565000,5957,19,registration,no
+2024-01,5-room,607,680000,5685,31,registration,no
+2024-01,Executive,164,840000,5753,24,registration,no
+2024-02,All types,2123,568000,5848,49,registration,no
+2024-02,2-room,63,335000,7447,0,registration,no
+2024-02,3-room,528,405000,5872,1,registration,no
+2024-02,4-room,901,570000,5966,14,registration,no
+2024-02,5-room,492,650000,5537,21,registration,no
+2024-02,Executive,137,825000,5754,13,registration,no
+2024-02,Multi-generation,2,,,0,registration,no
+2024-03,All types,2046,572000,5914,60,registration,no
+2024-03,1-room,1,,,0,registration,no
+2024-03,2-room,59,335000,7404,0,registration,no
+2024-03,3-room,488,405000,5833,0,registration,no
+2024-03,4-room,864,570000,6065,18,registration,no
+2024-03,5-room,503,668888,5644,24,registration,no
+2024-03,Executive,129,830000,5743,16,registration,no
+2024-03,Multi-generation,2,,,2,registration,no
+2024-04,All types,2370,570000,5944,68,registration,no
+2024-04,1-room,2,,,0,registration,no
+2024-04,2-room,75,335288,7340,0,registration,no
+2024-04,3-room,584,410000,5927,0,registration,no
+2024-04,4-room,1036,569444,5978,24,registration,no
+2024-04,5-room,538,669444,5669,22,registration,no
+2024-04,Executive,135,858000,5868,22,registration,no
+2024-05,All types,2490,580000,5978,73,registration,no
+2024-05,1-room,1,,,0,registration,no
+2024-05,2-room,61,330000,7292,0,registration,no
+2024-05,3-room,647,405000,5968,1,registration,no
+2024-05,4-room,1050,580000,6112,18,registration,no
+2024-05,5-room,556,684000,5745,32,registration,no
+2024-05,Executive,175,840000,5820,22,registration,no
+2024-06,All types,2171,595000,6115,95,registration,no
+2024-06,2-room,77,338888,7531,0,registration,no
+2024-06,3-room,519,418000,6037,0,registration,no
+2024-06,4-room,920,590000,6260,35,registration,no
+2024-06,5-room,509,695000,5912,42,registration,no
+2024-06,Executive,145,868000,5938,17,registration,no
+2024-06,Multi-generation,1,,,1,registration,no
+2024-07,All types,3036,595000,6142,120,registration,no
+2024-07,1-room,1,,,0,registration,no
+2024-07,2-room,87,340000,7391,0,registration,no
+2024-07,3-room,733,420000,6059,1,registration,no
+2024-07,4-room,1357,600000,6311,56,registration,no
+2024-07,5-room,693,690000,5824,40,registration,no
+2024-07,Executive,165,860000,5833,23,registration,no
+2024-08,All types,2591,600000,6129,105,registration,no
+2024-08,1-room,1,,,0,registration,no
+2024-08,2-room,76,350000,7660,0,registration,no
+2024-08,3-room,619,420000,6081,1,registration,no
+2024-08,4-room,1091,595000,6267,28,registration,no
+2024-08,5-room,616,690000,5848,36,registration,no
+2024-08,Executive,188,869500,6032,40,registration,no
+2024-09,All types,2204,610000,6268,106,registration,no
+2024-09,2-room,60,353500,7646,0,registration,no
+2024-09,3-room,551,425000,6250,0,registration,no
+2024-09,4-room,925,610000,6452,42,registration,no
+2024-09,5-room,526,705000,6004,39,registration,no
+2024-09,Executive,142,864044,5958,25,registration,no
+2024-10,All types,2139,615000,6295,103,registration,no
+2024-10,2-room,50,352500,7638,0,registration,no
+2024-10,3-room,563,426000,6241,0,registration,no
+2024-10,4-room,894,618944,6538,41,registration,no
+2024-10,5-room,494,705000,5965,33,registration,no
+2024-10,Executive,138,897500,6118,29,registration,no
+2024-11,All types,1929,615000,6276,87,registration,no
+2024-11,1-room,3,,,0,registration,no
+2024-11,2-room,51,355000,7568,0,registration,no
+2024-11,3-room,435,430000,6272,0,registration,no
+2024-11,4-room,844,603500,6355,35,registration,no
+2024-11,5-room,474,718000,6107,38,registration,no
+2024-11,Executive,121,855000,5954,13,registration,no
+2024-11,Multi-generation,1,,,1,registration,no
+2024-12,All types,2112,615444,6364,95,registration,no
+2024-12,1-room,2,,,0,registration,no
+2024-12,2-room,60,356944,8137,0,registration,no
+2024-12,3-room,514,434444,6269,0,registration,no
+2024-12,4-room,947,620000,6559,51,registration,no
+2024-12,5-room,461,720000,6160,34,registration,no
+2024-12,Executive,128,874944,6079,10,registration,no
+2025-01,All types,2313,612888,6370,119,registration,no
+2025-01,2-room,68,358944,7728,0,registration,no
+2025-01,3-room,570,438888,6343,0,registration,no
+2025-01,4-room,1024,618000,6524,56,registration,no
+2025-01,5-room,525,715888,6045,35,registration,no
+2025-01,Executive,126,869444,6024,28,registration,no
+2025-02,All types,2091,620000,6452,121,registration,no
+2025-02,1-room,1,,,0,registration,no
+2025-02,2-room,81,360000,8085,0,registration,no
+2025-02,3-room,536,441500,6408,0,registration,no
+2025-02,4-room,863,623800,6559,44,registration,no
+2025-02,5-room,480,728000,6133,51,registration,no
+2025-02,Executive,130,900000,6204,26,registration,no
+2025-03,All types,1899,625000,6478,108,registration,no
+2025-03,2-room,61,370000,8043,0,registration,no
+2025-03,3-room,489,440000,6351,0,registration,no
+2025-03,4-room,812,628000,6652,48,registration,no
+2025-03,5-room,431,735000,6220,37,registration,no
+2025-03,Executive,106,881400,6151,23,registration,no
+2025-04,All types,2297,630000,6576,141,registration,no
+2025-04,1-room,1,,,0,registration,no
+2025-04,2-room,81,360000,8043,0,registration,no
+2025-04,3-room,570,445000,6508,0,registration,no
+2025-04,4-room,997,630888,6703,59,registration,no
+2025-04,5-room,508,741500,6363,44,registration,no
+2025-04,Executive,139,920000,6318,37,registration,no
+2025-04,Multi-generation,1,,,1,registration,no
+2025-05,All types,2266,635000,6564,142,registration,no
+2025-05,2-room,68,360000,7872,0,registration,no
+2025-05,3-room,540,450000,6462,0,registration,no
+2025-05,4-room,991,630000,6667,51,registration,no
+2025-05,5-room,535,738888,6289,45,registration,no
+2025-05,Executive,130,950444,6496,45,registration,no
+2025-05,Multi-generation,2,,,1,registration,no
+2025-06,All types,2260,632400,6493,132,registration,no
+2025-06,1-room,1,,,0,registration,no
+2025-06,2-room,92,370000,8000,0,registration,no
+2025-06,3-room,566,450000,6483,0,registration,no
+2025-06,4-room,935,635000,6645,58,registration,no
+2025-06,5-room,521,728888,6213,40,registration,no
+2025-06,Executive,145,888000,6187,34,registration,no
+2025-07,All types,2562,628000,6527,167,registration,no
+2025-07,2-room,89,375000,8085,0,registration,no
+2025-07,3-room,593,460000,6575,0,registration,no
+2025-07,4-room,1124,625000,6592,75,registration,no
+2025-07,5-room,584,740000,6262,49,registration,no
+2025-07,Executive,171,905000,6233,42,registration,no
+2025-07,Multi-generation,1,,,1,registration,no
+2025-08,All types,2202,622000,6507,141,registration,no
+2025-08,1-room,1,,,0,registration,no
+2025-08,2-room,65,375000,8043,0,registration,no
+2025-08,3-room,554,447444,6531,1,registration,no
+2025-08,4-room,969,627000,6647,55,registration,no
+2025-08,5-room,491,735000,6216,62,registration,no
+2025-08,Executive,122,880000,6237,23,registration,no
+2025-09,All types,2174,645000,6538,172,registration,no
+2025-09,2-room,62,379500,8105,0,registration,no
+2025-09,3-room,474,438944,6392,0,registration,no
+2025-09,4-room,964,640000,6735,74,registration,no
+2025-09,5-room,532,749444,6323,61,registration,no
+2025-09,Executive,142,915000,6310,37,registration,no
+2025-10,All types,1338,620000,6533,86,registration,no
+2025-10,1-room,1,,,0,registration,no
+2025-10,2-room,46,360000,7941,0,registration,no
+2025-10,3-room,343,445000,6441,0,registration,no
+2025-10,4-room,584,625000,6611,40,registration,no
+2025-10,5-room,304,740000,6293,31,registration,no
+2025-10,Executive,60,870000,6065,15,registration,no
+2025-11,All types,1658,618000,6493,120,registration,no
+2025-11,2-room,58,365000,7990,0,registration,no
+2025-11,3-room,428,450000,6439,1,registration,no
+2025-11,4-room,731,625888,6609,50,registration,no
+2025-11,5-room,357,748000,6251,45,registration,no
+2025-11,Executive,84,931500,6420,24,registration,no
+2025-12,All types,2024,635000,6488,144,registration,no
+2025-12,2-room,61,380000,8085,0,registration,no
+2025-12,3-room,486,440000,6397,0,registration,no
+2025-12,4-room,849,631000,6630,53,registration,no
+2025-12,5-room,513,738000,6250,57,registration,no
+2025-12,Executive,115,935000,6344,34,registration,no
+2026-01,All types,2338,630000,6513,145,registration,no
+2026-01,1-room,1,,,0,registration,no
+2026-01,2-room,71,372000,8085,0,registration,no
+2026-01,3-room,547,450000,6554,0,registration,no
+2026-01,4-room,1061,625000,6613,77,registration,no
+2026-01,5-room,504,745000,6240,34,registration,no
+2026-01,Executive,153,890000,6234,33,registration,no
+2026-01,Multi-generation,1,,,1,registration,no
+2026-02,All types,1661,622000,6420,122,registration,no
+2026-02,1-room,1,,,0,registration,no
+2026-02,2-room,51,376000,8191,0,registration,no
+2026-02,3-room,392,435000,6303,0,registration,no
+2026-02,4-room,725,620000,6538,52,registration,no
+2026-02,5-room,385,750000,6324,49,registration,no
+2026-02,Executive,107,900000,6241,21,registration,no
+2026-03,All types,2042,630750,6552,144,registration,no
+2026-03,2-room,66,370000,8406,0,registration,no
+2026-03,3-room,495,445888,6451,0,registration,no
+2026-03,4-room,890,633500,6661,61,registration,no
+2026-03,5-room,485,750000,6364,59,registration,no
+2026-03,Executive,106,910000,6295,24,registration,no
+2026-04,All types,1933,630000,6488,137,registration,no
+2026-04,1-room,2,,,0,registration,no
+2026-04,2-room,51,378000,8085,0,registration,no
+2026-04,3-room,481,443000,6420,0,registration,no
+2026-04,4-room,841,638000,6667,57,registration,no
+2026-04,5-room,437,735000,6217,48,registration,no
+2026-04,Executive,121,925000,6312,32,registration,no
+2026-05,All types,2126,630000,6508,165,registration,no
+2026-05,1-room,1,,,0,registration,no
+2026-05,2-room,65,380000,8255,0,registration,no
+2026-05,3-room,504,436900,6348,0,registration,no
+2026-05,4-room,948,630000,6667,68,registration,no
+2026-05,5-room,484,740000,6292,66,registration,no
+2026-05,Executive,123,928888,6385,30,registration,no
+2026-05,Multi-generation,1,,,1,registration,no
+2026-06,All types,2124,625000,6515,188,registration,no
+2026-06,1-room,2,,,0,registration,no
+2026-06,2-room,76,378000,8316,0,registration,no
+2026-06,3-room,504,445000,6399,1,registration,no
+2026-06,4-room,914,620944,6627,87,registration,no
+2026-06,5-room,497,738000,6260,69,registration,no
+2026-06,Executive,131,910888,6288,31,registration,no
+2026-07,All types,2647,630000,6407,187,registration,no
+2026-07,2-room,85,372000,8191,0,registration,no
+2026-07,3-room,573,432000,6257,1,registration,no
+2026-07,4-room,1155,625000,6547,85,registration,no
+2026-07,5-room,674,730000,6149,64,registration,no
+2026-07,Executive,158,900000,6166,35,registration,no
+2026-07,Multi-generation,2,,,2,registration,no
+2026-08,All types,2517,635000,6465,201,registration,no
+2026-08,1-room,1,,,0,registration,no
+2026-08,2-room,56,366500,8072,0,registration,no
+2026-08,3-room,558,440000,6336,1,registration,no
+2026-08,4-room,1154,628000,6561,82,registration,no
+2026-08,5-room,578,740000,6211,65,registration,no
+2026-08,Executive,170,925444,6329,53,registration,no
+2026-09,All types,2238,650000,6443,208,registration,no
+2026-09,2-room,65,365000,8205,0,registration,no
+2026-09,3-room,447,430000,6194,1,registration,no
+2026-09,4-room,956,628069,6591,74,registration,no
+2026-09,5-room,565,760000,6328,73,registration,no
+2026-09,Executive,203,938000,6350,58,registration,no
+2026-09,Multi-generation,2,,,2,registration,no
+2026-10,All types,2167,650000,6467,238,registration,no
+2026-10,1-room,1,,,0,registration,no
+2026-10,2-room,59,370000,8213,0,registration,no
+2026-10,3-room,464,430000,6242,0,registration,no
+2026-10,4-room,874,629444,6635,103,registration,no
+2026-10,5-room,601,760000,6369,89,registration,no
+2026-10,Executive,165,913888,6348,43,registration,no
+2026-10,Multi-generation,3,,,3,registration,no
+2026-11,All types,2105,641000,6441,203,registration,no
+2026-11,2-room,47,370000,8191,0,registration,no
+2026-11,3-room,441,440000,6269,0,registration,no
+2026-11,4-room,872,625000,6630,90,registration,no
+2026-11,5-room,582,750000,6311,77,registration,no
+2026-11,Executive,162,898500,6224,35,registration,no
+2026-11,Multi-generation,1,,,1,registration,no
+2026-12,All types,1522,635000,6480,149,registration,yes
+2026-12,2-room,29,378000,8085,0,registration,yes
+2026-12,3-room,323,425888,6271,1,registration,yes
+2026-12,4-room,681,625000,6613,70,registration,yes
+2026-12,5-room,354,750000,6324,46,registration,yes
+2026-12,Executive,134,915944,6425,32,registration,yes
+2026-12,Multi-generation,1,,,0,registration,yes
