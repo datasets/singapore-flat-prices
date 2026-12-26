@@ -641,8 +641,11 @@
             "mark": {
               "type": "text",
               "dy": -7,
-              "fontSize": 12,
-              "color": "#4b5563"
+              "fontSize": 11,
+              "color": "#4b5563",
+              "dx": {
+                "expr": "datum.yr == 2025 ? -7 : 0"
+              }
             },
             "encoding": {
               "text": {
