@@ -1,4 +1,4 @@
-More than 2,000 of Singapore's public housing flats sold for S$1 million or more in 2026, with the year not quite over. In 2017 it was 46. The typical flat costs much less: the median resale price is S$635,000, or about US$490,000. This dataset gives median prices and the number of sales by month, town and flat type since 1990.
+More than 2,000 of Singapore's public housing flats sold for S$1 million or more in 2026, counted to 23 December. In 2017 it was 46. The typical flat costs much less: the median resale price is S$635,000, or about US$490,000. This dataset gives median prices and the number of sales by month, town and flat type since 1990.
 
 These are flats built by the Housing & Development Board (HDB), where [about three-quarters](https://www.hdb.gov.sg/-/media/hdb-pulse/reports/annual-reports-and-financial-statements/HDB-KeyStats-2026.pdf) of Singapore's citizens and permanent residents live. The prices are for resales, from one owner to the next. New flats bought from HDB are not included.
 
